@@ -4,8 +4,8 @@ const port = 18988;
 
 export default defineConfig({
     testDir: "e2e",
-    fullyParallel: false,
-    workers: 1,
+    fullyParallel: true,
+    workers: 3,
     forbidOnly: Boolean(process.env.CI),
     use: { baseURL: `http://localhost:${port}`, trace: "retain-on-failure" },
     webServer: {

@@ -87,6 +87,14 @@ describe("eligibility", () => {
         expect(check({ tracker: "Advanced", entry: "Keyless" }, 5)).toBe("locked");
     });
 
+    it("treats a security level as a hint, not a fact", () => {
+        expect(check({ security: "Basic" }, 3)).toBe("ready");
+        expect(check({ security: "Modern" }, 3)).toBe("check");
+        expect(check({ security: "Modern" }, 4)).toBe("ready");
+        expect(check({ security: "Advanced" }, 5)).toBe("check");
+        expect(check({ security: "Basic", tracker: "Advanced" }, 4)).toBe("locked");
+    });
+
     it("never presents missing facts as ready", () => {
         expect(check({}, 1)).toBe("locked");
         expect(check({}, 4)).toBe("check");

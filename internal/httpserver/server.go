@@ -127,7 +127,13 @@ func (s *Server) deleteNote(w http.ResponseWriter, r *http.Request) {
 
 func (s *Server) exportNotes(w http.ResponseWriter, _ *http.Request) {
 	w.Header().Set("Content-Disposition", `attachment; filename="field-notes.json"`)
-	writeJSON(w, http.StatusOK, s.Notes.Layer())
+	w.Header().Set("Content-Type", "application/json; charset=utf-8")
+	// The export is committed to the repository, so it is indented for review.
+	encoder := json.NewEncoder(w)
+	encoder.SetIndent("", "    ")
+	if err := encoder.Encode(s.Notes.Layer()); err != nil {
+		slog.Warn("could not send response", "error", err)
+	}
 }
 
 func (s *Server) addScreenshot(w http.ResponseWriter, r *http.Request) {
@@ -165,9 +171,7 @@ func (s *Server) getScreenshot(w http.ResponseWriter, r *http.Request) {
 func writeJSON(w http.ResponseWriter, status int, value any) {
 	w.Header().Set("Content-Type", "application/json; charset=utf-8")
 	w.WriteHeader(status)
-	encoder := json.NewEncoder(w)
-	encoder.SetIndent("", "    ")
-	if err := encoder.Encode(value); err != nil {
+	if err := json.NewEncoder(w).Encode(value); err != nil {
 		slog.Warn("could not send response", "error", err)
 	}
 }

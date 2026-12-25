@@ -46,6 +46,12 @@ var fandomClasses = map[string]string{
 // with motorcycles, but they cannot be sold.
 var fandomBicycles = []string{"Aerobike", "BMX", "Cruiser", "Crusher", "Scorcher"}
 
+var shortMakers = map[string]string{
+	"Bürgerfahrzeug":             "BF",
+	"Liberty City Cycles":        "LCC",
+	"Western Motorcycle Company": "Western",
+}
+
 var (
 	headingLine  = regexp.MustCompile(`^=+\s*(.*?)\s*=+$`)
 	galleryLine  = regexp.MustCompile(`^([^|]+)\.\w+\|(.*)\|link=(.+)$`)
@@ -250,10 +256,11 @@ func knownMakers(list string, pages map[string]string) []string {
 
 // makerName uses the short badge name where the wiki spells it out.
 func makerName(name string) string {
-	if name == "Bürgerfahrzeug" {
-		return "BF"
+	name = strings.TrimSpace(name)
+	if short, known := shortMakers[name]; known {
+		return short
 	}
-	return strings.TrimSpace(name)
+	return name
 }
 
 func fandomRecord(entry fandomEntry, text string, makers []string) vehicle.Record {

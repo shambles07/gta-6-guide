@@ -27,8 +27,8 @@ func loadBundled(t *testing.T) Reference {
 
 func TestBundledDataIsValid(t *testing.T) {
 	vehicles := loadBundled(t).Build().Vehicles
-	if len(vehicles) < 250 {
-		t.Errorf("got %d vehicles, want at least 250", len(vehicles))
+	if len(vehicles) < 540 {
+		t.Errorf("got %d vehicles, want at least 540", len(vehicles))
 	}
 	ids := map[string]bool{}
 	for _, v := range vehicles {
@@ -108,5 +108,14 @@ func TestValidateRecordRejectsBadValues(t *testing.T) {
 				t.Errorf("got %v, want an error containing %q", err, test.want)
 			}
 		})
+	}
+}
+
+func TestSupplementLayersDoNotAddVehicles(t *testing.T) {
+	supplement := layer("extra", record("Vapid Riata", map[string]any{"seats": 2.0}), record("Audi Q7", nil))
+	supplement.Supplement = true
+	vehicles := Reference{Layers: []vehicle.Layer{layer("main", record("Vapid Riata", nil)), supplement}}.Build().Vehicles
+	if len(vehicles) != 1 || vehicles[0].Attributes["seats"] != 2.0 {
+		t.Errorf("want only the Riata, with its seats filled in, got %+v", vehicles)
 	}
 }

@@ -36,6 +36,8 @@ export function formatValue(field: Field, value: AttributeValue | undefined): st
             return `${plain.format(value)} L`;
         case "mph":
             return `${plain.format(value)} mph`;
+        case "hp":
+            return `${plain.format(value)} hp`;
         case "seconds":
             return `${plain.format(value)} s`;
         case "lap":

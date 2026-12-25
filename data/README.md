@@ -17,12 +17,53 @@ The first source with a value wins, and the site shows where others disagree:
 1. Your field notes on this server
 2. `field-notes.json`, exported from the site
 3. `hand-checked-gtabase.json`, `hand-checked-gtadb.json`, then `hand-checked-vice-city.json`
-4. `fandom.json`
-5. Your vice-city.app import
+4. `leonidapedia.json`
+5. `fandom.json`
+6. `gta-atlas.json`, which only adds facts to vehicles listed above
+7. Your vice-city.app import
 
 A missing value means unknown. Never fill one in with a guess.
 
+## How the values were checked
+
+`leonidapedia.json` holds values decoded from the game's own files. On 2026-12-25 they were compared with GTA Atlas,
+whose figures come mostly from GTABase, and with the wiki:
+
+| Value | Agree |
+| --- | --- |
+| Registration fee | 55 of 55 |
+| Sell value | 54 of 57 |
+| Performance ratings | 316 of 325 |
+| Manufacturer | 233 of 233 |
+| Model year | 70 of 70 |
+| Weight | 19 of 20 |
+| Gears | 18 of 19 |
+
+The site marks every remaining disagreement with an asterisk and shows both values.
+
+These values need care:
+
+- **Sell value** is the game's figure plus 10%, because that matches the published prices. `baseSellValue` is the figure
+  without the bonus.
+- **Security** comes from the wording of the game's vehicle descriptions. It hints at the tracker but does not prove
+  it, so the best cars view says "likely".
+- **Gearing limit** is the speed at which the top gear runs out, not a measured top speed. **Estimated power** is
+  worked out from the handling data.
+- **Spawn areas** are where traffic should most often include the vehicle. The decoded spawn data is incomplete.
+- **Modifications** cover parts made for one vehicle. A part counts only when two separate identifiers both match the
+  vehicle. "No" is used only where every part of that type was matched to a vehicle.
+
+Still unknown for most vehicles: stats after upgrades, and whether engines, tires, lift kits, wheels, or liveries fit.
+
 ## Licences
+
+`leonidapedia.json` contains facts from [LeonidaPedia's game data](https://leonidapedia.wiki/downloads/game-data). The
+site invites people to use the data in their own projects but states no formal licence. Descriptions and other
+writing are left out. Refresh it with `go run ./cmd/gta-6-guide import leonidapedia`.
+
+`gta-atlas.json` is adapted from [GTA Atlas](https://atlasgta.com) and is available under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each record links to its page and gives the date GTA
+Atlas last checked it. Only some fields were kept. Refresh it with `go run ./cmd/gta-6-guide import gta-atlas`.
 
 `fandom.json` is adapted from the [GTA Wiki on Fandom](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) and is
 available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Each record links to its article.
