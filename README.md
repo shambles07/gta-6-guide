@@ -28,8 +28,9 @@ The data folder holds your field notes, screenshots, and imports. Back it up.
 
 ## Add prices and stats
 
-The bundled list covers about 280 vehicles, but only a handful have prices and performance ratings. There are two
-ways to add more:
+The bundled list covers about 550 vehicles, including one-off standouts. Most standard cars have a sell value, ratings,
+likely spawn areas, and the parts that fit them. [data/README.md](data/README.md) explains where each value comes from,
+how it was checked, and what is still missing. The main gap is stats after upgrades. There are two ways to add more:
 
 - **Field notes:** record what you see in-game. The site updates straight away.
 - **vice-city.app import:** needs a paid [Developer key](https://vice-city.app/developers). Put

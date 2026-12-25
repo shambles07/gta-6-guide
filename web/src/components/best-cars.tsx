@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { checkEligibility, progressForChapter, type Eligibility, type Progress } from "../eligibility";
+import { checkEligibility, likelyTracker, progressForChapter, type Eligibility, type Progress } from "../eligibility";
 import { formatMoney } from "../format";
 import type { Catalog, Vehicle } from "../types";
 
@@ -109,13 +109,14 @@ export function BestCars({ catalog, progress, onProgress, onSelect }: Props) {
                 })}
                 {unpriced > 0 && (
                     <p className="hint">
-                        {unpriced} sellable vehicles aren’t ranked because their sell value isn’t recorded yet. You can add
-                        prices in Field notes, or import them as described in the README.
+                        {unpriced} sellable vehicles, mostly one-off standouts, aren’t ranked because their sell value isn’t
+                        recorded yet. You can add prices in Field notes.
                     </p>
                 )}
                 <p className="hint">
-                    Sell values are for a car in good condition, and buyers stop paying after a daily limit. Unlock rules
-                    come from{" "}
+                    Sell values are for a car in good condition and include the 10% bonus seen in published prices. Buyers
+                    stop paying after a daily limit. Likely trackers are estimated from the game’s descriptions. Unlock
+                    rules come from{" "}
                     <a href={progression.source.url} target="_blank" rel="noreferrer">
                         {progression.source.name}
                     </a>
@@ -129,7 +130,9 @@ export function BestCars({ catalog, progress, onProgress, onSelect }: Props) {
 function RankingRow({ vehicle, eligibility, value, onSelect }: RankedVehicle & Pick<Props, "onSelect">) {
     const { class: vehicleClass, tracker, entry } = vehicle.attributes;
     const areas = [...new Set(vehicle.spawns.map((spawn) => spawn.area))];
-    const facts = [vehicleClass, tracker === undefined ? "Tracker unknown" : `Tracker: ${tracker}`, entry].filter(Boolean);
+    const likely = likelyTracker(vehicle)?.toLowerCase();
+    const trackerFact = tracker ? `Tracker: ${tracker}` : likely ? `Tracker: likely ${likely}` : "Tracker unknown";
+    const facts = [vehicleClass, trackerFact, entry].filter(Boolean);
     return (
         <li>
             <button type="button" className="ranking-row" onClick={() => onSelect(vehicle)}>

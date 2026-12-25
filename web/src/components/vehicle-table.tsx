@@ -30,8 +30,8 @@ const CELL_PADDING = 26;
 const KEYBOARD_STEP = 16;
 
 const DEFAULT_COLUMNS = new Set([
-    "name", "class", "sellValue", "tracker", "entry", "speed", "acceleration", "handling",
-    "offRoad", "strength", "drivetrain", "modelYear", "seats", "spawnArea",
+    "name", "class", "sellValue", "security", "speed", "acceleration", "handling",
+    "offRoad", "strength", "drivetrain", "seats", "spawnArea",
 ]);
 
 const clampWidth = (width: number) => Math.min(MAX_WIDTH, Math.max(MIN_WIDTH, Math.ceil(width)));

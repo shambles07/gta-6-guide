@@ -12,9 +12,12 @@ type Source struct {
 // Layer is one source's view of the vehicle list. Layers are merged by
 // priority to build the catalog.
 type Layer struct {
-	Source    Source   `json:"source"`
-	CheckedOn string   `json:"checkedOn"`
-	Vehicles  []Record `json:"vehicles"`
+	Source    Source `json:"source"`
+	CheckedOn string `json:"checkedOn"`
+	// Supplement layers add facts to vehicles that earlier layers list, and
+	// never add vehicles. Use it for sources whose names are less reliable.
+	Supplement bool     `json:"supplement,omitempty"`
+	Vehicles   []Record `json:"vehicles"`
 }
 
 // Record holds what one source says about one vehicle.
@@ -29,9 +32,11 @@ type Record struct {
 	MapLinks      []MapLink               `json:"mapLinks,omitempty"`
 }
 
-// Modification records whether a vehicle accepts a modification type.
+// Modification records whether a vehicle accepts a modification type. When
+// several parts fit, Options counts them and Price is the cheapest.
 type Modification struct {
 	Supported bool               `json:"supported"`
+	Options   int                `json:"options,omitempty"`
 	Price     *float64           `json:"price,omitempty"`
 	Shop      string             `json:"shop,omitempty"`
 	Upgraded  map[string]float64 `json:"upgraded,omitempty"`

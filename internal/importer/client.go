@@ -19,9 +19,17 @@ const (
 var httpClient = &http.Client{Timeout: requestTimeout}
 
 func getJSON(ctx context.Context, url string, headers map[string]string, target any) error {
-	request, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
+	body, err := getBytes(ctx, url, headers)
 	if err != nil {
 		return err
+	}
+	return json.Unmarshal(body, target)
+}
+
+func getBytes(ctx context.Context, url string, headers map[string]string) ([]byte, error) {
+	request, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
+	if err != nil {
+		return nil, err
 	}
 	request.Header.Set("User-Agent", userAgent)
 	for name, value := range headers {
@@ -29,18 +37,18 @@ func getJSON(ctx context.Context, url string, headers map[string]string, target 
 	}
 	response, err := httpClient.Do(request)
 	if err != nil {
-		return err
+		return nil, err
 	}
 	defer func() { _ = response.Body.Close() }()
 
 	body, err := io.ReadAll(io.LimitReader(response.Body, maxResponseSize))
 	if err != nil {
-		return err
+		return nil, err
 	}
 	if response.StatusCode != http.StatusOK {
-		return fmt.Errorf("%s returned %s: %.300s", request.URL.Host, response.Status, body)
+		return nil, fmt.Errorf("%s returned %s: %.300s", request.URL.Host, response.Status, body)
 	}
-	return json.Unmarshal(body, target)
+	return body, nil
 }
 
 func today() string {

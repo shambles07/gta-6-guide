@@ -19,7 +19,9 @@ var bundledOrder = []string{
 	"hand-checked-gtabase.json",
 	"hand-checked-gtadb.json",
 	"hand-checked-vice-city.json",
+	"leonidapedia.json",
 	"fandom.json",
+	"gta-atlas.json",
 }
 
 // Reference is the bundled data that does not change while the server runs.
@@ -126,6 +128,9 @@ func newMerger(layers []vehicle.Layer) *merger {
 func (m *merger) add(layer vehicle.Layer, record vehicle.Record) {
 	key := m.resolver.resolve(record.Name)
 	target, exists := m.vehicles[key]
+	if !exists && layer.Supplement {
+		return
+	}
 	if !exists {
 		target = &vehicle.Vehicle{
 			ID:            strings.ReplaceAll(key, " ", "-"),

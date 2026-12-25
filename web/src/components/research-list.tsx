@@ -12,8 +12,11 @@ interface Props {
 export function ResearchList({ catalog, onPick }: Props) {
     const total = catalog.modificationTypes.length;
     const { groups, done, count } = useMemo(() => {
-        const candidates = catalog.vehicles.filter(({ attributes }) =>
-            catalog.progression.sellableClasses.includes(String(attributes.class)),
+        // Standouts are one-off versions of these vehicles, so they are not listed separately.
+        const candidates = catalog.vehicles.filter(
+            ({ attributes }) =>
+                attributes.standoutSet === undefined &&
+                catalog.progression.sellableClasses.includes(String(attributes.class)),
         );
         const remaining = candidates.filter((vehicle) => Object.keys(vehicle.modifications).length < total);
         const byShop = Map.groupBy(remaining, ({ attributes }) => String(attributes.specialist ?? UNKNOWN_SHOP));

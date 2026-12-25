@@ -5,7 +5,7 @@ export interface Field {
     label: string;
     type: "number" | "category" | "text" | "boolean";
     group: string;
-    format?: "money" | "rating" | "year" | "kg" | "litres" | "mph" | "seconds" | "lap";
+    format?: "money" | "rating" | "year" | "kg" | "litres" | "mph" | "hp" | "seconds" | "lap";
     values?: string[];
     upgradable?: boolean;
     lowerIsBetter?: boolean;
@@ -33,6 +33,8 @@ export interface Observation {
 
 export interface Modification {
     supported: boolean;
+    /** How many parts of this type fit. The price is the cheapest. */
+    options?: number;
     price?: number;
     shop?: string;
     upgraded?: Record<string, number>;
