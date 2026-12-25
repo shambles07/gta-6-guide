@@ -4,6 +4,9 @@ import { draftToNote, EMPTY_MODIFICATION, isEmptyNote, newDraft, type Modificati
 import type { Catalog, Field } from "../types";
 import { useStoredState } from "../use-stored-state";
 
+/** The rest start closed, because the game files already cover most of them. */
+const OPEN_CATEGORIES = new Set(["Performance", "Towing"]);
+
 interface Props {
     catalog: Catalog;
     vehicleName: string;
@@ -106,7 +109,7 @@ export function NoteForm({ catalog, vehicleName, onVehicleName, onSaved }: Props
 
             <h3>Modifications</h3>
             {[...categories].map(([category, types]) => (
-                <details key={category} open={category !== "Cosmetic"}>
+                <details key={category} open={OPEN_CATEGORIES.has(category)}>
                     <summary>{category}</summary>
                     {types.map(({ key, label }) => (
                         <ModificationInput

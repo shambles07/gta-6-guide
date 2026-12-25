@@ -2,6 +2,7 @@
 package httpserver
 
 import (
+	"compress/gzip"
 	"encoding/json"
 	"errors"
 	"io"
@@ -9,10 +10,12 @@ import (
 	"log/slog"
 	"net/http"
 	"path"
+	"slices"
 	"strings"
 
 	"github.com/shambles07/gta-6-guide/internal/catalog"
 	"github.com/shambles07/gta-6-guide/internal/fieldnotes"
+	"github.com/shambles07/gta-6-guide/internal/photos"
 	"github.com/shambles07/gta-6-guide/internal/vehicle"
 )
 
@@ -33,17 +36,24 @@ type Server struct {
 	Reference catalog.Reference
 	Imported  []vehicle.Layer
 	Notes     *fieldnotes.Store
+	Photos    *photos.Store
 	Website   fs.FS
 	Version   string
 }
 
 // Handler returns the complete HTTP handler.
 func (s *Server) Handler() http.Handler {
+	photoURLs := map[string]string{}
+	for _, listed := range s.reference().Build().Vehicles {
+		photoURLs[listed.ID] = listed.Photo
+	}
+
 	mux := http.NewServeMux()
 	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, _ *http.Request) {
 		writeJSON(w, http.StatusOK, map[string]string{"status": "ok", "version": s.Version})
 	})
 	mux.HandleFunc("GET /api/catalog", s.getCatalog)
+	mux.HandleFunc("GET /api/photos/{id}", s.getPhoto(photoURLs))
 	mux.HandleFunc("GET /api/field-notes", s.listNotes)
 	mux.HandleFunc("POST /api/field-notes", s.addNote)
 	mux.HandleFunc("GET /api/field-notes/export", s.exportNotes)
@@ -82,12 +92,53 @@ func (s *Server) website() http.Handler {
 	})
 }
 
-func (s *Server) getCatalog(w http.ResponseWriter, _ *http.Request) {
-	// Field notes outrank everything. Imports sit just below the bundled data.
+// reference adds the user's imports just below the bundled data.
+func (s *Server) reference() catalog.Reference {
 	reference := s.Reference
-	reference.Layers = append(append([]vehicle.Layer{}, reference.Layers...), s.Imported...)
+	reference.Layers = slices.Concat(reference.Layers, s.Imported)
+	return reference
+}
+
+func (s *Server) getCatalog(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Cache-Control", "no-store")
-	writeJSON(w, http.StatusOK, reference.Build(s.Notes.Layer()))
+	w.Header().Set("Vary", "Accept-Encoding")
+	// Field notes outrank everything.
+	document := s.reference().Build(s.Notes.Layer())
+	if !strings.Contains(r.Header.Get("Accept-Encoding"), "gzip") {
+		writeJSON(w, http.StatusOK, document)
+		return
+	}
+	// The list is several megabytes of repetitive text, so compress it.
+	w.Header().Set("Content-Type", "application/json; charset=utf-8")
+	w.Header().Set("Content-Encoding", "gzip")
+	compressed := gzip.NewWriter(w)
+	if err := errors.Join(json.NewEncoder(compressed).Encode(document), compressed.Close()); err != nil {
+		slog.Warn("could not send response", "error", err)
+	}
+}
+
+// getPhoto serves pictures by vehicle, so visitors can only make the server
+// download addresses that are part of its own data.
+func (s *Server) getPhoto(urls map[string]string) http.HandlerFunc {
+	return func(w http.ResponseWriter, r *http.Request) {
+		url := urls[r.PathValue("id")]
+		if url == "" {
+			writeError(w, http.StatusNotFound, "There is no picture of that vehicle.")
+			return
+		}
+		file, err := s.Photos.Path(r.Context(), url)
+		if errors.Is(err, photos.ErrUnavailable) {
+			w.Header().Set("Cache-Control", "no-store")
+			writeError(w, http.StatusBadGateway, "The picture could not be downloaded. Try again later.")
+			return
+		}
+		if err != nil {
+			serverError(w, r, err)
+			return
+		}
+		w.Header().Set("Cache-Control", "public, max-age=604800")
+		http.ServeFile(w, r, file)
+	}
 }
 
 func (s *Server) listNotes(w http.ResponseWriter, _ *http.Request) {

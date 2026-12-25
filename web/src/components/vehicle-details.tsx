@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
-import { formatMoney, formatValue, UNKNOWN } from "../format";
-import type { Catalog, Field, Vehicle } from "../types";
+import { formatMoney, formatPriceRange, formatValue, UNKNOWN } from "../format";
+import type { Catalog, Field, Part, Vehicle } from "../types";
+import { photoCaption, VehiclePhoto } from "./vehicle-photo";
 
 interface Props {
     catalog: Catalog;
@@ -19,7 +20,10 @@ export function VehicleDetails({ catalog, vehicle, onClose, onAddNote }: Props) 
 
     const sourceName = (id: string) => catalog.sources.find((source) => source.id === id)?.name ?? id;
     const groups = Map.groupBy(catalog.fields, (field) => field.group);
-    const spawns = Map.groupBy(vehicle.spawns, ({ area, detail }) => (detail ? `${area}: ${detail}` : area));
+    const places = Map.groupBy(vehicle.spawns, ({ area, detail }) => (detail ? `${area}: ${detail}` : area));
+    const placesBySource = Map.groupBy(places, ([, reports]) =>
+        reports.map(({ sourceId }) => sourceName(sourceId)).join(", "),
+    );
     const checked = catalog.modificationTypes.filter(({ key }) => vehicle.modifications[key]);
 
     return (
@@ -37,17 +41,31 @@ export function VehicleDetails({ catalog, vehicle, onClose, onAddNote }: Props) 
                         ×
                     </button>
                 </header>
+                {vehicle.photo && (
+                    <figure>
+                        <VehiclePhoto vehicle={vehicle} />
+                        <figcaption>
+                            {vehicle.attributes.baseVehicle && `Pictured: ${photoCaption(vehicle)}. `}
+                            Picture from{" "}
+                            <a href={vehicle.photo} target="_blank" rel="noreferrer">
+                                LeonidaPedia
+                            </a>
+                        </figcaption>
+                    </figure>
+                )}
                 <button type="button" className="primary" onClick={onAddNote}>
                     Add a field note
                 </button>
 
                 <section>
                     <h3>Where to find it</h3>
-                    {vehicle.spawns.length === 0 && <p className="hint">No spawn areas recorded yet.</p>}
+                    {vehicle.spawns.length === 0 && (
+                        <p className="hint">{vehicle.attributes.acquisition ?? "No spawn areas recorded yet."}</p>
+                    )}
                     <ul>
-                        {[...spawns].map(([place, reports]) => (
-                            <li key={place}>
-                                {place} <small>{reports.map(({ sourceId }) => sourceName(sourceId)).join(", ")}</small>
+                        {[...placesBySource].map(([sources, entries]) => (
+                            <li key={sources}>
+                                {entries.map(([place]) => place).join(", ")} <small>{sources}</small>
                             </li>
                         ))}
                     </ul>
@@ -79,9 +97,10 @@ export function VehicleDetails({ catalog, vehicle, onClose, onAddNote }: Props) 
                                     <li key={key} className={modification.supported ? "yes" : "no"}>
                                         <strong>{label}</strong> {modification.supported ? "Yes" : "No"}
                                         {modification.price !== undefined &&
-                                            `, ${optionCount > 1 ? "from " : ""}${formatMoney(modification.price)}`}
+                                            `, ${formatPriceRange(modification.price, modification.maxPrice)}`}
                                         {optionCount > 1 && ` (${optionCount} options)`}
                                         {modification.shop && ` at ${modification.shop}`}
+                                        <PartNames parts={modification.parts} />
                                         <UpgradedStats fields={catalog.fields} stats={modification.upgraded} />
                                         <small>
                                             {sourceName(modification.sourceId)}, {modification.checkedOn}
@@ -105,6 +124,23 @@ export function VehicleDetails({ catalog, vehicle, onClose, onAddNote }: Props) 
                 ))}
             </div>
         </dialog>
+    );
+}
+
+function PartNames({ parts = [] }: { parts?: Part[] }) {
+    return (
+        parts.length > 0 && (
+            <details>
+                <summary>{parts.length === 1 ? "Show the part" : "Show the parts"}</summary>
+                <ul>
+                    {parts.map(({ name, price }, index) => (
+                        <li key={index}>
+                            <span>{name}</span> {price !== undefined && formatMoney(price)}
+                        </li>
+                    ))}
+                </ul>
+            </details>
+        )
     );
 }
 

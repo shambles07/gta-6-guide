@@ -24,6 +24,7 @@ type Layer struct {
 type Record struct {
 	Name          string                  `json:"name"`
 	URL           string                  `json:"url,omitempty"`
+	Photo         string                  `json:"photo,omitempty"`
 	CheckedOn     string                  `json:"checkedOn,omitempty"`
 	Attributes    map[string]any          `json:"attributes,omitempty"`
 	Upgraded      map[string]float64      `json:"upgraded,omitempty"`
@@ -33,13 +34,22 @@ type Record struct {
 }
 
 // Modification records whether a vehicle accepts a modification type. When
-// several parts fit, Options counts them and Price is the cheapest.
+// several parts fit, Options counts them, and Price and MaxPrice are the
+// cheapest and dearest.
 type Modification struct {
 	Supported bool               `json:"supported"`
 	Options   int                `json:"options,omitempty"`
 	Price     *float64           `json:"price,omitempty"`
+	MaxPrice  *float64           `json:"maxPrice,omitempty"`
+	Parts     []Part             `json:"parts,omitempty"`
 	Shop      string             `json:"shop,omitempty"`
 	Upgraded  map[string]float64 `json:"upgraded,omitempty"`
+}
+
+// Part is one part that fits the vehicle.
+type Part struct {
+	Name  string   `json:"name"`
+	Price *float64 `json:"price,omitempty"`
 }
 
 // Spawn describes somewhere the vehicle has been found.
@@ -79,6 +89,7 @@ type SourcedSpawn struct {
 type Vehicle struct {
 	ID            string                         `json:"id"`
 	Name          string                         `json:"name"`
+	Photo         string                         `json:"photo,omitempty"`
 	Attributes    map[string]any                 `json:"attributes"`
 	Observations  map[string][]Observation       `json:"observations"`
 	Conflicts     []string                       `json:"conflicts"`

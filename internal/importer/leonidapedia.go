@@ -15,6 +15,7 @@ import (
 	"math"
 	"regexp"
 	"slices"
+	"strconv"
 	"strings"
 
 	"github.com/shambles07/gta-6-guide/internal/vehicle"
@@ -37,29 +38,9 @@ const (
 	// with published drive types: 160 of 169 agree.
 	frontDriveShare = "0x241B25DE"
 
-	spawnAreasPerVehicle = 5
+	spawnAreasPerVehicle = 8
 	maxLineSize          = 32 << 20
 )
-
-// partCategories maps the shop's hashed categories to modification types.
-// Towing parts share one category, so towingParts tells them apart by name.
-var partCategories = map[string]string{
-	"0x87BD310C": "spoiler", "0x9A003BD4": "front-bumper", "0xF45D7091": "rear-bumper",
-	"0xC960637C": "bull-bar", "0xE2B321F8": "hood", "0x087AEEFA": "side-skirts",
-	"0x9F4D2E36": "side-skirts", "0xF18C8BF9": "exhaust", "0xC3570C9D": "roof",
-	"0xB46AF632": "roof-rack", "0x5CDD495F": "roof-scoop", "0xD70C135D": "roof-lights",
-	"0xE6C31522": "splitter", "0xEEE5E56D": "diffuser", "0x16513903": "canards",
-	"0xAFF22527": "side-steps", "0x63E5615D": "skid-plate", "0x887D350A": "bed-cage",
-	"0xCE3C6463": "spare-wheel", "0xA3B41016": "intake", "0x67D18E29": "intake",
-	"0xCD8E2E96": "roll-cage", "0xAE012E1D": "wheelie-bar", "0xB4968B29": "drag-chute",
-	"0xA7DC3D83": "windshield", "0x8068FDF0": "handguards", "0x6946D5BA": "sissy-bar",
-	"0x6C58F3B5": "sump-guard",
-}
-
-var towingParts = map[string]string{
-	"Winch": "winch", "Tow Hitch": "tow-hitch", "Ball Tow Hitch": "tow-hitch",
-	"Tow Hook": "tow-hook", "Bolted Tow Hook": "tow-hook",
-}
 
 var pediaRatings = map[string]string{
 	"Speed": "speed", "Acceleration": "acceleration", "Asphalt Handling": "handling",
@@ -93,7 +74,13 @@ type pediaHandling struct {
 		Electric *bool    `json:"electric"`
 		Power    *struct {
 			Horsepower float64 `json:"hp"`
+			RPM        float64 `json:"at_rpm"`
 		} `json:"derived_peak_power"`
+		Torque       *float64  `json:"engine_torque_multiplier"`
+		BrakeForce   *float64  `json:"brake_force"`
+		Handbrake    *float64  `json:"handbrake_force"`
+		SteeringLock *float64  `json:"steering_lock_rad"`
+		GearRatios   []float64 `json:"gear_ratios"`
 	} `json:"summary"`
 	Effective map[string]json.RawMessage `json:"effective"`
 }
@@ -114,12 +101,22 @@ type pediaTransaction struct {
 }
 
 type pediaSpawns struct {
-	Model   string `json:"model"`
-	Entries []struct {
-		Near   string   `json:"near"`
-		Share  float64  `json:"share_in_set"`
-		Weight *float64 `json:"set_weight"`
-	} `json:"entries"`
+	Model   string            `json:"model"`
+	Entries []pediaSpawnEntry `json:"entries"`
+}
+
+type pediaSpawnEntry struct {
+	Near   string   `json:"near"`
+	County string   `json:"county"`
+	Share  float64  `json:"share_in_set"`
+	Weight *float64 `json:"set_weight"`
+}
+
+func (e pediaSpawnEntry) weight() float64 {
+	if e.Weight == nil {
+		return 1
+	}
+	return *e.Weight
 }
 
 // pediaData is the part of the downloads that the guide uses.
@@ -153,27 +150,13 @@ func LeonidaPedia(ctx context.Context) (vehicle.Layer, error) {
 }
 
 func downloadPedia(ctx context.Context) (pediaData, error) {
-	var catalog struct {
-		Items []pediaDownload `json:"items"`
-	}
-	if err := getJSON(ctx, pediaCatalog, nil, &catalog); err != nil {
+	archives, err := openArchives(ctx, "data-vehicles", "data-shops", "data-peds-and-spawns", "data-models-manifest")
+	if err != nil {
 		return pediaData{}, err
-	}
-	archives := map[string]*zip.Reader{}
-	for _, id := range []string{"data-vehicles", "data-shops", "data-peds-and-spawns", "data-models-manifest"} {
-		index := slices.IndexFunc(catalog.Items, func(d pediaDownload) bool { return d.ID == id })
-		if index < 0 {
-			return pediaData{}, fmt.Errorf("LeonidaPedia no longer lists %q", id)
-		}
-		archive, err := catalog.Items[index].open(ctx)
-		if err != nil {
-			return pediaData{}, fmt.Errorf("%s: %w", id, err)
-		}
-		archives[id] = archive
 	}
 
 	var result pediaData
-	err := errors.Join(
+	err = errors.Join(
 		readLines(archives["data-vehicles"], "menu_vehicles.jsonl", &result.vehicles),
 		readLines(archives["data-vehicles"], "handling.jsonl", &result.handling),
 		readLines(archives["data-vehicles"], "vehicle_mods.jsonl", &result.parts),
@@ -190,6 +173,29 @@ func downloadPedia(ctx context.Context) (pediaData, error) {
 		return nil
 	})
 	return result, err
+}
+
+// openArchives downloads the named archives from LeonidaPedia's index.
+func openArchives(ctx context.Context, ids ...string) (map[string]*zip.Reader, error) {
+	var catalog struct {
+		Items []pediaDownload `json:"items"`
+	}
+	if err := getJSON(ctx, pediaCatalog, nil, &catalog); err != nil {
+		return nil, err
+	}
+	archives := map[string]*zip.Reader{}
+	for _, id := range ids {
+		index := slices.IndexFunc(catalog.Items, func(d pediaDownload) bool { return d.ID == id })
+		if index < 0 {
+			return nil, fmt.Errorf("LeonidaPedia no longer lists %q", id)
+		}
+		archive, err := catalog.Items[index].open(ctx)
+		if err != nil {
+			return nil, fmt.Errorf("%s: %w", id, err)
+		}
+		archives[id] = archive
+	}
+	return archives, nil
 }
 
 type pediaDownload struct {
@@ -245,9 +251,9 @@ func pediaRecords(source pediaData) []vehicle.Record {
 			handlingByID[id] = handling
 		}
 	}
-	spawnsByModel := map[string][]vehicle.Spawn{}
+	spawnsByModel := map[string]pediaSpawns{}
 	for _, spawns := range source.spawns {
-		spawnsByModel[strings.ToLower(spawns.Model)] = spawns.likeliestAreas()
+		spawnsByModel[strings.ToLower(spawns.Model)] = spawns
 	}
 	fitted := fitParts(source.parts, names, partWords(source.models, names))
 	traced := fullyTracedTypes(source.parts, fitted)
@@ -275,6 +281,9 @@ func pediaRecords(source pediaData) []vehicle.Record {
 		}
 		if item.Standout {
 			record.Attributes["standoutSet"] = item.Class
+			if place := cmp.Or(item.Where, item.How); place != "" {
+				record.Attributes["acquisition"] = capitalise(place)
+			}
 			if item.How == "found" {
 				record.Spawns = foundSpawn(item.Where)
 			}
@@ -286,7 +295,10 @@ func pediaRecords(source pediaData) []vehicle.Record {
 			model := strings.ToLower(handling.Handling)
 			record.Attributes["class"] = vehicleClass(item, handling)
 			record.Attributes["security"] = securityLevel(item.Description)
-			record.Spawns = spawnsByModel[model]
+			record.Spawns = spawnsByModel[model].likeliestAreas()
+			if county := spawnsByModel[model].likeliestCounty(); county != "" {
+				record.Attributes["county"] = county
+			}
 			record.Modifications = modifications(fitted[model], traced)
 			addPrices(record.Attributes, item.Name, source.prices)
 		}
@@ -312,11 +324,22 @@ func (h pediaHandling) attributes() map[string]any {
 	set("gears", h.Summary.Gears, 0)
 	set("fuelTankLitres", h.Summary.Fuel, 0)
 	set("gearLimitMph", h.Summary.LimitMph, 0)
+	set("brakeForce", h.Summary.BrakeForce, 2)
+	set("handbrakeForce", h.Summary.Handbrake, 2)
 	if h.Summary.Power != nil {
 		set("peakPowerHp", &h.Summary.Power.Horsepower, 0)
+		set("peakPowerRpm", &h.Summary.Power.RPM, 0)
+		set("peakTorqueNm", h.Summary.Torque, 0)
+	}
+	if h.Summary.SteeringLock != nil {
+		degrees := *h.Summary.SteeringLock * 180 / math.Pi
+		set("steeringLockDegrees", &degrees, 0)
 	}
 	if h.Summary.Electric != nil {
 		attributes["electric"] = *h.Summary.Electric
+	}
+	if ratios := forwardRatios(h.Summary.GearRatios); ratios != "" {
+		attributes["gearRatios"] = ratios
 	}
 
 	var wheels map[string]any
@@ -326,6 +349,17 @@ func (h pediaHandling) attributes() map[string]any {
 		}
 	}
 	return attributes
+}
+
+// forwardRatios lists the forward gears. The game stores reverse first.
+func forwardRatios(ratios []float64) string {
+	forward := []string{}
+	for _, ratio := range ratios {
+		if ratio > 0 {
+			forward = append(forward, strconv.FormatFloat(ratio, 'f', 2, 64))
+		}
+	}
+	return strings.Join(forward, " / ")
 }
 
 func drivetrain(frontShare float64) string {
@@ -417,32 +451,43 @@ func trailingYear(name string) string {
 	return name
 }
 
-// likeliestAreas ranks areas by how often traffic there should include the
-// vehicle, adding up its share in every spawn zone.
+// likeliestAreas lists the areas where traffic should include the vehicle most.
 func (s pediaSpawns) likeliestAreas() []vehicle.Spawn {
-	scores := map[string]float64{}
+	areas := map[string]float64{}
 	for _, entry := range s.Entries {
-		if entry.Near == "" {
-			continue
-		}
-		weight := 1.0
-		if entry.Weight != nil {
-			weight = *entry.Weight
-		}
-		scores[entry.Near] += entry.Share * weight
+		areas[entry.Near] += entry.Share * entry.weight()
 	}
-	areas := make([]string, 0, len(scores))
-	for area := range scores {
-		areas = append(areas, area)
-	}
-	slices.SortFunc(areas, func(a, b string) int {
-		return cmp.Or(cmp.Compare(scores[b], scores[a]), strings.Compare(a, b))
-	})
+	ranked := rankedKeys(areas)
 	spawns := []vehicle.Spawn{}
-	for _, area := range areas[:min(len(areas), spawnAreasPerVehicle)] {
+	for _, area := range ranked[:min(len(ranked), spawnAreasPerVehicle)] {
 		spawns = append(spawns, vehicle.Spawn{Area: area})
 	}
 	return spawns
+}
+
+func (s pediaSpawns) likeliestCounty() string {
+	counties := map[string]float64{}
+	for _, entry := range s.Entries {
+		counties[entry.County] += entry.Share * entry.weight()
+	}
+	if ranked := rankedKeys(counties); len(ranked) > 0 {
+		return ranked[0]
+	}
+	return ""
+}
+
+// rankedKeys sorts the named entries from the highest score to the lowest.
+func rankedKeys(scores map[string]float64) []string {
+	keys := []string{}
+	for key := range scores {
+		if key != "" {
+			keys = append(keys, key)
+		}
+	}
+	slices.SortFunc(keys, func(a, b string) int {
+		return cmp.Or(cmp.Compare(scores[b], scores[a]), strings.Compare(a, b))
+	})
+	return keys
 }
 
 // foundSpawn turns "Found in a garage in La Perle" into a spawn in La Perle.
@@ -451,66 +496,11 @@ func foundSpawn(where string) []vehicle.Spawn {
 	if match == nil {
 		return nil
 	}
-	return []vehicle.Spawn{{Area: match[1], Detail: strings.ToUpper(where[:1]) + where[1:]}}
+	return []vehicle.Spawn{{Area: match[1], Detail: capitalise(where)}}
 }
 
-func partType(part modPart) (string, bool) {
-	if kind, towing := towingParts[part.Name]; towing {
-		return kind, true
-	}
-	kind, known := partCategories[part.Category]
-	return kind, known
-}
-
-// fullyTracedTypes returns the types whose every part was linked to a vehicle.
-// Only for these does a missing link prove that a vehicle has no such part.
-func fullyTracedTypes(parts []modPart, fitted map[string][]modPart) []string {
-	linked := map[string]bool{}
-	for _, vehicleParts := range fitted {
-		for _, part := range vehicleParts {
-			linked[part.ID] = true
-		}
-	}
-	untraced := map[string]bool{}
-	for _, part := range parts {
-		if kind, known := partType(part); known {
-			untraced[kind] = untraced[kind] || !linked[part.ID]
-		}
-	}
-	traced := []string{}
-	for kind, missing := range untraced {
-		if !missing {
-			traced = append(traced, kind)
-		}
-	}
-	return traced
-}
-
-// modifications summarises the parts that fit one vehicle. Vehicles without any
-// parts stay unknown, because the game may simply not let you modify them.
-func modifications(parts []modPart, traced []string) map[string]vehicle.Modification {
-	if len(parts) == 0 {
-		return nil
-	}
-	result := map[string]vehicle.Modification{}
-	for _, kind := range traced {
-		result[kind] = vehicle.Modification{Supported: false}
-	}
-	for _, part := range parts {
-		kind, known := partType(part)
-		// Stock parts put the original back, so they are not an upgrade.
-		if !known || strings.HasPrefix(part.Name, "Stock ") {
-			continue
-		}
-		current := result[kind]
-		current.Supported = true
-		current.Options++
-		if part.Price != nil && (current.Price == nil || *part.Price < *current.Price) {
-			current.Price = part.Price
-		}
-		result[kind] = current
-	}
-	return result
+func capitalise(text string) string {
+	return strings.ToUpper(text[:1]) + text[1:]
 }
 
 func roundTo(value float64, digits int) float64 {

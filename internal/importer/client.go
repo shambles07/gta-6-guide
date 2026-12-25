@@ -45,7 +45,8 @@ func getBytes(ctx context.Context, url string, headers map[string]string) ([]byt
 	if err != nil {
 		return nil, err
 	}
-	if response.StatusCode != http.StatusOK {
+	// A partial response is expected only when the caller asked for a range.
+	if response.StatusCode != http.StatusOK && response.StatusCode != http.StatusPartialContent {
 		return nil, fmt.Errorf("%s returned %s: %.300s", request.URL.Host, response.Status, body)
 	}
 	return body, nil

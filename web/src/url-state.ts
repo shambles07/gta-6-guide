@@ -1,6 +1,8 @@
 import type { Filter } from "./filters";
 
-export type View = "best" | "table" | "notes";
+const VIEWS = ["best", "table", "mods", "notes"] as const;
+
+export type View = (typeof VIEWS)[number];
 
 export interface UrlState {
     view: View;
@@ -8,6 +10,8 @@ export interface UrlState {
     showUpgraded: boolean;
     sort: { id: string; desc: boolean } | null;
     filters: Filter[];
+    /** The vehicle type chosen on the modifications page. */
+    vehicleType: string;
 }
 
 const FILTER_PREFIXES = { choice: "is.", range: "in.", text: "has." } as const;
@@ -52,13 +56,13 @@ function filterValue(filter: Filter): string {
 
 export function parseUrl(query: string): UrlState {
     const parameters = new URLSearchParams(query);
-    const view = parameters.get("view");
     const sort = parameters.get("sort");
     return {
-        view: view === "table" || view === "notes" ? view : "best",
+        view: VIEWS.find((view) => view === parameters.get("view")) ?? "best",
         search: parameters.get("q") ?? "",
         showUpgraded: parameters.get("stats") === "upgraded",
         sort: sort ? { id: sort.replace(/^-/, ""), desc: sort.startsWith("-") } : null,
+        vehicleType: parameters.get("type") ?? "",
         filters: [...parameters].flatMap(([name, value]) => parseFilter(name, value) ?? []),
     };
 }
@@ -67,6 +71,9 @@ export function buildUrl(state: UrlState): string {
     const parameters = new URLSearchParams();
     if (state.view !== "best") {
         parameters.set("view", state.view);
+    }
+    if (state.vehicleType) {
+        parameters.set("type", state.vehicleType);
     }
     if (state.search) {
         parameters.set("q", state.search);

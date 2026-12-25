@@ -11,6 +11,7 @@ import (
 	"github.com/shambles07/gta-6-guide/data"
 	"github.com/shambles07/gta-6-guide/internal/catalog"
 	"github.com/shambles07/gta-6-guide/internal/fieldnotes"
+	"github.com/shambles07/gta-6-guide/internal/photos"
 	"github.com/shambles07/gta-6-guide/internal/vehicle"
 )
 
@@ -26,8 +27,12 @@ func newHandler(t *testing.T, directory string) http.Handler {
 	if err != nil {
 		t.Fatal(err)
 	}
+	pictures, err := photos.Open(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
 	server := Server{
-		Reference: reference, Notes: notes, Version: "test",
+		Reference: reference, Notes: notes, Photos: pictures, Version: "test",
 		Website: fstest.MapFS{"index.html": {Data: []byte("<title>Guide</title>")}},
 	}
 	return server.Handler()
@@ -126,5 +131,38 @@ func TestScreenshotLifecycle(t *testing.T) {
 	}
 	if response := send(handler, "GET", image, ""); response.Code != http.StatusNotFound {
 		t.Error("deleting a note should delete its screenshot")
+	}
+}
+
+func TestPhotosComeOnlyFromKnownVehicles(t *testing.T) {
+	picture := "RIFF\x00\x00\x00\x00WEBPVP8 "
+	remote := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
+		_, _ = w.Write([]byte(picture))
+	}))
+	defer remote.Close()
+	directory := t.TempDir()
+	notes, err := fieldnotes.Open(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	pictures, err := photos.Open(directory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	server := Server{
+		Reference: catalog.Reference{Layers: []vehicle.Layer{{
+			Vehicles: []vehicle.Record{{Name: "Bison", Photo: remote.URL}, {Name: "Dump"}},
+		}}},
+		Notes: notes, Photos: pictures, Website: fstest.MapFS{},
+	}
+	handler := server.Handler()
+	if response := send(handler, "GET", "/api/photos/bison", ""); response.Code != http.StatusOK ||
+		response.Header().Get("Content-Type") != "image/webp" || response.Body.String() != picture {
+		t.Errorf("got %d %q", response.Code, response.Header().Get("Content-Type"))
+	}
+	for _, id := range []string{"dump", "unknown"} {
+		if response := send(handler, "GET", "/api/photos/"+id, ""); response.Code != http.StatusNotFound {
+			t.Errorf("%s: got %d", id, response.Code)
+		}
 	}
 }

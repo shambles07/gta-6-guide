@@ -22,6 +22,7 @@ import (
 	"github.com/shambles07/gta-6-guide/internal/fieldnotes"
 	"github.com/shambles07/gta-6-guide/internal/httpserver"
 	"github.com/shambles07/gta-6-guide/internal/importer"
+	"github.com/shambles07/gta-6-guide/internal/photos"
 	"github.com/shambles07/gta-6-guide/internal/vehicle"
 	"github.com/shambles07/gta-6-guide/web"
 )
@@ -37,7 +38,7 @@ Commands:
   serve             Run the website (default)
   import vice-city  Download full vehicle data using VICE_CITY_API_KEY
   import SOURCE     Refresh bundled data (for maintainers): fandom, gta-atlas,
-                    or leonidapedia
+                    leonidapedia, or leonidapedia-models
   validate          Check the bundled data
   healthcheck       Check that a running server responds
   version           Show the version
@@ -124,6 +125,10 @@ func serve(ctx context.Context, arguments []string) error {
 	if err != nil {
 		return fmt.Errorf("opening field notes: %w", err)
 	}
+	pictures, err := photos.Open(parsed.dataDir)
+	if err != nil {
+		return fmt.Errorf("opening the picture folder: %w", err)
+	}
 	imported, err := loadImport(reference.Schema, filepath.Join(parsed.dataDir, importFile))
 	if err != nil {
 		return err
@@ -137,7 +142,7 @@ func serve(ctx context.Context, arguments []string) error {
 	}
 
 	application := httpserver.Server{
-		Reference: reference, Imported: imported, Notes: notes, Website: website, Version: version,
+		Reference: reference, Imported: imported, Notes: notes, Photos: pictures, Website: website, Version: version,
 	}
 	server := &http.Server{
 		Handler:           application.Handler(),
@@ -193,7 +198,7 @@ func loadImport(schema catalog.Schema, path string) ([]vehicle.Layer, error) {
 
 func importData(ctx context.Context, arguments []string) error {
 	if len(arguments) == 0 {
-		return errors.New("choose what to import: vice-city, fandom, gta-atlas, or leonidapedia")
+		return errors.New("choose what to import: vice-city, fandom, gta-atlas, leonidapedia, or leonidapedia-models")
 	}
 	parsed, err := parseOptions("import", arguments[1:])
 	if err != nil {
@@ -218,6 +223,9 @@ func importData(ctx context.Context, arguments []string) error {
 	case "leonidapedia":
 		path = bundledSource("leonidapedia.json")
 		layer, err = importer.LeonidaPedia(ctx)
+	case "leonidapedia-models":
+		path = bundledSource("leonidapedia-models.json")
+		layer, err = importer.PediaModels(ctx)
 	default:
 		return fmt.Errorf("unknown source %q", arguments[0])
 	}
