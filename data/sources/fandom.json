@@ -1,0 +1,2347 @@
+{
+    "source": {
+        "id": "fandom",
+        "name": "GTA Wiki on Fandom",
+        "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+        "licence": "CC BY-SA 3.0"
+    },
+    "checkedOn": "2026-12-25",
+    "vehicles": [
+        {
+            "name": "Obey 8F Drafter",
+            "url": "https://gta.fandom.com/wiki/8F_Drafter",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 8,
+                "manufacturer": "Obey",
+                "massKg": 1800
+            }
+        },
+        {
+            "name": "Declasse Akane",
+            "url": "https://gta.fandom.com/wiki/Akane",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 6,
+                "manufacturer": "Declasse",
+                "massKg": 1295
+            }
+        },
+        {
+            "name": "Übermacht APOC",
+            "url": "https://gta.fandom.com/wiki/Apoc",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 6,
+                "manufacturer": "Übermacht",
+                "massKg": 1710
+            }
+        },
+        {
+            "name": "Dundreary Arcturus '93",
+            "url": "https://gta.fandom.com/wiki/Arcturus",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 4,
+                "manufacturer": "Dundreary",
+                "massKg": 1700,
+                "modelYear": 1993
+            }
+        },
+        {
+            "name": "Dinka Blista '85",
+            "url": "https://gta.fandom.com/wiki/Blista_Compact",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Dinka",
+                "modelYear": 1985
+            }
+        },
+        {
+            "name": "Übermacht Cypher",
+            "url": "https://gta.fandom.com/wiki/Cypher",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Übermacht"
+            }
+        },
+        {
+            "name": "Annis Elegy '90",
+            "url": "https://gta.fandom.com/wiki/Elegy_Retro_Custom",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Annis",
+                "modelYear": 1990
+            }
+        },
+        {
+            "name": "Fathom FR36",
+            "url": "https://gta.fandom.com/wiki/FR36",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Fathom"
+            }
+        },
+        {
+            "name": "Karin Futo '85",
+            "url": "https://gta.fandom.com/wiki/Futo",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Karin",
+                "modelYear": 1985
+            }
+        },
+        {
+            "name": "Vapid Hustler '32",
+            "url": "https://gta.fandom.com/wiki/Hustler",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Vapid",
+                "modelYear": 1932
+            }
+        },
+        {
+            "name": "Willard Lasso '90",
+            "url": "https://gta.fandom.com/wiki/Lasso",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Willard",
+                "modelYear": 1990
+            }
+        },
+        {
+            "name": "Ascot Paragon",
+            "url": "https://gta.fandom.com/wiki/Paragon",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 8,
+                "manufacturer": "Ascot",
+                "massKg": 2160
+            }
+        },
+        {
+            "name": "Maibatsu Penumbra",
+            "url": "https://gta.fandom.com/wiki/Penumbra",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "Maibatsu Penumbra FF '97",
+            "url": "https://gta.fandom.com/wiki/Penumbra_FF",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Maibatsu",
+                "modelYear": 1997
+            }
+        },
+        {
+            "name": "Imponte Ruiner '82",
+            "url": "https://gta.fandom.com/wiki/Ruiner",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Imponte",
+                "modelYear": 1982
+            }
+        },
+        {
+            "name": "Benefactor Schutzen",
+            "url": "https://gta.fandom.com/wiki/Schutzen",
+            "attributes": {
+                "class": "Coupes",
+                "gears": 7,
+                "manufacturer": "Benefactor",
+                "massKg": 2250
+            }
+        },
+        {
+            "name": "Emperor Vectre",
+            "url": "https://gta.fandom.com/wiki/Vectre",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Emperor"
+            }
+        },
+        {
+            "name": "Buckingham Windsor Drop",
+            "url": "https://gta.fandom.com/wiki/Windsor_Drop",
+            "attributes": {
+                "class": "Coupes",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Declasse Bobcat 500 '55",
+            "url": "https://gta.fandom.com/wiki/Bobcat_500",
+            "attributes": {
+                "class": "Muscle",
+                "gears": 3,
+                "manufacturer": "Declasse",
+                "massKg": 1640,
+                "modelYear": 1955
+            }
+        },
+        {
+            "name": "Albany Buccaneer '65",
+            "url": "https://gta.fandom.com/wiki/Buccaneer",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Albany",
+                "modelYear": 1965
+            }
+        },
+        {
+            "name": "Dundreary Chino '65",
+            "url": "https://gta.fandom.com/wiki/Chino",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Dundreary",
+                "modelYear": 1965
+            }
+        },
+        {
+            "name": "Invetero Coquette '64",
+            "url": "https://gta.fandom.com/wiki/Coquette_Classic",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Invetero",
+                "modelYear": 1964
+            }
+        },
+        {
+            "name": "Albany Devanity '59",
+            "url": "https://gta.fandom.com/wiki/Devanity",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Albany",
+                "modelYear": 1959
+            }
+        },
+        {
+            "name": "Schyster Deviant '72",
+            "url": "https://gta.fandom.com/wiki/Deviant",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Schyster",
+                "modelYear": 1972
+            }
+        },
+        {
+            "name": "Vapid Dominator",
+            "url": "https://gta.fandom.com/wiki/Dominator",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Dominator '65",
+            "url": "https://gta.fandom.com/wiki/65_Dominator",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid",
+                "modelYear": 1965
+            }
+        },
+        {
+            "name": "Vapid Dominator ASP",
+            "url": "https://gta.fandom.com/wiki/Dominator_ASP",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Dominator GT",
+            "url": "https://gta.fandom.com/wiki/Dominator_GT",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Ganado '70",
+            "url": "https://gta.fandom.com/wiki/Ganado",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid",
+                "modelYear": 1970
+            }
+        },
+        {
+            "name": "Bravado Gauntlet Custom '69",
+            "url": "https://gta.fandom.com/wiki/Gauntlet_Classic_Custom",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Bravado",
+                "modelYear": 1969
+            }
+        },
+        {
+            "name": "Bravado Gauntlet Hellfire",
+            "url": "https://gta.fandom.com/wiki/Gauntlet_Hellfire",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Albany Hermes '50",
+            "url": "https://gta.fandom.com/wiki/Hermes",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Albany",
+                "modelYear": 1950
+            }
+        },
+        {
+            "name": "Albany Manana '77",
+            "url": "https://gta.fandom.com/wiki/Manana",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Albany",
+                "modelYear": 1977
+            }
+        },
+        {
+            "name": "Imponte Phoenix '77",
+            "url": "https://gta.fandom.com/wiki/Phoenix",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Imponte",
+                "modelYear": 1977
+            }
+        },
+        {
+            "name": "Declasse Picador '72",
+            "url": "https://gta.fandom.com/wiki/Picador",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse",
+                "modelYear": 1972
+            }
+        },
+        {
+            "name": "Vapid Slamvan '56",
+            "url": "https://gta.fandom.com/wiki/Slamvan",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Vapid",
+                "modelYear": 1956
+            }
+        },
+        {
+            "name": "Classique Stallion '68",
+            "url": "https://gta.fandom.com/wiki/Stallion",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Classique",
+                "modelYear": 1968
+            }
+        },
+        {
+            "name": "Stanier '55",
+            "url": "https://gta.fandom.com/wiki/55_Stanier",
+            "attributes": {
+                "class": "Muscle",
+                "modelYear": 1955
+            }
+        },
+        {
+            "name": "Sirius Transgressor '67",
+            "url": "https://gta.fandom.com/wiki/Transgressor",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Sirius",
+                "modelYear": 1967
+            }
+        },
+        {
+            "name": "Declasse Tulip '72",
+            "url": "https://gta.fandom.com/wiki/Tulip",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse",
+                "modelYear": 1972
+            }
+        },
+        {
+            "name": "Declasse Tulip M-100 '78",
+            "url": "https://gta.fandom.com/wiki/Tulip_M-100",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse",
+                "modelYear": 1978
+            }
+        },
+        {
+            "name": "Declasse Vamos '74",
+            "url": "https://gta.fandom.com/wiki/Vamos",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse",
+                "modelYear": 1974
+            }
+        },
+        {
+            "name": "Declasse Vigero ZX Convertible",
+            "url": "https://gta.fandom.com/wiki/Vigero_ZX_Convertible",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Declasse Yosemite '67",
+            "url": "https://gta.fandom.com/wiki/Yosemite",
+            "attributes": {
+                "class": "Muscle",
+                "manufacturer": "Declasse",
+                "modelYear": 1967
+            }
+        },
+        {
+            "name": "BF Bandito '77",
+            "url": "https://gta.fandom.com/wiki/Bandito",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "BF",
+                "modelYear": 1977
+            }
+        },
+        {
+            "name": "Mer-Can Blast",
+            "url": "https://gta.fandom.com/wiki/Blast",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "Mer-Can"
+            }
+        },
+        {
+            "name": "Vapid Dominator Buggy '67",
+            "url": "https://gta.fandom.com/wiki/Dominator_Buggy",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "Vapid",
+                "modelYear": 1967
+            }
+        },
+        {
+            "name": "BF Injection '73",
+            "url": "https://gta.fandom.com/wiki/Injection",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "BF",
+                "modelYear": 1973
+            }
+        },
+        {
+            "name": "Vapid Marshall",
+            "url": "https://gta.fandom.com/wiki/Marshall",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Mer-Can Outlaw",
+            "url": "https://gta.fandom.com/wiki/Outlaw",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "Mer-Can"
+            }
+        },
+        {
+            "name": "Bravado Swamp Blaster",
+            "url": "https://gta.fandom.com/wiki/Swamp_Blaster",
+            "attributes": {
+                "class": "Off-Road",
+                "gears": 4,
+                "manufacturer": "Bravado",
+                "massKg": 5000
+            }
+        },
+        {
+            "name": "HVY Wastelander",
+            "url": "https://gta.fandom.com/wiki/Wastelander",
+            "attributes": {
+                "class": "Off-Road",
+                "manufacturer": "HVY"
+            }
+        },
+        {
+            "name": "Bravado Bison",
+            "url": "https://gta.fandom.com/wiki/Bison",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Bravado Bison 900 '95",
+            "url": "https://gta.fandom.com/wiki/Bison_900",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Bravado",
+                "modelYear": 1995
+            }
+        },
+        {
+            "name": "Bravado Bison 1800",
+            "url": "https://gta.fandom.com/wiki/Bison_1800",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Bravado Bison 3800",
+            "url": "https://gta.fandom.com/wiki/Bison_3800",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Declasse Bobcat XL '84",
+            "url": "https://gta.fandom.com/wiki/Bobcat_XL",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Declasse",
+                "modelYear": 1984
+            }
+        },
+        {
+            "name": "Vapid Caracara 4x4",
+            "url": "https://gta.fandom.com/wiki/Caracara_4x4",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Karin Contender",
+            "url": "https://gta.fandom.com/wiki/Contender",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Karin"
+            }
+        },
+        {
+            "name": "Vapid Montagne Pickup",
+            "url": "https://gta.fandom.com/wiki/Montagne_Pickup",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Declasse Rancher '86",
+            "url": "https://gta.fandom.com/wiki/Rancher",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Declasse",
+                "modelYear": 1986
+            }
+        },
+        {
+            "name": "Karin Rebel '84",
+            "url": "https://gta.fandom.com/wiki/Rebel",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Karin",
+                "modelYear": 1984
+            }
+        },
+        {
+            "name": "Vapid Reclaimer",
+            "url": "https://gta.fandom.com/wiki/Reclaimer",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Reclaimer '70",
+            "url": "https://gta.fandom.com/wiki/70_Reclaimer",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid",
+                "modelYear": 1970
+            }
+        },
+        {
+            "name": "Vapid Riata",
+            "url": "https://gta.fandom.com/wiki/Riata",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Sandking XL",
+            "url": "https://gta.fandom.com/wiki/Sandking_XL",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Sandking XT",
+            "url": "https://gta.fandom.com/wiki/Sandking_XT",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Declasse Walton '81",
+            "url": "https://gta.fandom.com/wiki/Walton",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Declasse",
+                "modelYear": 1981
+            }
+        },
+        {
+            "name": "Declasse Yosemite 1500",
+            "url": "https://gta.fandom.com/wiki/Yosemite_1500",
+            "attributes": {
+                "class": "Pickups",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Obey Animus",
+            "url": "https://gta.fandom.com/wiki/Animus",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Obey"
+            }
+        },
+        {
+            "name": "Karin Asterope GZ",
+            "url": "https://gta.fandom.com/wiki/Asterope_GZ",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Karin"
+            }
+        },
+        {
+            "name": "Bravado Bogan",
+            "url": "https://gta.fandom.com/wiki/Bogan",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Bravado Buffalo '07",
+            "url": "https://gta.fandom.com/wiki/Buffalo",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Bravado",
+                "modelYear": 2007
+            }
+        },
+        {
+            "name": "Bravado Buffalo '19",
+            "url": "https://gta.fandom.com/wiki/Buffalo_STX",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Bravado",
+                "modelYear": 2019
+            }
+        },
+        {
+            "name": "Dinka Chavos XS",
+            "url": "https://gta.fandom.com/wiki/Chavos_XS",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Dinka"
+            }
+        },
+        {
+            "name": "Albany Emperor '85",
+            "url": "https://gta.fandom.com/wiki/Emperor",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Albany",
+                "modelYear": 1985
+            }
+        },
+        {
+            "name": "Karin Feroci '98",
+            "url": "https://gta.fandom.com/wiki/Feroci",
+            "attributes": {
+                "class": "Sedans",
+                "gears": 5,
+                "manufacturer": "Karin",
+                "massKg": 1600,
+                "modelYear": 1998
+            }
+        },
+        {
+            "name": "BF Greta",
+            "url": "https://gta.fandom.com/wiki/Greta",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "BF"
+            }
+        },
+        {
+            "name": "Willard Grouse '92",
+            "url": "https://gta.fandom.com/wiki/Grouse",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Willard",
+                "modelYear": 1992
+            }
+        },
+        {
+            "name": "Declasse Impaler '20",
+            "url": "https://gta.fandom.com/wiki/20_Impaler",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Declasse",
+                "modelYear": 2020
+            }
+        },
+        {
+            "name": "Declasse Impaler '80",
+            "url": "https://gta.fandom.com/wiki/80_Impaler",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Declasse",
+                "modelYear": 1980
+            }
+        },
+        {
+            "name": "Declasse Impaler SZ '95",
+            "url": "https://gta.fandom.com/wiki/Impaler_SZ",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Declasse",
+                "modelYear": 1995
+            }
+        },
+        {
+            "name": "Karin Intruder",
+            "url": "https://gta.fandom.com/wiki/Intruder",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Karin"
+            }
+        },
+        {
+            "name": "Ocelot Jugular",
+            "url": "https://gta.fandom.com/wiki/Jugular",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Ocelot"
+            }
+        },
+        {
+            "name": "Vapid Lowline",
+            "url": "https://gta.fandom.com/wiki/Lowline",
+            "attributes": {
+                "class": "Sedans",
+                "gears": 6,
+                "manufacturer": "Vapid",
+                "massKg": 1980
+            }
+        },
+        {
+            "name": "Declasse Parkland '71",
+            "url": "https://gta.fandom.com/wiki/Parkland",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Declasse",
+                "modelYear": 1971
+            }
+        },
+        {
+            "name": "Schyster PMP 700",
+            "url": "https://gta.fandom.com/wiki/PMP_700",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Schyster"
+            }
+        },
+        {
+            "name": "Albany Primo",
+            "url": "https://gta.fandom.com/wiki/Primo",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Albany"
+            }
+        },
+        {
+            "name": "Coil Raiden",
+            "url": "https://gta.fandom.com/wiki/Raiden",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Coil"
+            }
+        },
+        {
+            "name": "Benefactor Schafter S",
+            "url": "https://gta.fandom.com/wiki/Schafter_S",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Benefactor"
+            }
+        },
+        {
+            "name": "Vapid Stanier '98",
+            "url": "https://gta.fandom.com/wiki/Stanier",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Vapid",
+                "modelYear": 1998
+            }
+        },
+        {
+            "name": "Vapid Stanier G2",
+            "url": "https://gta.fandom.com/wiki/Stanier_G2",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Dinka Sugoi",
+            "url": "https://gta.fandom.com/wiki/Sugoi",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Dinka"
+            }
+        },
+        {
+            "name": "Sirius Sungrazer '61",
+            "url": "https://gta.fandom.com/wiki/Sungrazer",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Sirius",
+                "modelYear": 1961
+            }
+        },
+        {
+            "name": "Obey Tailgater S",
+            "url": "https://gta.fandom.com/wiki/Tailgater_S",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Obey"
+            }
+        },
+        {
+            "name": "Albany V-STR",
+            "url": "https://gta.fandom.com/wiki/V-STR",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Albany"
+            }
+        },
+        {
+            "name": "Schyster Woodland '85",
+            "url": "https://gta.fandom.com/wiki/Woodland",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Schyster",
+                "modelYear": 1985
+            }
+        },
+        {
+            "name": "Willard Transient",
+            "url": "https://gta.fandom.com/wiki/Transient",
+            "attributes": {
+                "class": "Sedans",
+                "manufacturer": "Willard"
+            }
+        },
+        {
+            "name": "Bravado Banshee",
+            "url": "https://gta.fandom.com/wiki/Banshee",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Grotti Carbonizzare",
+            "url": "https://gta.fandom.com/wiki/Carbonizzare",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Grotti"
+            }
+        },
+        {
+            "name": "Pfister Comet '88",
+            "url": "https://gta.fandom.com/wiki/Comet_Retro_Custom",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Pfister",
+                "modelYear": 1988
+            }
+        },
+        {
+            "name": "Pfister Comet S2",
+            "url": "https://gta.fandom.com/wiki/Comet_S2_Cabrio",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Pfister"
+            }
+        },
+        {
+            "name": "Invetero Coquette",
+            "url": "https://gta.fandom.com/wiki/Coquette",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Invetero"
+            }
+        },
+        {
+            "name": "Invetero Coquette D10",
+            "url": "https://gta.fandom.com/wiki/Coquette_D10",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Invetero"
+            }
+        },
+        {
+            "name": "Pfister Growler",
+            "url": "https://gta.fandom.com/wiki/Growler",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Pfister"
+            }
+        },
+        {
+            "name": "Kit Car",
+            "url": "https://gta.fandom.com/wiki/Kit_Car",
+            "attributes": {
+                "class": "Sports"
+            }
+        },
+        {
+            "name": "Declasse Mamba GT '64",
+            "url": "https://gta.fandom.com/wiki/Mamba_GT",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Declasse",
+                "modelYear": 1964
+            }
+        },
+        {
+            "name": "Pfister Neon",
+            "url": "https://gta.fandom.com/wiki/Neon",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Pfister"
+            }
+        },
+        {
+            "name": "Benefactor Schafter V12",
+            "url": "https://gta.fandom.com/wiki/Schafter_V12",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Benefactor"
+            }
+        },
+        {
+            "name": "Übermacht Sentinel '85",
+            "url": "https://gta.fandom.com/wiki/Sentinel_Classic",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Übermacht",
+                "modelYear": 1985
+            }
+        },
+        {
+            "name": "Emperor Sultan",
+            "url": "https://gta.fandom.com/wiki/Sultan",
+            "attributes": {
+                "class": "Sports",
+                "manufacturer": "Emperor"
+            }
+        },
+        {
+            "name": "Grotti Cheetah '95",
+            "url": "https://gta.fandom.com/wiki/Cheetah_Classic",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Grotti",
+                "modelYear": 1995
+            }
+        },
+        {
+            "name": "Progen Emerus",
+            "url": "https://gta.fandom.com/wiki/Emerus",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Progen"
+            }
+        },
+        {
+            "name": "Piccia Furia",
+            "url": "https://gta.fandom.com/wiki/Furia",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Piccia"
+            }
+        },
+        {
+            "name": "Pegassi Infernus '96",
+            "url": "https://gta.fandom.com/wiki/Infernus_Classic",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Pegassi",
+                "modelYear": 1996
+            }
+        },
+        {
+            "name": "Grotti Itali RSX",
+            "url": "https://gta.fandom.com/wiki/Itali_RSX",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Grotti"
+            }
+        },
+        {
+            "name": "Pegassi Tempesta",
+            "url": "https://gta.fandom.com/wiki/Tempesta",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Pegassi"
+            }
+        },
+        {
+            "name": "Truffade Thrax",
+            "url": "https://gta.fandom.com/wiki/Thrax",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Truffade"
+            }
+        },
+        {
+            "name": "Pegassi Vitello",
+            "url": "https://gta.fandom.com/wiki/Vitello",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Pegassi"
+            }
+        },
+        {
+            "name": "Granforma Zorrusso",
+            "url": "https://gta.fandom.com/wiki/Zorrusso",
+            "attributes": {
+                "class": "Super",
+                "manufacturer": "Granforma"
+            }
+        },
+        {
+            "name": "Vapid Aleutian",
+            "url": "https://gta.fandom.com/wiki/Aleutian",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Karin Allander",
+            "url": "https://gta.fandom.com/wiki/Allander",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Karin"
+            }
+        },
+        {
+            "name": "Pfister Astron",
+            "url": "https://gta.fandom.com/wiki/Astron",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Pfister"
+            }
+        },
+        {
+            "name": "Gallivanter Baller",
+            "url": "https://gta.fandom.com/wiki/Baller",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Gallivanter"
+            }
+        },
+        {
+            "name": "Gallivanter Baller ST-D",
+            "url": "https://gta.fandom.com/wiki/Baller_ST-D",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Gallivanter"
+            }
+        },
+        {
+            "name": "Albany Cavalcade XL",
+            "url": "https://gta.fandom.com/wiki/Cavalcade_XL",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Albany"
+            }
+        },
+        {
+            "name": "Canis Crawler '82",
+            "url": "https://gta.fandom.com/wiki/Crawler",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Canis",
+                "modelYear": 1982
+            }
+        },
+        {
+            "name": "Bravado Dorado",
+            "url": "https://gta.fandom.com/wiki/Dorado",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Benefactor Dubsta",
+            "url": "https://gta.fandom.com/wiki/Dubsta",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Benefactor"
+            }
+        },
+        {
+            "name": "Declasse Granger",
+            "url": "https://gta.fandom.com/wiki/Granger",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Declasse Granger 3600LX",
+            "url": "https://gta.fandom.com/wiki/Granger_3600LX",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Bravado Gresley XT",
+            "url": "https://gta.fandom.com/wiki/Gresley_XT",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Annis Hellion '95",
+            "url": "https://gta.fandom.com/wiki/Hellion",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Annis",
+                "modelYear": 1995
+            }
+        },
+        {
+            "name": "Buckingham Jubilee",
+            "url": "https://gta.fandom.com/wiki/Jubilee",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Canis Kamacho",
+            "url": "https://gta.fandom.com/wiki/Kamacho",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Canis"
+            }
+        },
+        {
+            "name": "Dundreary Landstalker XL",
+            "url": "https://gta.fandom.com/wiki/Landstalker_XL",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Dundreary"
+            }
+        },
+        {
+            "name": "Canis Mesa",
+            "url": "https://gta.fandom.com/wiki/Mesa",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Canis"
+            }
+        },
+        {
+            "name": "Vapid Montagne",
+            "url": "https://gta.fandom.com/wiki/Montagne",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Montagne XL",
+            "url": "https://gta.fandom.com/wiki/Montagne_XL",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Riata '70",
+            "url": "https://gta.fandom.com/wiki/Riata_Classic",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Vapid",
+                "modelYear": 1970
+            }
+        },
+        {
+            "name": "Übermacht Rebla GTS",
+            "url": "https://gta.fandom.com/wiki/Rebla_GTS",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Übermacht"
+            }
+        },
+        {
+            "name": "Pegassi Toros",
+            "url": "https://gta.fandom.com/wiki/Toros",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Pegassi"
+            }
+        },
+        {
+            "name": "Benefactor XLS",
+            "url": "https://gta.fandom.com/wiki/XLS",
+            "attributes": {
+                "class": "SUVs",
+                "manufacturer": "Benefactor"
+            }
+        },
+        {
+            "name": "Brute Boxville",
+            "url": "https://gta.fandom.com/wiki/Boxville",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Brute"
+            }
+        },
+        {
+            "name": "Declasse Burrito '98",
+            "url": "https://gta.fandom.com/wiki/Burrito",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Declasse",
+                "modelYear": 1998
+            }
+        },
+        {
+            "name": "Osprey Journey '78",
+            "url": "https://gta.fandom.com/wiki/Journey",
+            "attributes": {
+                "class": "Vans",
+                "modelYear": 1978
+            }
+        },
+        {
+            "name": "Willard Moocher '83",
+            "url": "https://gta.fandom.com/wiki/Moocher",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Willard",
+                "modelYear": 1983
+            }
+        },
+        {
+            "name": "Vapid Rumpo",
+            "url": "https://gta.fandom.com/wiki/Rumpo",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Shifter",
+            "url": "https://gta.fandom.com/wiki/Shifter",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Vapid Shuttle",
+            "url": "https://gta.fandom.com/wiki/Shuttle",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Bravado Sojourn",
+            "url": "https://gta.fandom.com/wiki/Sojourn",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Vapid Speedo",
+            "url": "https://gta.fandom.com/wiki/Speedo",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Benefactor Spritz",
+            "url": "https://gta.fandom.com/wiki/Spritz",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Benefactor"
+            }
+        },
+        {
+            "name": "Willard Trotter '95",
+            "url": "https://gta.fandom.com/wiki/Trotter",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Willard",
+                "modelYear": 1995
+            }
+        },
+        {
+            "name": "Karin Vivanite",
+            "url": "https://gta.fandom.com/wiki/Vivanite",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Karin"
+            }
+        },
+        {
+            "name": "Bravado Youga '74",
+            "url": "https://gta.fandom.com/wiki/Youga_Classic",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Bravado",
+                "modelYear": 1974
+            }
+        },
+        {
+            "name": "Bravado Youga XL '79",
+            "url": "https://gta.fandom.com/wiki/Youga_XL",
+            "attributes": {
+                "class": "Vans",
+                "manufacturer": "Bravado",
+                "modelYear": 1979
+            }
+        },
+        {
+            "name": "Endurex Aerobike",
+            "url": "https://gta.fandom.com/wiki/Aerobike",
+            "attributes": {
+                "class": "Cycles",
+                "manufacturer": "Endurex"
+            }
+        },
+        {
+            "name": "Principe Alvino V1",
+            "url": "https://gta.fandom.com/wiki/Alvino_V1",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Principe"
+            }
+        },
+        {
+            "name": "Bravado Aphid",
+            "url": "https://gta.fandom.com/wiki/Aphid",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Bravado"
+            }
+        },
+        {
+            "name": "Liberty City Cycles LCC Avarus",
+            "url": "https://gta.fandom.com/wiki/Avarus",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Liberty City Cycles"
+            }
+        },
+        {
+            "name": "Immortal BMX",
+            "url": "https://gta.fandom.com/wiki/BMX",
+            "attributes": {
+                "class": "Cycles",
+                "manufacturer": "Immortal"
+            }
+        },
+        {
+            "name": "Maibatsu Boomazoom",
+            "url": "https://gta.fandom.com/wiki/Boomazoom",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Maibatsu",
+                "massKg": 180
+            }
+        },
+        {
+            "name": "Nagasaki Carbon RS",
+            "url": "https://gta.fandom.com/wiki/Carbon_RS",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Western Motorcycle Company Western Cliffhanger '72",
+            "url": "https://gta.fandom.com/wiki/Cliffhanger",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Western Motorcycle Company",
+                "modelYear": 1972
+            }
+        },
+        {
+            "name": "Walter Crusher",
+            "url": "https://gta.fandom.com/wiki/Crusher",
+            "attributes": {
+                "class": "Cycles",
+                "manufacturer": "Walter"
+            }
+        },
+        {
+            "name": "Walter Cruiser",
+            "url": "https://gta.fandom.com/wiki/Cruiser",
+            "attributes": {
+                "class": "Cycles",
+                "manufacturer": "Walter"
+            }
+        },
+        {
+            "name": "Dinka Double-T",
+            "url": "https://gta.fandom.com/wiki/Double_T",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Dinka"
+            }
+        },
+        {
+            "name": "Dinka Enduro '72",
+            "url": "https://gta.fandom.com/wiki/Enduro",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Dinka",
+                "modelYear": 1972
+            }
+        },
+        {
+            "name": "Del Perro Erode",
+            "url": "https://gta.fandom.com/wiki/Erode",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Del Perro"
+            }
+        },
+        {
+            "name": "Principe Esskey",
+            "url": "https://gta.fandom.com/wiki/Esskey",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Principe"
+            }
+        },
+        {
+            "name": "Shift-E FAN-E",
+            "url": "https://gta.fandom.com/wiki/FAN-E",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Shift-E"
+            }
+        },
+        {
+            "name": "Übermacht FCR 1000",
+            "url": "https://gta.fandom.com/wiki/FCR_1000",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Übermacht"
+            }
+        },
+        {
+            "name": "Principe Lectro",
+            "url": "https://gta.fandom.com/wiki/Lectro",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Principe"
+            }
+        },
+        {
+            "name": "Walter Lombike",
+            "url": "https://gta.fandom.com/wiki/Lombike",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Walter"
+            }
+        },
+        {
+            "name": "Maibatsu Manchez",
+            "url": "https://gta.fandom.com/wiki/Manchez",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "Western Nightblade",
+            "url": "https://gta.fandom.com/wiki/Nightblade",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Western"
+            }
+        },
+        {
+            "name": "Nagasaki Nimbe",
+            "url": "https://gta.fandom.com/wiki/Nimbe",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Taci Ragno",
+            "url": "https://gta.fandom.com/wiki/Ragno",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Taci"
+            }
+        },
+        {
+            "name": "Maibatsu Sanchez",
+            "url": "https://gta.fandom.com/wiki/Sanchez",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "Del Perro Scorcher",
+            "url": "https://gta.fandom.com/wiki/Scorcher",
+            "attributes": {
+                "class": "Cycles",
+                "manufacturer": "Del Perro"
+            }
+        },
+        {
+            "name": "Nagasaki SFB 1000",
+            "url": "https://gta.fandom.com/wiki/SFB_1000",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Western Sovereign 107",
+            "url": "https://gta.fandom.com/wiki/Sovereign_107",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Western"
+            }
+        },
+        {
+            "name": "Nagasaki Street Blazer",
+            "url": "https://gta.fandom.com/wiki/Street_Blazer",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Dinka Verus",
+            "url": "https://gta.fandom.com/wiki/Verus",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Dinka"
+            }
+        },
+        {
+            "name": "Western Motorcycle Company Western Zombie Bobber",
+            "url": "https://gta.fandom.com/wiki/Zombie_Bobber",
+            "attributes": {
+                "class": "Motorcycles",
+                "manufacturer": "Western Motorcycle Company"
+            }
+        },
+        {
+            "name": "Speeder 700 GT",
+            "url": "https://gta.fandom.com/wiki/700_GT",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Speeder"
+            }
+        },
+        {
+            "name": "Airgator Airboat 09",
+            "url": "https://gta.fandom.com/wiki/Airgator",
+            "attributes": {
+                "class": "Boats"
+            }
+        },
+        {
+            "name": "Seashark Azure",
+            "url": "https://gta.fandom.com/wiki/Azure",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Seashark"
+            }
+        },
+        {
+            "name": "Blade 500",
+            "url": "https://gta.fandom.com/wiki/Blade_500",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Blade"
+            }
+        },
+        {
+            "name": "Bombora S23 CCS",
+            "url": "https://gta.fandom.com/wiki/Bombora",
+            "attributes": {
+                "class": "Boats"
+            }
+        },
+        {
+            "name": "Calder CB69",
+            "url": "https://gta.fandom.com/wiki/Calder_%28boat%29",
+            "attributes": {
+                "class": "Boats"
+            }
+        },
+        {
+            "name": "Clarion",
+            "url": "https://gta.fandom.com/wiki/Clarion",
+            "attributes": {
+                "class": "Boats"
+            }
+        },
+        {
+            "name": "Dingus Como",
+            "url": "https://gta.fandom.com/wiki/Como",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Dingus"
+            }
+        },
+        {
+            "name": "Rugger Cretacean",
+            "url": "https://gta.fandom.com/wiki/Cretacean",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Rugger"
+            }
+        },
+        {
+            "name": "Calder Dibnah",
+            "url": "https://gta.fandom.com/wiki/Dibnah",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Calder"
+            }
+        },
+        {
+            "name": "Hulls Flatdeck",
+            "url": "https://gta.fandom.com/wiki/Flatdeck",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Hulls"
+            }
+        },
+        {
+            "name": "Rugger Fortune",
+            "url": "https://gta.fandom.com/wiki/Fortune_%28boat%29",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Rugger"
+            }
+        },
+        {
+            "name": "Rugger Hemming",
+            "url": "https://gta.fandom.com/wiki/Hemming",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Rugger"
+            }
+        },
+        {
+            "name": "Seashark Hydroblast",
+            "url": "https://gta.fandom.com/wiki/Hydroblast",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Seashark"
+            }
+        },
+        {
+            "name": "Crest Kayak",
+            "url": "https://gta.fandom.com/wiki/Kayak",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Crest"
+            }
+        },
+        {
+            "name": "Lure Predator L20S",
+            "url": "https://gta.fandom.com/wiki/L20S",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Lure Predator"
+            }
+        },
+        {
+            "name": "Lure Predator L35P",
+            "url": "https://gta.fandom.com/wiki/L35P",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Lure Predator"
+            }
+        },
+        {
+            "name": "Calder Marquis",
+            "url": "https://gta.fandom.com/wiki/Marquis",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Calder"
+            }
+        },
+        {
+            "name": "Dingus Nepa",
+            "url": "https://gta.fandom.com/wiki/Nepa",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Dingus"
+            }
+        },
+        {
+            "name": "Hulls Pontoon",
+            "url": "https://gta.fandom.com/wiki/Pontoon",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Hulls"
+            }
+        },
+        {
+            "name": "Rugger Rhode",
+            "url": "https://gta.fandom.com/wiki/Rhode",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Rugger"
+            }
+        },
+        {
+            "name": "Hulls Sea Enchantress",
+            "url": "https://gta.fandom.com/wiki/Sea_Enchantress",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Hulls"
+            }
+        },
+        {
+            "name": "Seashark Sedna",
+            "url": "https://gta.fandom.com/wiki/Sedna",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Seashark"
+            }
+        },
+        {
+            "name": "Calder Shasa",
+            "url": "https://gta.fandom.com/wiki/Shasa",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Calder"
+            }
+        },
+        {
+            "name": "Shitzu Squalo",
+            "url": "https://gta.fandom.com/wiki/Squalo",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Shitzu"
+            }
+        },
+        {
+            "name": "Nagasaki Tao",
+            "url": "https://gta.fandom.com/wiki/Tao",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Calder Torlan",
+            "url": "https://gta.fandom.com/wiki/Torlan",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Calder"
+            }
+        },
+        {
+            "name": "Calder Yakuruna",
+            "url": "https://gta.fandom.com/wiki/Yakuruna",
+            "attributes": {
+                "class": "Boats",
+                "manufacturer": "Calder"
+            }
+        },
+        {
+            "name": "Bottcher 015A",
+            "url": "https://gta.fandom.com/wiki/015A",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Bottcher"
+            }
+        },
+        {
+            "name": "Bottcher 020",
+            "url": "https://gta.fandom.com/wiki/020",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Bottcher"
+            }
+        },
+        {
+            "name": "Lapwing 300-H",
+            "url": "https://gta.fandom.com/wiki/300-H",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Lapwing"
+            }
+        },
+        {
+            "name": "Decker Crake",
+            "url": "https://gta.fandom.com/wiki/Crake",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Decker"
+            }
+        },
+        {
+            "name": "Mammoth Dodo",
+            "url": "https://gta.fandom.com/wiki/Dodo",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Mammoth"
+            }
+        },
+        {
+            "name": "Meteor Duster",
+            "url": "https://gta.fandom.com/wiki/Duster",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Meteor"
+            }
+        },
+        {
+            "name": "Lapwing Mallard",
+            "url": "https://gta.fandom.com/wiki/Mallard",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Lapwing"
+            }
+        },
+        {
+            "name": "Lapwing Mammatus",
+            "url": "https://gta.fandom.com/wiki/Mammatus",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Lapwing"
+            }
+        },
+        {
+            "name": "Pussycat Mammatus",
+            "url": "https://gta.fandom.com/wiki/Mammatus",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Pussycat"
+            }
+        },
+        {
+            "name": "Buckingham Maverick",
+            "url": "https://gta.fandom.com/wiki/Maverick",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Lapwing Nimbus",
+            "url": "https://gta.fandom.com/wiki/Nimbus",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Lapwing"
+            }
+        },
+        {
+            "name": "Nagasaki Sea Sparrow",
+            "url": "https://gta.fandom.com/wiki/Sea_Sparrow",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Nagasaki"
+            }
+        },
+        {
+            "name": "Buckingham Shamal",
+            "url": "https://gta.fandom.com/wiki/Shamal",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Lapwing Streamer 216-C",
+            "url": "https://gta.fandom.com/wiki/Streamer_216-C",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Lapwing"
+            }
+        },
+        {
+            "name": "Buckingham SuperVolito",
+            "url": "https://gta.fandom.com/wiki/SuperVolito",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Buckingham Swift",
+            "url": "https://gta.fandom.com/wiki/Swift",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Buckingham Volatus",
+            "url": "https://gta.fandom.com/wiki/Volatus",
+            "attributes": {
+                "class": "Aircraft",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Interstate Benson '97",
+            "url": "https://gta.fandom.com/wiki/Benson",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Interstate",
+                "modelYear": 1997
+            }
+        },
+        {
+            "name": "Cartright Biff",
+            "url": "https://gta.fandom.com/wiki/Biff",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Cartright"
+            }
+        },
+        {
+            "name": "Declasse D7700",
+            "url": "https://gta.fandom.com/wiki/D7700",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Vapid Guardian TX2",
+            "url": "https://gta.fandom.com/wiki/Guardian_TX2",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Vapid"
+            }
+        },
+        {
+            "name": "Cartright Hauler",
+            "url": "https://gta.fandom.com/wiki/Hauler",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Cartright"
+            }
+        },
+        {
+            "name": "Maibatsu Iota",
+            "url": "https://gta.fandom.com/wiki/Iota",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "JoBuilt MB2-10",
+            "url": "https://gta.fandom.com/wiki/MB2-10",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "JoBuilt"
+            }
+        },
+        {
+            "name": "Maibatsu Mule",
+            "url": "https://gta.fandom.com/wiki/Mule",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "MTL Packer",
+            "url": "https://gta.fandom.com/wiki/Packer",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "MTL"
+            }
+        },
+        {
+            "name": "1776 Phantom",
+            "url": "https://gta.fandom.com/wiki/Phantom",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "1776"
+            }
+        },
+        {
+            "name": "JoBuilt Phantom Custom '81",
+            "url": "https://gta.fandom.com/wiki/Phantom_Custom",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "JoBuilt",
+                "modelYear": 1981
+            }
+        },
+        {
+            "name": "JoBuilt Rubble",
+            "url": "https://gta.fandom.com/wiki/Rubble",
+            "attributes": {
+                "class": "Trucks",
+                "manufacturer": "JoBuilt"
+            }
+        },
+        {
+            "name": "HVY Airtug",
+            "url": "https://gta.fandom.com/wiki/Airtug",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "HVY"
+            }
+        },
+        {
+            "name": "Maibatsu Caddy",
+            "url": "https://gta.fandom.com/wiki/Caddy",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Maibatsu"
+            }
+        },
+        {
+            "name": "Maibatsu Caddy '82",
+            "url": "https://gta.fandom.com/wiki/Caddy",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Maibatsu",
+                "modelYear": 1982
+            }
+        },
+        {
+            "name": "Vapid Golfer '32",
+            "url": "https://gta.fandom.com/wiki/Golfer",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Vapid",
+                "modelYear": 1932
+            }
+        },
+        {
+            "name": "Lifta",
+            "url": "https://gta.fandom.com/wiki/Forklift",
+            "attributes": {
+                "class": "Utility"
+            }
+        },
+        {
+            "name": "Brute Ripley",
+            "url": "https://gta.fandom.com/wiki/Ripley",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Brute"
+            }
+        },
+        {
+            "name": "Brute Taco Van",
+            "url": "https://gta.fandom.com/wiki/Taco_Van",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Brute"
+            }
+        },
+        {
+            "name": "TH42 Telehandler",
+            "url": "https://gta.fandom.com/wiki/TH42_Telehandler",
+            "attributes": {
+                "class": "Utility"
+            }
+        },
+        {
+            "name": "Interstate Yankee '80",
+            "url": "https://gta.fandom.com/wiki/Tow_Truck",
+            "attributes": {
+                "class": "Utility",
+                "manufacturer": "Interstate",
+                "modelYear": 1980
+            }
+        },
+        {
+            "name": "Declasse Ambulance",
+            "url": "https://gta.fandom.com/wiki/Ambulance",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Declasse"
+            }
+        },
+        {
+            "name": "Interstate Ambulance",
+            "url": "https://gta.fandom.com/wiki/Ambulance",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Interstate"
+            }
+        },
+        {
+            "name": "Hauners Brigade",
+            "url": "https://gta.fandom.com/wiki/Brigade",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Dingus Garda",
+            "url": "https://gta.fandom.com/wiki/Garda",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Dingus"
+            }
+        },
+        {
+            "name": "Brute Police Riot",
+            "url": "https://gta.fandom.com/wiki/Police_Riot",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Brute"
+            }
+        },
+        {
+            "name": "MTL Pumper",
+            "url": "https://gta.fandom.com/wiki/Pumper",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "MTL"
+            }
+        },
+        {
+            "name": "Interstate Stockade '99",
+            "url": "https://gta.fandom.com/wiki/Stockade",
+            "attributes": {
+                "class": "Emergency",
+                "manufacturer": "Interstate",
+                "modelYear": 1999
+            }
+        },
+        {
+            "name": "Hauners APC",
+            "url": "https://gta.fandom.com/wiki/APC",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Bottcher Buzzard",
+            "url": "https://gta.fandom.com/wiki/Buzzard",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Bottcher"
+            }
+        },
+        {
+            "name": "Hauners Cargobob",
+            "url": "https://gta.fandom.com/wiki/Cargobob",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Hauners P-996 LAZER",
+            "url": "https://gta.fandom.com/wiki/P-996_LAZER",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Mammoth Patriot '92",
+            "url": "https://gta.fandom.com/wiki/Patriot",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Mammoth",
+                "modelYear": 1992
+            }
+        },
+        {
+            "name": "Hauners Rhino Tank",
+            "url": "https://gta.fandom.com/wiki/Rhino",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Hauners Ridgway",
+            "url": "https://gta.fandom.com/wiki/Ridgway",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Hauners"
+            }
+        },
+        {
+            "name": "Buckingham Valkyrie",
+            "url": "https://gta.fandom.com/wiki/Valkyrie",
+            "attributes": {
+                "class": "Military",
+                "manufacturer": "Buckingham"
+            }
+        },
+        {
+            "name": "Brute B3000 Excavator",
+            "url": "https://gta.fandom.com/wiki/B3000_Excavator",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 1,
+                "manufacturer": "Brute",
+                "massKg": 22500
+            }
+        },
+        {
+            "name": "HVY Bulldozer",
+            "url": "https://gta.fandom.com/wiki/Bulldozer",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 1,
+                "manufacturer": "HVY",
+                "massKg": 21425
+            }
+        },
+        {
+            "name": "MTL CR5013",
+            "url": "https://gta.fandom.com/wiki/CR5013",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 1,
+                "manufacturer": "MTL",
+                "massKg": 70000
+            }
+        },
+        {
+            "name": "Dump",
+            "url": "https://gta.fandom.com/wiki/Dump",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 7,
+                "massKg": 64300
+            }
+        },
+        {
+            "name": "Jack Sheepe Fieldmaster '99",
+            "url": "https://gta.fandom.com/wiki/Fieldmaster",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 5,
+                "manufacturer": "Jack Sheepe",
+                "massKg": 6500,
+                "modelYear": 1999
+            }
+        },
+        {
+            "name": "Stanley Furrow TC 2350",
+            "url": "https://gta.fandom.com/wiki/Furrow_TC_2350",
+            "attributes": {
+                "class": "Industrial",
+                "gears": 6,
+                "manufacturer": "Stanley",
+                "massKg": 6750
+            }
+        },
+        {
+            "name": "Whiffler Airport Bus",
+            "url": "https://gta.fandom.com/wiki/Airport_Bus",
+            "attributes": {
+                "class": "Service",
+                "gears": 6,
+                "manufacturer": "Whiffler",
+                "massKg": 9200
+            }
+        },
+        {
+            "name": "Whiffler Bus",
+            "url": "https://gta.fandom.com/wiki/Bus",
+            "attributes": {
+                "class": "Service",
+                "manufacturer": "Whiffler"
+            }
+        },
+        {
+            "name": "Whiffler Dashound",
+            "url": "https://gta.fandom.com/wiki/Dashound",
+            "attributes": {
+                "class": "Service",
+                "gears": 6,
+                "manufacturer": "Whiffler",
+                "massKg": 16500
+            }
+        },
+        {
+            "name": "Brute Rental Bus",
+            "url": "https://gta.fandom.com/wiki/Rental_Bus",
+            "attributes": {
+                "class": "Service",
+                "gears": 4,
+                "manufacturer": "Brute",
+                "massKg": 3450
+            }
+        },
+        {
+            "name": "Hulls Seacab",
+            "url": "https://gta.fandom.com/wiki/Seacab",
+            "attributes": {
+                "class": "Service",
+                "gears": 1,
+                "manufacturer": "Hulls",
+                "massKg": 8000
+            }
+        },
+        {
+            "name": "Taxi",
+            "url": "https://gta.fandom.com/wiki/Taxi_%28HD_Universe%29",
+            "attributes": {
+                "class": "Service"
+            }
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "source": { "id": "gtabase", "name": "GTABase (hand-checked)", "url": "https://www.gtabase.com/gta-6/vehicles/", "licence": "Individual facts, cited per vehicle" },
+    "checkedOn": "2026-12-25",
+    "vehicles": [
+        {
+            "name": "Granforma Tsunami Zorrusso", "url": "https://www.gtabase.com/gta-6/vehicles/tsunami-zorrusso",
+            "attributes": { "manufacturer": "Granforma", "class": "Super", "modelYear": 2017, "era": "2010s Current", "basedOn": "Italdesign Zerouno", "standoutSet": "Street Racer", "sellValue": 23375, "registrationFee": 87400, "entry": "Keyless", "tracker": "Advanced", "speed": 8.3, "acceleration": 8.6, "handling": 7.3, "offRoad": 3.8, "strength": 4, "drivetrain": "AWD", "gears": 7, "massKg": 1600, "fuelTankLitres": 50, "seats": 2, "storageSlots": 2, "specialist": "Luxury" },
+            "upgraded": { "strength": 4.6 },
+            "spawns": [{ "area": "Peacock Estates", "detail": "Fixed spot at a luxury residence" }],
+            "mapLinks": [{ "label": "GTABase marker", "url": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-068" }]
+        }
+    ]
+}
