@@ -1369,11 +1369,11 @@
             }
         },
         {
-            "name": "Liberty City Cycles LCC Avarus",
+            "name": "LCC Avarus",
             "url": "https://gta.fandom.com/wiki/Avarus",
             "attributes": {
                 "class": "Motorcycles",
-                "manufacturer": "Liberty City Cycles"
+                "manufacturer": "LCC"
             }
         },
         {
@@ -1402,11 +1402,11 @@
             }
         },
         {
-            "name": "Western Motorcycle Company Western Cliffhanger '72",
+            "name": "Western Cliffhanger '72",
             "url": "https://gta.fandom.com/wiki/Cliffhanger",
             "attributes": {
                 "class": "Motorcycles",
-                "manufacturer": "Western Motorcycle Company",
+                "manufacturer": "Western",
                 "modelYear": 1972
             }
         },
@@ -1572,11 +1572,11 @@
             }
         },
         {
-            "name": "Western Motorcycle Company Western Zombie Bobber",
+            "name": "Western Zombie Bobber",
             "url": "https://gta.fandom.com/wiki/Zombie_Bobber",
             "attributes": {
                 "class": "Motorcycles",
-                "manufacturer": "Western Motorcycle Company"
+                "manufacturer": "Western"
             }
         },
         {

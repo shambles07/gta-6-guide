@@ -28,7 +28,7 @@
             "spawns": [{ "area": "Key Lento" }, { "area": "Lummox County" }, { "area": "Capri" }]
         },
         {
-            "name": "Bravado Alpha Bison", "url": "https://gtadb.gg/vehicles/bravado-alpha-bison/",
+            "name": "Alpha Bison", "url": "https://gtadb.gg/vehicles/bravado-alpha-bison/",
             "attributes": { "manufacturer": "Bravado", "class": "Pickups", "era": "1990s Classic", "basedOn": "Ram 1500 (DT)", "standoutSet": "Law & Order", "speed": 5.1, "acceleration": 6.8, "handling": 2.7, "offRoad": 7.2, "strength": 3.7, "drivetrain": "AWD", "gears": 4, "massKg": 2235, "seats": 4, "specialist": "Off-Road" }
         }
     ]

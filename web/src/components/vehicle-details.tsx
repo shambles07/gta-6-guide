@@ -73,11 +73,14 @@ export function VehicleDetails({ catalog, vehicle, onClose, onAddNote }: Props) 
                     <ul className="modification-list">
                         {checked.map(({ key, label }) => {
                             const modification = vehicle.modifications[key];
+                            const optionCount = modification?.options ?? 1;
                             return (
                                 modification && (
                                     <li key={key} className={modification.supported ? "yes" : "no"}>
                                         <strong>{label}</strong> {modification.supported ? "Yes" : "No"}
-                                        {modification.price !== undefined && `, ${formatMoney(modification.price)}`}
+                                        {modification.price !== undefined &&
+                                            `, ${optionCount > 1 ? "from " : ""}${formatMoney(modification.price)}`}
+                                        {optionCount > 1 && ` (${optionCount} options)`}
                                         {modification.shop && ` at ${modification.shop}`}
                                         <UpgradedStats fields={catalog.fields} stats={modification.upgraded} />
                                         <small>

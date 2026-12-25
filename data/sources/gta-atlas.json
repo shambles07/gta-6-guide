@@ -1,0 +1,3351 @@
+{
+    "source": {
+        "id": "gta-atlas",
+        "name": "GTA Atlas",
+        "url": "https://atlasgta.com/data/",
+        "licence": "CC BY-SA 4.0"
+    },
+    "checkedOn": "2026-12-25",
+    "supplement": true,
+    "vehicles": [
+        {
+            "name": "Vapid Stanier '55",
+            "url": "https://atlasgta.com/vehicles/vapid-stanier-55/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1956 Ford Fairlane Club Sedan",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Dominator Buggy '67",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator-buggy-67/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Mustang (1st Gen), with lifted suspension",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Grotti Cheetah '95",
+            "url": "https://atlasgta.com/vehicles/grotti-cheetah-95/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.9,
+                "basedOn": "Ferrari Testarossa, 512 BB",
+                "era": "1990s Restored",
+                "handling": 6.5,
+                "offRoad": 4.4,
+                "registrationFee": 32750,
+                "seats": 2,
+                "sellValue": 16775,
+                "speed": 6.6,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Squalo",
+            "url": "https://atlasgta.com/vehicles/squalo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chris-Craft Stinger 390x",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dinka Enduro",
+            "url": "https://atlasgta.com/vehicles/dinka-enduro/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Honda XL350, XR500 \u0026 CB Series",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Crest Kayak",
+            "url": "https://atlasgta.com/vehicles/crest-kayak/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Crescent Kayak, in several variants (Splashback, Ultralite, and Primo)",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Declasse D7700",
+            "url": "https://atlasgta.com/vehicles/declasse-d7700/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Kodiak/GMC Topkick",
+                "seats": 2
+            }
+        },
+        {
+            "name": "HVY Airtug",
+            "url": "https://atlasgta.com/vehicles/hvy-airtug/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Clark CT30",
+                "era": "1990s Classic",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Albany Alpha",
+            "url": "https://atlasgta.com/vehicles/albany-alpha/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Cadillac Sixteen, 2013 Cadillac ATS",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Pfister Astron",
+            "url": "https://atlasgta.com/vehicles/pfister-astron/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6.5,
+                "basedOn": "Porsche Macan",
+                "era": "2020s Current",
+                "handling": 5.1,
+                "offRoad": 4.5,
+                "registrationFee": 15500,
+                "seats": 4,
+                "sellValue": 4620,
+                "speed": 5.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Gallivanter Baller II",
+            "url": "https://atlasgta.com/vehicles/gallivanter-baller-ii/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Range Rover Evoque/Range Rover Sport",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Bravado Banshee",
+            "url": "https://atlasgta.com/vehicles/bravado-banshee/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Viper",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Interstate Benson '97",
+            "url": "https://atlasgta.com/vehicles/interstate-benson-97/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.7,
+                "basedOn": "International 4700 Delivery Truck Chassis",
+                "era": "1990s Classic",
+                "handling": 2.6,
+                "offRoad": 2.5,
+                "seats": 2,
+                "speed": 2.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Bison",
+            "url": "https://atlasgta.com/vehicles/bravado-bison/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Ram Quad Cab (4th Gen)",
+                "seats": 6
+            }
+        },
+        {
+            "name": "Nagasaki Blazer",
+            "url": "https://atlasgta.com/vehicles/nagasaki-blazer/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Yamaha YFZ450",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Blimp",
+            "url": "https://atlasgta.com/vehicles/blimp/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Goodyear Aerospace GZ-20",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Dinka Blista '85",
+            "url": "https://atlasgta.com/vehicles/dinka-blista-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.7,
+                "basedOn": "Honda CRX 1st Gen",
+                "era": "1980s Restored",
+                "handling": 3.8,
+                "offRoad": 4.2,
+                "registrationFee": 2750,
+                "seats": 2,
+                "sellValue": 825,
+                "speed": 4.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Bobcat XL '84",
+            "url": "https://atlasgta.com/vehicles/declasse-bobcat-xl-84/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.7,
+                "basedOn": "Fourth generation Chevrolet C/K",
+                "era": "1980s Restored",
+                "handling": 3.2,
+                "offRoad": 4.9,
+                "registrationFee": 7250,
+                "seats": 2,
+                "sellValue": 2145,
+                "speed": 4.2,
+                "strength": 3.2
+            }
+        },
+        {
+            "name": "Brute Boxville",
+            "url": "https://atlasgta.com/vehicles/brute-boxville/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "GMC Step Van",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Albany Buccaneer Custom",
+            "url": "https://atlasgta.com/vehicles/albany-buccaneer-custom/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Fairlane, Buick Riviera",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Albany Buccaneer '65",
+            "url": "https://atlasgta.com/vehicles/albany-buccaneer-65/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.1,
+                "basedOn": "Ford Fairlane, Buick Riviera",
+                "era": "1960s Restored",
+                "handling": 3.2,
+                "offRoad": 3.9,
+                "registrationFee": 9400,
+                "seats": 2,
+                "sellValue": 2805,
+                "speed": 4.2,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Buffalo '19",
+            "url": "https://atlasgta.com/vehicles/bravado-buffalo-19/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6.4,
+                "basedOn": "2015 Dodge Charger",
+                "era": "2010s Current",
+                "handling": 4.7,
+                "offRoad": 4.4,
+                "registrationFee": 11250,
+                "seats": 4,
+                "sellValue": 3555,
+                "speed": 5.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Buffalo '07",
+            "url": "https://atlasgta.com/vehicles/bravado-buffalo-07/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.4,
+                "basedOn": "Dodge Charger",
+                "era": "2000s Modern",
+                "handling": 4.3,
+                "offRoad": 4.5,
+                "registrationFee": 8000,
+                "seats": 4,
+                "sellValue": 2365,
+                "speed": 5.2,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Burrito '98",
+            "url": "https://atlasgta.com/vehicles/declasse-burrito-98/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.8,
+                "basedOn": "1996 to 2002 Chevrolet Express",
+                "era": "1990s Restored",
+                "handling": 3.4,
+                "offRoad": 3.3,
+                "registrationFee": 8000,
+                "seats": 4,
+                "sellValue": 2365,
+                "speed": 3.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Brute Camper",
+            "url": "https://atlasgta.com/vehicles/brute-camper/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1996 to 2002 Chevrolet Express",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Caracara 4x4",
+            "url": "https://atlasgta.com/vehicles/vapid-caracara-4x4/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2nd gen Ford F-150 Raptor (P552)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Caracara",
+            "url": "https://atlasgta.com/vehicles/vapid-caracara/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford F-150, Hennessey VelociRaptor 6X6",
+                "seats": 5
+            }
+        },
+        {
+            "name": "Grotti Carbonizzare",
+            "url": "https://atlasgta.com/vehicles/grotti-carbonizzare/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "V12 Zagato rear, Nissan GT-R, Ferrari 458 Italia, Ferrari 612 Scagliëtti",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dundreary Chino '65",
+            "url": "https://atlasgta.com/vehicles/dundreary-chino-65/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.2,
+                "basedOn": "1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s)",
+                "era": "1960s Restored",
+                "handling": 3.3,
+                "offRoad": 4,
+                "registrationFee": 17750,
+                "seats": 2,
+                "sellValue": 5335,
+                "speed": 3.9,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Pfister Comet '88",
+            "url": "https://atlasgta.com/vehicles/pfister-comet-88/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6.4,
+                "basedOn": "Rauh-Welt Porsche 911 930",
+                "era": "1980s Restored",
+                "handling": 6.5,
+                "offRoad": 4,
+                "registrationFee": 34250,
+                "seats": 2,
+                "sellValue": 17050,
+                "speed": 6.1,
+                "strength": 3.9
+            }
+        },
+        {
+            "name": "Pfister Comet S2 Cabrio",
+            "url": "https://atlasgta.com/vehicles/pfister-comet-s2-cabrio/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Porsche 911 Turbo S Cabriolet",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Karin Contender",
+            "url": "https://atlasgta.com/vehicles/karin-contender/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Toyota Tunder Devolro Diablo, Ford Raptor, Ford F-150",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Invetero Coquette D10",
+            "url": "https://atlasgta.com/vehicles/invetero-coquette-d10/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Corvette C8",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Übermacht Cypher",
+            "url": "https://atlasgta.com/vehicles/ubermacht-cypher/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Whiffler Dashound",
+            "url": "https://atlasgta.com/vehicles/whiffler-dashound/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "MCI Renaissance E series bus, Greyhound Lines",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Imponte DF8-90",
+            "url": "https://atlasgta.com/vehicles/imponte-df8-90/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Pontiac G6",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Mammoth Dodo",
+            "url": "https://atlasgta.com/vehicles/mammoth-dodo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "De Havilland Canada DHC-2 Beaver",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Dominator ASP",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator-asp/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Mustang SVT Cobra R (New Edge)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Dominator GTX",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator-gtx/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2015-present Ford Mustang, seventh generation Dodge Charger",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Dominator",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Mustang",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dinka Double-T",
+            "url": "https://atlasgta.com/vehicles/dinka-double-t/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Honda CBR",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Benefactor Dubsta",
+            "url": "https://atlasgta.com/vehicles/benefactor-dubsta/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mercedes-Benz G-Class",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Annis Elegy '90",
+            "url": "https://atlasgta.com/vehicles/annis-elegy-90/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6.4,
+                "basedOn": "Nissan Skyline GT-R",
+                "era": "1990s Restored",
+                "handling": 4.9,
+                "offRoad": 3.9,
+                "registrationFee": 14250,
+                "seats": 2,
+                "sellValue": 4235,
+                "speed": 5.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Albany Emperor '85",
+            "url": "https://atlasgta.com/vehicles/albany-emperor-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3,
+                "basedOn": "1977 to 1980 Cadillac Sedan de Ville (5th Gen) and 1986 to 1990 Cadillac Brougham",
+                "era": "1980s Restored",
+                "handling": 2.7,
+                "offRoad": 3.3,
+                "registrationFee": 5650,
+                "seats": 4,
+                "sellValue": 1705,
+                "speed": 3.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Karin Feroci '98",
+            "url": "https://atlasgta.com/vehicles/karin-feroci-98/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.4,
+                "basedOn": "Lexus GS 300 (First-generation)",
+                "era": "1990s Restored",
+                "handling": 4,
+                "offRoad": 4.5,
+                "registrationFee": 3150,
+                "seats": 4,
+                "sellValue": 935,
+                "speed": 5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Piccia Furia",
+            "url": "https://atlasgta.com/vehicles/piccia-furia/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Pininfarina Battista",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Karin Futo '85",
+            "url": "https://atlasgta.com/vehicles/karin-futo-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.5,
+                "basedOn": "Toyota AE86 Levin",
+                "era": "1980s Restored",
+                "handling": 3.5,
+                "offRoad": 4.2,
+                "registrationFee": 4750,
+                "seats": 2,
+                "sellValue": 1430,
+                "speed": 4.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Gauntlet Custom '69",
+            "url": "https://atlasgta.com/vehicles/bravado-gauntlet-custom-69/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5,
+                "basedOn": "First generation Dodge Challenger",
+                "era": "1960s Restored",
+                "handling": 3.6,
+                "offRoad": 3.4,
+                "registrationFee": 23750,
+                "seats": 2,
+                "sellValue": 7095,
+                "speed": 5.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Gauntlet Hellfire",
+            "url": "https://atlasgta.com/vehicles/bravado-gauntlet-hellfire/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2018 Dodge Challenger Demon, 5th Gen Chevrolet Camaro, 6th Gen Ford Mustang",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Granger 3600LX",
+            "url": "https://atlasgta.com/vehicles/declasse-granger-3600lx/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2015 to 2020 Chevrolet Suburban",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Declasse Granger",
+            "url": "https://atlasgta.com/vehicles/declasse-granger/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Suburban",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Annis Hellion '95",
+            "url": "https://atlasgta.com/vehicles/annis-hellion-95/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.4,
+                "basedOn": "Nissan Patrol Safari Y6, Jeep Cherokee (XJ)",
+                "era": "1990s Restored",
+                "handling": 3,
+                "offRoad": 6.7,
+                "registrationFee": 4400,
+                "seats": 2,
+                "sellValue": 1320,
+                "speed": 3.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Vulcar Ingot",
+            "url": "https://atlasgta.com/vehicles/vulcar-ingot/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "VW Passat wagon, Nissan Stagea",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Karin Intruder",
+            "url": "https://atlasgta.com/vehicles/karin-intruder/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Infiniti Q45/I30",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham Jubilee",
+            "url": "https://atlasgta.com/vehicles/buckingham-jubilee/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Rolls-Royce Cullinan",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Ocelot Jugular",
+            "url": "https://atlasgta.com/vehicles/ocelot-jugular/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Jaguar XE SV Project 8",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Dundreary Landstalker XL",
+            "url": "https://atlasgta.com/vehicles/dundreary-landstalker-xl/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Fourth generation Lincoln Navigator",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Liberator",
+            "url": "https://atlasgta.com/vehicles/vapid-liberator/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Super Duty (4th Gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Ocelot Locust",
+            "url": "https://atlasgta.com/vehicles/ocelot-locust/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2015 Lotus 3-Eleven",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Buckingham Maverick",
+            "url": "https://atlasgta.com/vehicles/buckingham-maverick/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Bell 206L Longranger",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Minivan",
+            "url": "https://atlasgta.com/vehicles/vapid-minivan/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Windstar, Dodge Caravan",
+                "seats": 4
+            }
+        },
+        {
+            "name": "HVY Mixer",
+            "url": "https://atlasgta.com/vehicles/hvy-mixer/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Kenworth T800",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Moonbeam",
+            "url": "https://atlasgta.com/vehicles/declasse-moonbeam/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1985 to 1994 Chevrolet Astro/1985 to 1994 GMC Safari",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Maibatsu Mule",
+            "url": "https://atlasgta.com/vehicles/maibatsu-mule/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mitsubishi Fuso Canter (7th gen)",
+                "seats": 6
+            }
+        },
+        {
+            "name": "Western Nightblade",
+            "url": "https://atlasgta.com/vehicles/western-nightblade/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Harley Davidson Night Rod Special / Harley Davidson Dyna Street Bob",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Lampadati Novak",
+            "url": "https://atlasgta.com/vehicles/lampadati-novak/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Maserati Levante, Alfa Romeo Stelvio",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Obey Omnis e-GT",
+            "url": "https://atlasgta.com/vehicles/obey-omnis-e-gt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Audi e-Tron GT",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Mer-Can Outlaw",
+            "url": "https://atlasgta.com/vehicles/mer-can-outlaw/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Can-Am Maverick X3 Turbo",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Maibatsu Penumbra",
+            "url": "https://atlasgta.com/vehicles/maibatsu-penumbra/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mitsubishi Eclipse, Audi TT",
+                "seats": 2
+            }
+        },
+        {
+            "name": "JoBuilt Phantom",
+            "url": "https://atlasgta.com/vehicles/jobuilt-phantom/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Peterbilt 359 EXHD",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Picador '72",
+            "url": "https://atlasgta.com/vehicles/declasse-picador-72/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.8,
+                "basedOn": "Chevrolet El Camino",
+                "era": "1970s Restored",
+                "handling": 3.4,
+                "offRoad": 4.4,
+                "registrationFee": 9900,
+                "seats": 2,
+                "sellValue": 2970,
+                "speed": 5.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Schyster PMP 700",
+            "url": "https://atlasgta.com/vehicles/schyster-pmp-700/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Second-generation Chrysler 300 (LD)",
+                "seats": 4,
+                "sellValue": 3200
+            }
+        },
+        {
+            "name": "Bravado Police Buffalo STX Pursuit",
+            "url": "https://atlasgta.com/vehicles/bravado-police-buffalo-stx-pursuit/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2015 Dodge Charger",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Bravado Police Cruiser (Buffalo)",
+            "url": "https://atlasgta.com/vehicles/bravado-police-cruiser-buffalo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Charger",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Bravado Police Gauntlet Interceptor",
+            "url": "https://atlasgta.com/vehicles/bravado-police-gauntlet-interceptor/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2018 Dodge Challenger SRT Demon",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Police Lowline (Interceptor)",
+            "url": "https://atlasgta.com/vehicles/vapid-police-lowline-interceptor/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Police Interceptor Sedan (2013 to 2019)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Police Cruiser (Stanier LE)",
+            "url": "https://atlasgta.com/vehicles/vapid-police-cruiser-stanier-le/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Crown Victoria",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham Police Maverick",
+            "url": "https://atlasgta.com/vehicles/buckingham-police-maverick/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Eurocopter AS350B",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Albany Primo",
+            "url": "https://atlasgta.com/vehicles/albany-primo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Late 80's Pontiac Bonneville",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Karin Rebel '84",
+            "url": "https://atlasgta.com/vehicles/karin-rebel-84/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.4,
+                "basedOn": "Toyota Hilux",
+                "era": "1980s Restored",
+                "handling": 3.4,
+                "offRoad": 6.5,
+                "registrationFee": 6750,
+                "seats": 2,
+                "sellValue": 2035,
+                "speed": 3.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Dundreary Regina",
+            "url": "https://atlasgta.com/vehicles/dundreary-regina/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevy Caprice wagon",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Imponte Ruiner '82",
+            "url": "https://atlasgta.com/vehicles/imponte-ruiner-82/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.6,
+                "basedOn": "Pontiac Trans Am/Chevrolet Camaro",
+                "era": "1980s Restored",
+                "handling": 3.7,
+                "offRoad": 4.1,
+                "registrationFee": 6400,
+                "seats": 2,
+                "sellValue": 1925,
+                "speed": 4.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Rumpo Custom",
+            "url": "https://atlasgta.com/vehicles/bravado-rumpo-custom/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "GMC Vandura",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Rumpo",
+            "url": "https://atlasgta.com/vehicles/vapid-rumpo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford E-Series",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Sabre Turbo",
+            "url": "https://atlasgta.com/vehicles/declasse-sabre-turbo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Chevelle, Oldsmobile Cutlass",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Sadler",
+            "url": "https://atlasgta.com/vehicles/vapid-sadler/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "First Generation Ford F250 Super Duty",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Maibatsu Sanchez",
+            "url": "https://atlasgta.com/vehicles/maibatsu-sanchez/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.4,
+                "basedOn": "2006 to 2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+                "handling": 5.2,
+                "offRoad": 4.9,
+                "seats": 2,
+                "speed": 4.5,
+                "strength": 4
+            }
+        },
+        {
+            "name": "Vapid Sandking XL",
+            "url": "https://atlasgta.com/vehicles/vapid-sandking-xl/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Super Duty (3rd Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Benefactor Schafter V12",
+            "url": "https://atlasgta.com/vehicles/benefactor-schafter-v12/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Brabus E V12",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Sea Sparrow",
+            "url": "https://atlasgta.com/vehicles/sea-sparrow/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Speedophile Seashark",
+            "url": "https://atlasgta.com/vehicles/speedophile-seashark/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Sea Doo RXT",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Canis Seminole Frontier",
+            "url": "https://atlasgta.com/vehicles/canis-seminole-frontier/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2nd Generation Jeep Cherokee (XJ)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Übermacht Sentinel XS",
+            "url": "https://atlasgta.com/vehicles/ubermacht-sentinel-xs/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BMW M3 E92",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Slamvan '56",
+            "url": "https://atlasgta.com/vehicles/vapid-slamvan-56/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.1,
+                "basedOn": "Rat Rodded 1953 to 1956 Ford F-Series (pickup form), 1950s Ford F-Series",
+                "era": "1950s Restored",
+                "handling": 3.2,
+                "offRoad": 3.4,
+                "registrationFee": 17500,
+                "seats": 2,
+                "sellValue": 5225,
+                "speed": 3.2,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Pegassi Speeder",
+            "url": "https://atlasgta.com/vehicles/pegassi-speeder/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Coeur 290 Nighthawk, Cherubini Classic 20",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Speedo",
+            "url": "https://atlasgta.com/vehicles/vapid-speedo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2003-present Chevrolet Express van",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Stanier '98",
+            "url": "https://atlasgta.com/vehicles/vapid-stanier-98/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.6,
+                "basedOn": "Ford Crown Victoria",
+                "era": "1990s Restored",
+                "handling": 4,
+                "offRoad": 4.2,
+                "registrationFee": 3400,
+                "seats": 4,
+                "sellValue": 1045,
+                "speed": 4.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Zirconium Stratum",
+            "url": "https://atlasgta.com/vehicles/zirconium-stratum/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Honda Accord station wagon",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Emperor Sultan",
+            "url": "https://atlasgta.com/vehicles/emperor-sultan/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lexus",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham SuperVolito",
+            "url": "https://atlasgta.com/vehicles/buckingham-supervolito/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Eurocopter EC145",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Obey Tailgater",
+            "url": "https://atlasgta.com/vehicles/obey-tailgater/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Audi A6",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Tornado",
+            "url": "https://atlasgta.com/vehicles/declasse-tornado/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Bel Air",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Pegassi Toros",
+            "url": "https://atlasgta.com/vehicles/pegassi-toros/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Shitzu Tropic",
+            "url": "https://atlasgta.com/vehicles/shitzu-tropic/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Sea Ray 300 Sundancer",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Tulip M-100 '78",
+            "url": "https://atlasgta.com/vehicles/declasse-tulip-m-100-78/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.7,
+                "basedOn": "Fourth generation Chevrolet Malibu",
+                "era": "1970s Restored",
+                "handling": 3.2,
+                "offRoad": 3.8,
+                "registrationFee": 8200,
+                "seats": 2,
+                "sellValue": 2420,
+                "speed": 3.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Tulip '72",
+            "url": "https://atlasgta.com/vehicles/declasse-tulip-72/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.8,
+                "basedOn": "1972 Chevelle Malibu, 1972 Oldsmobile Cutlass Supreme",
+                "era": "1970s Restored",
+                "handling": 3.4,
+                "offRoad": 3.9,
+                "registrationFee": 9400,
+                "seats": 4,
+                "sellValue": 2805,
+                "speed": 5.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Vamos '74",
+            "url": "https://atlasgta.com/vehicles/declasse-vamos-74/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.9,
+                "basedOn": "Chevrolet Nova",
+                "era": "1970s Restored",
+                "handling": 3.3,
+                "offRoad": 3.7,
+                "registrationFee": 6000,
+                "seats": 2,
+                "sellValue": 1760,
+                "speed": 4.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Annis Venturas BLVD Elegy '90",
+            "url": "https://atlasgta.com/vehicles/annis-venturas-blvd-elegy-90/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Nissan Skyline GT-R",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dinka Verus",
+            "url": "https://atlasgta.com/vehicles/dinka-verus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Polaris Sportsman MV850 and 570",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Airgator Airboat / Fanboat",
+            "url": "https://atlasgta.com/vehicles/airgator-airboat-fanboat/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Panther Airboat"
+            }
+        },
+        {
+            "name": "Bravado Youga '74",
+            "url": "https://atlasgta.com/vehicles/bravado-youga-74/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 2.6,
+                "basedOn": "Ford Ecoline (2nd gen)",
+                "era": "1970s Restored",
+                "handling": 3.2,
+                "offRoad": 3.1,
+                "registrationFee": 5400,
+                "seats": 4,
+                "sellValue": 1595,
+                "speed": 3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Youga",
+            "url": "https://atlasgta.com/vehicles/bravado-youga/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Ram Van (Dodge B-Series)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Granforma Zorrusso",
+            "url": "https://atlasgta.com/vehicles/granforma-zorrusso/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Italdesign Zerouno",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Obey 8F Drafter",
+            "url": "https://atlasgta.com/vehicles/obey-8f-drafter/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6.6,
+                "basedOn": "2018 Audi RS5 Coupe",
+                "era": "2010s Modern",
+                "handling": 5,
+                "offRoad": 4.5,
+                "registrationFee": 18650,
+                "seats": 2,
+                "sellValue": 5555,
+                "speed": 5.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Airgator Airboat 09",
+            "url": "https://atlasgta.com/vehicles/airgator-airboat-09/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Diamondback Hunting \u0026 Fishing Airboat"
+            }
+        },
+        {
+            "name": "Whiffler Airport Bus",
+            "url": "https://atlasgta.com/vehicles/whiffler-airport-bus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.4,
+                "era": "2000s Modern",
+                "handling": 2.1,
+                "offRoad": 2.5,
+                "seats": 16,
+                "speed": 2.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Vapid Aleutian",
+            "url": "https://atlasgta.com/vehicles/vapid-aleutian/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.1,
+                "basedOn": "Fourth generation Ford Expedition (U553)",
+                "era": "2010s Current",
+                "handling": 4.3,
+                "offRoad": 4.8,
+                "registrationFee": 8150,
+                "seats": 4,
+                "sellValue": 2420,
+                "speed": 4.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Principe Alvino V1",
+            "url": "https://atlasgta.com/vehicles/principe-alvino-v1/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ducati Panigale V2 Sport Bike",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Interstate Ambulance",
+            "url": "https://atlasgta.com/vehicles/interstate-ambulance/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 2.3,
+                "basedOn": "Chevrolet Express 3500 cab-chassis",
+                "era": "2000s Modern",
+                "handling": 3,
+                "offRoad": 2.8,
+                "seats": 4,
+                "speed": 2.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Karin Asterope GZ",
+            "url": "https://atlasgta.com/vehicles/karin-asterope-gz/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.5,
+                "basedOn": "Toyota Camry (XV30)",
+                "era": "2000s Modern",
+                "handling": 3.4,
+                "offRoad": 4.2,
+                "registrationFee": 1650,
+                "seats": 4,
+                "sellValue": 495,
+                "speed": 4.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Obey Animus",
+            "url": "https://atlasgta.com/vehicles/obey-animus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.6,
+                "basedOn": "Audi A7 RS7 (2nd Gen)",
+                "era": "2020s Current",
+                "handling": 4.4,
+                "offRoad": 4.4,
+                "registrationFee": 8650,
+                "seats": 4,
+                "sellValue": 2585,
+                "speed": 4.6,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Audi Q7 (2nd Gen)",
+            "url": "https://atlasgta.com/vehicles/audi-q7-2nd-gen/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Audi Q7 (2nd Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "LCC Avarus",
+            "url": "https://atlasgta.com/vehicles/lcc-avarus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Generica mostly-naked chopper",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Azimut 85",
+            "url": "https://atlasgta.com/vehicles/azimut-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Azimut 85"
+            }
+        },
+        {
+            "name": "Azimut Atlantis 45",
+            "url": "https://atlasgta.com/vehicles/azimut-atlantis-45/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Azimut Atlantis 45"
+            }
+        },
+        {
+            "name": "Gallivanter Baller ST-D",
+            "url": "https://atlasgta.com/vehicles/gallivanter-baller-st-d/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Fifth-generation Range Rover (L460)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Pegassi Bati 801",
+            "url": "https://atlasgta.com/vehicles/pegassi-bati-801/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ducati 848",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Bavaria SR33",
+            "url": "https://atlasgta.com/vehicles/bavaria-sr33/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Bavaria SR33"
+            }
+        },
+        {
+            "name": "Grotti Bestia GTS",
+            "url": "https://atlasgta.com/vehicles/grotti-bestia-gts/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ferrari FF, GTC4Lusso",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Cartwright Biff",
+            "url": "https://atlasgta.com/vehicles/cartwright-biff/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Kenworth T800",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Bravado Bison 1800 (Police)",
+            "url": "https://atlasgta.com/vehicles/bravado-bison-1800-police/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ram 1500 (DT)",
+                "seats": 6
+            }
+        },
+        {
+            "name": "Bravado Bison 900 '95",
+            "url": "https://atlasgta.com/vehicles/bravado-bison-900-95/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.6,
+                "basedOn": "Dodge Ram (2nd Gen)",
+                "era": "1990s Restored",
+                "handling": 2.8,
+                "offRoad": 6.7,
+                "registrationFee": 7400,
+                "seats": 6,
+                "sellValue": 2200,
+                "speed": 4.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Bison 900 '95 (Lifted)",
+            "url": "https://atlasgta.com/vehicles/bravado-bison-900-95-lifted/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.2,
+                "basedOn": "Dodge Ram (2nd Gen) in Monster Truck form",
+                "era": "1990s Restored",
+                "handling": 2.7,
+                "offRoad": 7.1,
+                "seats": 4,
+                "sellValue": 3080,
+                "speed": 3.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Bison 1800",
+            "url": "https://atlasgta.com/vehicles/bravado-bison-1800/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ram 1500 (DT)",
+                "seats": 6
+            }
+        },
+        {
+            "name": "Tuff BMX",
+            "url": "https://atlasgta.com/vehicles/tuff-bmx/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BMX bike",
+                "seats": 1
+            }
+        },
+        {
+            "name": "BTN Delmar",
+            "url": "https://atlasgta.com/vehicles/btn-delmar/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BTN Delmar"
+            }
+        },
+        {
+            "name": "Willard Lasso '90",
+            "url": "https://atlasgta.com/vehicles/willard-lasso-90/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.9,
+                "basedOn": "Buick Reatta Convertible",
+                "era": "1990s Restored",
+                "handling": 3.7,
+                "offRoad": 4.2,
+                "registrationFee": 13750,
+                "seats": 2,
+                "sellValue": 4125,
+                "speed": 4.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Willard Transient",
+            "url": "https://atlasgta.com/vehicles/willard-transient/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Buick Regal (6th Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Willard Grouse '92",
+            "url": "https://atlasgta.com/vehicles/willard-grouse-92/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.8,
+                "basedOn": "Buick Skylark (6th Gen)",
+                "era": "1990s Restored",
+                "handling": 3.1,
+                "offRoad": 3.6,
+                "registrationFee": 1400,
+                "seats": 4,
+                "sellValue": 440,
+                "speed": 4.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Buster",
+            "url": "https://atlasgta.com/vehicles/buster/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "New Flyer Xcelsior",
+                "seats": 16
+            }
+        },
+        {
+            "name": "Bottcher Buzzard Attack Chopper",
+            "url": "https://atlasgta.com/vehicles/bottcher-buzzard-attack-chopper/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "MD Helicopters AH-6 Little Bird",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Maibatsu Caddy '82",
+            "url": "https://atlasgta.com/vehicles/maibatsu-caddy-82/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "era": "1980s Restored",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Albany DeVanity '59",
+            "url": "https://atlasgta.com/vehicles/albany-devanity-59/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.5,
+                "basedOn": "Cadillac Eldorado (1959)",
+                "era": "1950s Restored",
+                "handling": 3.2,
+                "offRoad": 4.2,
+                "registrationFee": 21750,
+                "seats": 2,
+                "sellValue": 6490,
+                "speed": 4.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Nagasaki Carbon RS",
+            "url": "https://atlasgta.com/vehicles/nagasaki-carbon-rs/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ducati 1199, EBR 1190RS",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Albany Cavalcade XL",
+            "url": "https://atlasgta.com/vehicles/albany-cavalcade-xl/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2023 Cadillac Escalade-V",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Impaler '20",
+            "url": "https://atlasgta.com/vehicles/declasse-impaler-20/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.3,
+                "basedOn": "Chevrolet Impala (10th Gen)",
+                "era": "2020s Modern",
+                "handling": 3.9,
+                "offRoad": 4.3,
+                "registrationFee": 5400,
+                "seats": 4,
+                "sellValue": 1595,
+                "speed": 4.6,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Chevrolet Silverado 6500 HD",
+            "url": "https://atlasgta.com/vehicles/chevrolet-silverado-6500-hd/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Silverado 6500 HD",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Akane",
+            "url": "https://atlasgta.com/vehicles/declasse-akane/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5,
+                "basedOn": "Chevrolet Sonic",
+                "era": "2010s Modern",
+                "handling": 3.5,
+                "offRoad": 4.3,
+                "registrationFee": 5250,
+                "seats": 2,
+                "sellValue": 1595,
+                "speed": 4.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Schyster Woodland '85",
+            "url": "https://atlasgta.com/vehicles/schyster-woodland-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.4,
+                "basedOn": "Chrysler LeBaron Town \u0026 Country station wagon (1986 to 1988)",
+                "era": "1980s Restored",
+                "handling": 3.3,
+                "offRoad": 3.4,
+                "registrationFee": 7400,
+                "seats": 4,
+                "sellValue": 2200,
+                "speed": 3.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Bravado Bogan",
+            "url": "https://atlasgta.com/vehicles/bravado-bogan/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chrysler Sebring (2nd gen) and Dodge Stratus (2nd gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Bravado Sojourn",
+            "url": "https://atlasgta.com/vehicles/bravado-sojourn/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Grand Caravan",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Dodge Grand Caravan Taxi",
+            "url": "https://atlasgta.com/vehicles/dodge-grand-caravan-taxi/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chrysler minivan",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Clarion",
+            "url": "https://atlasgta.com/vehicles/clarion/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Cigarette 38 Top Gun and Cigarette 515"
+            }
+        },
+        {
+            "name": "Western Cliffhanger",
+            "url": "https://atlasgta.com/vehicles/western-cliffhanger/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Harley Davidson XR-750",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Contender 39ST",
+            "url": "https://atlasgta.com/vehicles/contender-39st/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Contender 39ST"
+            }
+        },
+        {
+            "name": "Invetero Coquette '64",
+            "url": "https://atlasgta.com/vehicles/invetero-coquette-64/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.7,
+                "basedOn": "Chevrolet Corvette C2",
+                "era": "1960s Restored",
+                "handling": 3.3,
+                "offRoad": 4.4,
+                "registrationFee": 29150,
+                "seats": 2,
+                "sellValue": 12320,
+                "speed": 5.9,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Invetero Coquette",
+            "url": "https://atlasgta.com/vehicles/invetero-coquette/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Corvette C7, 2014 Corvette Stingray",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Nagasaki Tao",
+            "url": "https://atlasgta.com/vehicles/nagasaki-tao/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Crownline 275 SS"
+            }
+        },
+        {
+            "name": "Cruise Ship",
+            "url": "https://atlasgta.com/vehicles/cruise-ship/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Royal Caribbean International Voyager"
+            }
+        },
+        {
+            "name": "Walter Cruiser",
+            "url": "https://atlasgta.com/vehicles/walter-cruiser/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Beach Cruiser bike style",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Crusader Boats GFY",
+            "url": "https://atlasgta.com/vehicles/crusader-boats-gfy/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2005 34' Crusader Boats GFY and Netwon 36' Dive Special"
+            }
+        },
+        {
+            "name": "Schyster Deviant",
+            "url": "https://atlasgta.com/vehicles/schyster-deviant/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1972 AMC Javelin",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Nagasaki Dinghy",
+            "url": "https://atlasgta.com/vehicles/nagasaki-dinghy/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Rigid-hulled inflatable boat",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dodge Dakota Convertible",
+            "url": "https://atlasgta.com/vehicles/dodge-dakota-convertible/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Dakota Convertible",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Bravado Gresley XT",
+            "url": "https://atlasgta.com/vehicles/bravado-gresley-xt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Dodge Durango (3rd Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Dominator '65",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator-65/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.6,
+                "basedOn": "Ford Mustang (1st Gen)",
+                "era": "1960s Restored",
+                "handling": 3.7,
+                "offRoad": 4.5,
+                "registrationFee": 6900,
+                "seats": 2,
+                "sellValue": 2035,
+                "speed": 5.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Vapid Dominator GT",
+            "url": "https://atlasgta.com/vehicles/vapid-dominator-gt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2018 to 2023 Ford Mustang Convertible",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Bravado Dorado",
+            "url": "https://atlasgta.com/vehicles/bravado-dorado/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1st generation Dodge Durango",
+                "seats": 4
+            }
+        },
+        {
+            "name": "HVY Bulldozer",
+            "url": "https://atlasgta.com/vehicles/hvy-bulldozer/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Caterpillar 963D",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Western Company Duster",
+            "url": "https://atlasgta.com/vehicles/western-company-duster/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Stearman Model 75",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Zoot",
+            "url": "https://atlasgta.com/vehicles/zoot/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BIRD One rental e-scooter",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Progen Emerus",
+            "url": "https://atlasgta.com/vehicles/progen-emerus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "McLaren Senna",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Endurex Race Bike",
+            "url": "https://atlasgta.com/vehicles/endurex-race-bike/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Pinarello Dogma",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Dinka B3000 Excavator",
+            "url": "https://atlasgta.com/vehicles/dinka-b3000-excavator/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Liebherr R954B HD-S and Samsung SE280LC-2",
+                "era": "1980s Classic"
+            }
+        },
+        {
+            "name": "Willard Faction Custom Donk",
+            "url": "https://atlasgta.com/vehicles/willard-faction-custom-donk/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1982 to 1987 Buick Regal",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Pegassi Faggio",
+            "url": "https://atlasgta.com/vehicles/pegassi-faggio/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Piaggio Vespa LX and Primavera",
+                "seats": 2,
+                "sellValue": 500
+            }
+        },
+        {
+            "name": "Übermacht FCR 1000",
+            "url": "https://atlasgta.com/vehicles/ubermacht-fcr-1000/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BMW R100",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Ferry",
+            "url": "https://atlasgta.com/vehicles/ferry/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Elliott Bay Design Group's Fisher Island Ferry"
+            }
+        },
+        {
+            "name": "Jacksheepe Fieldmaster '99",
+            "url": "https://atlasgta.com/vehicles/jacksheepe-fieldmaster-99/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "John Deere 7810",
+                "era": "1990s Restored",
+                "seats": 1
+            }
+        },
+        {
+            "name": "MTL Pumper",
+            "url": "https://atlasgta.com/vehicles/mtl-pumper/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2012 Pierce Arrow XT Rescue Pumper",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Fishing Boat",
+            "url": "https://atlasgta.com/vehicles/fishing-boat/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Steiger Craft 31 Miami"
+            }
+        },
+        {
+            "name": "JoBuilt Flatbed",
+            "url": "https://atlasgta.com/vehicles/jobuilt-flatbed/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2004 Freightliner Century Class 112",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Ford Econoline (4th Gen)",
+            "url": "https://atlasgta.com/vehicles/ford-econoline-4th-gen/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Econoline (4th Gen)",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Vapid Montagne XL",
+            "url": "https://atlasgta.com/vehicles/vapid-montagne-xl/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Explorer (2nd Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Montagne",
+            "url": "https://atlasgta.com/vehicles/vapid-montagne/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Explorer (6th Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Montagne Pickup (Lifeguard)",
+            "url": "https://atlasgta.com/vehicles/vapid-montagne-pickup-lifeguard/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Explorer Sport Trac",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Montagne Pickup",
+            "url": "https://atlasgta.com/vehicles/vapid-montagne-pickup/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Explorer Sport Trac",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Police Montagne",
+            "url": "https://atlasgta.com/vehicles/vapid-police-montagne/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Explorer (6th Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Ford F-Series (3rd Gen)",
+            "url": "https://atlasgta.com/vehicles/ford-f-series-3rd-gen/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford F-Series (3rd Gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Ford F-Series Flatbed",
+            "url": "https://atlasgta.com/vehicles/ford-f-series-flatbed/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford F-Series (6th Gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Ford F-Series Tow Truck",
+            "url": "https://atlasgta.com/vehicles/ford-f-series-tow-truck/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford F-Series Tow Truck",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Lowline",
+            "url": "https://atlasgta.com/vehicles/vapid-lowline/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2013 to 2019 Ford Taurus",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Shuttle",
+            "url": "https://atlasgta.com/vehicles/vapid-shuttle/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Transit (4th Gen)",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Shifter",
+            "url": "https://atlasgta.com/vehicles/shifter/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Transit Cargo (4th Gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "HVY Lifta",
+            "url": "https://atlasgta.com/vehicles/hvy-lifta/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Yale Forklift truck model (Yale GLP060VX)",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Fathom FR36",
+            "url": "https://atlasgta.com/vehicles/fathom-fr36/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Infiniti G35 (V35)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Frauscher 1017 GT",
+            "url": "https://atlasgta.com/vehicles/frauscher-1017-gt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Frauscher 1017 GT"
+            }
+        },
+        {
+            "name": "Freight Train",
+            "url": "https://atlasgta.com/vehicles/freight-train/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Electro Motive Division, GE AC4400CW"
+            }
+        },
+        {
+            "name": "Vapid Ganado '70",
+            "url": "https://atlasgta.com/vehicles/vapid-ganado-70/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.3,
+                "basedOn": "1970 Ford Ranchero and 1969 to 1970 Mercury Cougar",
+                "era": "1970s Restored",
+                "handling": 3.6,
+                "offRoad": 4.5,
+                "registrationFee": 6500,
+                "seats": 2,
+                "sellValue": 1980,
+                "speed": 4.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Amloco",
+            "url": "https://atlasgta.com/vehicles/amloco/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "GE Genesis locomotive"
+            }
+        },
+        {
+            "name": "Declasse Granger Police",
+            "url": "https://atlasgta.com/vehicles/declasse-granger-police/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Suburban",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Declasse Granger Taxi",
+            "url": "https://atlasgta.com/vehicles/declasse-granger-taxi/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Suburban",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Pfister Growler",
+            "url": "https://atlasgta.com/vehicles/pfister-growler/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Porsche 718 Cayman",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Cartwright Hauler",
+            "url": "https://atlasgta.com/vehicles/cartwright-hauler/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Freightliner and Kenworth",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Highfield Sport 900",
+            "url": "https://atlasgta.com/vehicles/highfield-sport-900/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Highfield Sport 900"
+            }
+        },
+        {
+            "name": "Hitachi Metrorail",
+            "url": "https://atlasgta.com/vehicles/hitachi-metrorail/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Hitachi Metrorail"
+            }
+        },
+        {
+            "name": "Dinka Chavos XS",
+            "url": "https://atlasgta.com/vehicles/dinka-chavos-xs/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Honda Accord (10th Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Horizon Power Catamarans PC60",
+            "url": "https://atlasgta.com/vehicles/horizon-power-catamarans-pc60/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Horizon Power Catamarans PC60"
+            }
+        },
+        {
+            "name": "Vapid Hustler '32",
+            "url": "https://atlasgta.com/vehicles/vapid-hustler-32/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 2.7,
+                "basedOn": "1932 Ford Coupe",
+                "era": "1930s Restored",
+                "handling": 3.3,
+                "offRoad": 3,
+                "registrationFee": 21900,
+                "seats": 2,
+                "sellValue": 6545,
+                "speed": 3.2,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Impaler '80",
+            "url": "https://atlasgta.com/vehicles/declasse-impaler-80/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4,
+                "basedOn": "Sixth generation Chevrolet Impala",
+                "era": "1980s Restored",
+                "handling": 3.4,
+                "offRoad": 3.6,
+                "registrationFee": 3500,
+                "seats": 4,
+                "sellValue": 1045,
+                "speed": 4.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Declasse Impaler SZ '95",
+            "url": "https://atlasgta.com/vehicles/declasse-impaler-sz-95/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.8,
+                "basedOn": "1994 to 1996 Chevrolet Impala SS",
+                "era": "1990s Restored",
+                "handling": 3.8,
+                "offRoad": 4.2,
+                "registrationFee": 5400,
+                "seats": 4,
+                "sellValue": 1595,
+                "speed": 4.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Pegassi Infernus '96",
+            "url": "https://atlasgta.com/vehicles/pegassi-infernus-96/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 7.3,
+                "basedOn": "Lamborghini Diablo, Cizeta V16T, Ferrari Testarossa",
+                "era": "1990s Restored",
+                "handling": 6.5,
+                "offRoad": 4.3,
+                "registrationFee": 34750,
+                "seats": 2,
+                "sellValue": 17160,
+                "speed": 7.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "BF Injection '73",
+            "url": "https://atlasgta.com/vehicles/bf-injection-73/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 6,
+                "basedOn": "VW \"Baja Bugs\"",
+                "era": "1970s Restored",
+                "handling": 3.9,
+                "offRoad": 7.3,
+                "registrationFee": 4650,
+                "seats": 2,
+                "sellValue": 1430,
+                "speed": 5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "International S-Series Semi Truck",
+            "url": "https://atlasgta.com/vehicles/international-s-series-semi-truck/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "International S-Series Semi Truck",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Maibatsu Iota",
+            "url": "https://atlasgta.com/vehicles/maibatsu-iota/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Isuzu Elf 250",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Grotti Itali GTO",
+            "url": "https://atlasgta.com/vehicles/grotti-itali-gto/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ferrari 812 Superfast",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Grotti Itali RSX",
+            "url": "https://atlasgta.com/vehicles/grotti-itali-rsx/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ferrari SF90 Stradale",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Canis Crawler '82",
+            "url": "https://atlasgta.com/vehicles/canis-crawler-82/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3,
+                "basedOn": "Jeep Scrambler (CJ-8)",
+                "era": "1980s Restored",
+                "handling": 3.3,
+                "offRoad": 6.6,
+                "registrationFee": 7900,
+                "seats": 2,
+                "sellValue": 2365,
+                "speed": 2.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Jet",
+            "url": "https://atlasgta.com/vehicles/jet/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Boeing 747 to 400, 747 to 8I",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Osprey Journey '78",
+            "url": "https://atlasgta.com/vehicles/osprey-journey-78/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.8,
+                "basedOn": "1979 to 1981 Fleetwood Pace Arrow",
+                "era": "1970s Restored",
+                "handling": 2.5,
+                "offRoad": 2.3,
+                "seats": 6,
+                "speed": 2.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Canis Kamacho",
+            "url": "https://atlasgta.com/vehicles/canis-kamacho/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Jeep Crew Chief 715 concept",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Kellison J4",
+            "url": "https://atlasgta.com/vehicles/kellison-j4/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Kellison J4",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Pegassi Vitello",
+            "url": "https://atlasgta.com/vehicles/pegassi-vitello/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lamborghini Aventador",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Principe Lectro",
+            "url": "https://atlasgta.com/vehicles/principe-lectro/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ducati Streetfighter S, MV Agusta Brutale S",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Dundreary Arcturus '93",
+            "url": "https://atlasgta.com/vehicles/dundreary-arcturus-93/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5,
+                "basedOn": "Lincoln Mark VIII",
+                "era": "1990s Restored",
+                "handling": 3.6,
+                "offRoad": 4.4,
+                "registrationFee": 3250,
+                "seats": 2,
+                "sellValue": 990,
+                "speed": 4.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Lombike",
+            "url": "https://atlasgta.com/vehicles/lombike/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "CitiBike Miami E-Bikes",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Lure Predator L35P",
+            "url": "https://atlasgta.com/vehicles/lure-predator-l35p/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Contender 25T and Contender 24S boat"
+            }
+        },
+        {
+            "name": "Lurssen 73m Coral Ocean",
+            "url": "https://atlasgta.com/vehicles/lurssen-73m-coral-ocean/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lurssen 73m Coral Ocean"
+            }
+        },
+        {
+            "name": "Buckingham Luxor",
+            "url": "https://atlasgta.com/vehicles/buckingham-luxor/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Learjet 45",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Lapwing Mallard",
+            "url": "https://atlasgta.com/vehicles/lapwing-mallard/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Extra EA-300",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Declasse Mamba GT",
+            "url": "https://atlasgta.com/vehicles/declasse-mamba-gt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Shelby Daytona Coupe",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Lapwing Mammatus",
+            "url": "https://atlasgta.com/vehicles/lapwing-mammatus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Cessna 172 Skyhawk",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Albany Manana '77",
+            "url": "https://atlasgta.com/vehicles/albany-manana-77/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.6,
+                "basedOn": "Buick LeSabre, Cadillac Eldorado",
+                "era": "1970s Restored",
+                "handling": 3.4,
+                "offRoad": 3.2,
+                "registrationFee": 4900,
+                "seats": 2,
+                "sellValue": 1430,
+                "speed": 3.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Maibatsu Manchez",
+            "url": "https://atlasgta.com/vehicles/maibatsu-manchez/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.8,
+                "basedOn": "500cc KTM",
+                "handling": 5.1,
+                "offRoad": 4.9,
+                "seats": 2,
+                "speed": 4.5,
+                "strength": 4
+            }
+        },
+        {
+            "name": "Dinka Marquis",
+            "url": "https://atlasgta.com/vehicles/dinka-marquis/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Adjutor Yachts",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Benefactor Schafter",
+            "url": "https://atlasgta.com/vehicles/benefactor-schafter/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mercedes-Benz C Class (W205)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Mercedes-Benz CLE Class (A236)",
+            "url": "https://atlasgta.com/vehicles/mercedes-benz-cle-class-a236/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mercedes-Benz CLE Class (A236)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Benefactor Spritz",
+            "url": "https://atlasgta.com/vehicles/benefactor-spritz/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mercedes-Benz Sprinter (2nd Gen)",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Sirius Sungrazer '61",
+            "url": "https://atlasgta.com/vehicles/sirius-sungrazer-61/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.6,
+                "basedOn": "1960 to 1961 Mercury Comet",
+                "era": "1960s Restored",
+                "handling": 3.3,
+                "offRoad": 3.4,
+                "registrationFee": 15500,
+                "seats": 2,
+                "sellValue": 4620,
+                "speed": 3.6,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Canis Mesa",
+            "url": "https://atlasgta.com/vehicles/canis-mesa/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Jeep Wrangler",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Metromule",
+            "url": "https://atlasgta.com/vehicles/metromule/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Innovia APM 100 used by the Miami Metromover"
+            }
+        },
+        {
+            "name": "Maibatsu Boomazoom (Mobility Scooter)",
+            "url": "https://atlasgta.com/vehicles/maibatsu-boomazoom-mobility-scooter/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Pride Maxima 3 Mobility Scooter",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Willard Moocher '83",
+            "url": "https://atlasgta.com/vehicles/willard-moocher-83/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.4,
+                "basedOn": "1985 Fleetwood Southwind",
+                "era": "1980s Restored",
+                "handling": 2.8,
+                "offRoad": 2.6,
+                "seats": 4,
+                "speed": 2.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Vysser Neo",
+            "url": "https://atlasgta.com/vehicles/vysser-neo/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Spyker C8 Aileron, Maserati 3200 GT",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Pfister Neon",
+            "url": "https://atlasgta.com/vehicles/pfister-neon/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Porsche Taycan, Porsche 918 Spyder",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Lapwing Nimbus",
+            "url": "https://atlasgta.com/vehicles/lapwing-nimbus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Cessna Citation X",
+                "seats": 8
+            }
+        },
+        {
+            "name": "MTL Packer",
+            "url": "https://atlasgta.com/vehicles/mtl-packer/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1994 International 9000/9200",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Ascot Paragon",
+            "url": "https://atlasgta.com/vehicles/ascot-paragon/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2018 Bentley Continental GT",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Mammoth Patriot '92",
+            "url": "https://atlasgta.com/vehicles/mammoth-patriot-92/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Hummer H1 SUV",
+                "era": "1990s Military",
+                "seats": 4,
+                "sellValue": 10835
+            }
+        },
+        {
+            "name": "JoBuilt Phantom Custom '81",
+            "url": "https://atlasgta.com/vehicles/jobuilt-phantom-custom-81/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.5,
+                "basedOn": "1984 GMC General with an Aerodynamic Sleeper Cab",
+                "era": "1980s Restored",
+                "handling": 2.2,
+                "offRoad": 2.5,
+                "seats": 5,
+                "speed": 2,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Imponte Phoenix '77",
+            "url": "https://atlasgta.com/vehicles/imponte-phoenix-77/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.7,
+                "basedOn": "Chevy Camaro, Pontiac Firebird (2nd generation)",
+                "era": "1970s Restored",
+                "handling": 3.4,
+                "offRoad": 4.3,
+                "registrationFee": 11900,
+                "seats": 2,
+                "sellValue": 3575,
+                "speed": 4.3,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Mer-Can Blast",
+            "url": "https://atlasgta.com/vehicles/mer-can-blast/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Polaris Ranger",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Lure Predator L35P Police Boat",
+            "url": "https://atlasgta.com/vehicles/lure-predator-l35p-police-boat/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Contender 25T and Contender 24S boat"
+            }
+        },
+        {
+            "name": "Bottcher Police Buzzard",
+            "url": "https://atlasgta.com/vehicles/bottcher-police-buzzard/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "MH-6 Little Bird, with a livery similar to the Miami Police Department helicopters",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Police Ghost (Stanier LE)",
+            "url": "https://atlasgta.com/vehicles/vapid-police-ghost-stanier-le/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Crown Victoria",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Dundreary Police Landstalker XL",
+            "url": "https://atlasgta.com/vehicles/dundreary-police-landstalker-xl/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Fourth generation Lincoln Navigator",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Brute Police Riot",
+            "url": "https://atlasgta.com/vehicles/brute-police-riot/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lenco BEAR",
+                "seats": 8
+            }
+        },
+        {
+            "name": "Pegassi Police Tempesta",
+            "url": "https://atlasgta.com/vehicles/pegassi-police-tempesta/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Coil Raiden",
+            "url": "https://atlasgta.com/vehicles/coil-raiden/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Tesla Model S",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Bravado Bison 3800",
+            "url": "https://atlasgta.com/vehicles/bravado-bison-3800/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "RAM 3500",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Rancher '86",
+            "url": "https://atlasgta.com/vehicles/declasse-rancher-86/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.1,
+                "basedOn": "Chevy Suburban",
+                "era": "1980s Classic",
+                "handling": 3.1,
+                "offRoad": 6.6,
+                "registrationFee": 4750,
+                "seats": 4,
+                "sellValue": 1180,
+                "speed": 3.1,
+                "strength": 3
+            }
+        },
+        {
+            "name": "RB-S II",
+            "url": "https://atlasgta.com/vehicles/rb-s-ii/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "RB-S II"
+            }
+        },
+        {
+            "name": "RB-S",
+            "url": "https://atlasgta.com/vehicles/rb-s/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "RB-S"
+            }
+        },
+        {
+            "name": "Übermacht Rebla GTS",
+            "url": "https://atlasgta.com/vehicles/ubermacht-rebla-gts/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Fourth generation BMW X5",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Reclaimer '70s",
+            "url": "https://atlasgta.com/vehicles/vapid-reclaimer-70s/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 2.7,
+                "basedOn": "2019 to 2023 Ford Ranger (T6)",
+                "era": "1970s Restored",
+                "handling": 3,
+                "offRoad": 3.6,
+                "registrationFee": 7500,
+                "seats": 4,
+                "sellValue": 2255,
+                "speed": 2.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Brute Rental Bus",
+            "url": "https://atlasgta.com/vehicles/brute-rental-bus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1996 to 2002 Chevrolet Express",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Willard Trotter '95",
+            "url": "https://atlasgta.com/vehicles/willard-trotter-95/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.6,
+                "basedOn": "Rexhall Rose Air",
+                "era": "1990s Classic",
+                "handling": 2.8,
+                "offRoad": 2.6,
+                "speed": 2.4,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Hauners Rhino Tank",
+            "url": "https://atlasgta.com/vehicles/hauners-rhino-tank/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "M1 Abrams and Leopard 2A5",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Vapid Riata Classic",
+            "url": "https://atlasgta.com/vehicles/vapid-riata-classic/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "First-generation Ford Bronco",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Calder Yakuruna",
+            "url": "https://atlasgta.com/vehicles/calder-yakuruna/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Riva 86 Domino"
+            }
+        },
+        {
+            "name": "JoBuilt Rubble",
+            "url": "https://atlasgta.com/vehicles/jobuilt-rubble/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Peterbilt 359 EXHD",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Lure Predator S23",
+            "url": "https://atlasgta.com/vehicles/lure-predator-s23/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Contender 25 Bay"
+            }
+        },
+        {
+            "name": "Vapid Sandking XT",
+            "url": "https://atlasgta.com/vehicles/vapid-sandking-xt/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Super Duty (4th Gen)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "PED Scorcher",
+            "url": "https://atlasgta.com/vehicles/ped-scorcher/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Saracen Zen, Rockshox Domain 180mm",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Sea-Doo RXT-X 300",
+            "url": "https://atlasgta.com/vehicles/sea-doo-rxt-x-300/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Sea-Doo RXT-X 300"
+            }
+        },
+        {
+            "name": "Shasa",
+            "url": "https://atlasgta.com/vehicles/shasa/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Sea Ray 350 Sundancer"
+            }
+        },
+        {
+            "name": "Übermacht Sentinel '85",
+            "url": "https://atlasgta.com/vehicles/ubermacht-sentinel-85/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.9,
+                "basedOn": "BMW E30 M3",
+                "era": "1980s Restored",
+                "handling": 4.2,
+                "offRoad": 3.7,
+                "registrationFee": 6000,
+                "seats": 2,
+                "sellValue": 1760,
+                "speed": 4.7,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Buckingham Shamal",
+            "url": "https://atlasgta.com/vehicles/buckingham-shamal/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Learjet 45",
+                "seats": 10
+            }
+        },
+        {
+            "name": "Shipyard De Hoop Brion",
+            "url": "https://atlasgta.com/vehicles/shipyard-de-hoop-brion/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Shipyard De Hoop Brion"
+            }
+        },
+        {
+            "name": "Sirius Transgressor '67",
+            "url": "https://atlasgta.com/vehicles/sirius-transgressor-67/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.1,
+                "basedOn": "1970 Mercury Cougar",
+                "era": "1960s Antique",
+                "handling": 3.3,
+                "offRoad": 4.3,
+                "registrationFee": 21500,
+                "seats": 2,
+                "sellValue": 6060,
+                "speed": 4.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Skater 388",
+            "url": "https://atlasgta.com/vehicles/skater-388/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Skater 388"
+            }
+        },
+        {
+            "name": "Western Sovereign 107 Police",
+            "url": "https://atlasgta.com/vehicles/western-sovereign-107-police/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Harley-Davidson Road King FLHP",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Western Sovereign 107",
+            "url": "https://atlasgta.com/vehicles/western-sovereign-107/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Harley Davidson Road King",
+                "seats": 1
+            }
+        },
+        {
+            "name": "Classique Stallion '68",
+            "url": "https://atlasgta.com/vehicles/classique-stallion-68/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.7,
+                "basedOn": "68 to '69 \u0026 '70 to '71 Oldsmobile Cutlass, '70 Plymouth Hemi Barracuda",
+                "era": "1960s Restored",
+                "handling": 3.7,
+                "offRoad": 4.5,
+                "registrationFee": 10650,
+                "seats": 2,
+                "sellValue": 3190,
+                "speed": 5.5,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Interstate Stockade '99",
+            "url": "https://atlasgta.com/vehicles/interstate-stockade-99/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 1.4,
+                "basedOn": "International 4700 Series",
+                "era": "1990s Restored",
+                "handling": 2.9,
+                "offRoad": 2.4,
+                "seats": 4,
+                "speed": 2.4,
+                "strength": 4.2
+            }
+        },
+        {
+            "name": "Mammoth Streamer216",
+            "url": "https://atlasgta.com/vehicles/mammoth-streamer216/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "de Havilland Canada DHC-6 Twin Otter",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Dinka Sugoi",
+            "url": "https://atlasgta.com/vehicles/dinka-sugoi/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Honda Civic Type R FK8",
+                "seats": 4
+            }
+        },
+        {
+            "name": "BF Surfer",
+            "url": "https://atlasgta.com/vehicles/bf-surfer/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Volkswagen Type 2",
+                "seats": 2,
+                "sellValue": 1100
+            }
+        },
+        {
+            "name": "Suzuki GSX-R1000",
+            "url": "https://atlasgta.com/vehicles/suzuki-gsx-r1000/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Suzuki GSX-R1000",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Swamp Blaster",
+            "url": "https://atlasgta.com/vehicles/swamp-blaster/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Palm Beach Swamp Buggy"
+            }
+        },
+        {
+            "name": "Buckingham Swift",
+            "url": "https://atlasgta.com/vehicles/buckingham-swift/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "AgustaWestland AW109, Bell 222",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Obey Tailgater S",
+            "url": "https://atlasgta.com/vehicles/obey-tailgater-s/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Audi RS3 Sedan",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Vapid Stanier Taxi",
+            "url": "https://atlasgta.com/vehicles/vapid-stanier-taxi/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Ford Crown Victoria",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Pegassi Tempesta",
+            "url": "https://atlasgta.com/vehicles/pegassi-tempesta/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Truffade Thrax",
+            "url": "https://atlasgta.com/vehicles/truffade-thrax/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Bugatti Divo, Italdesign Zerouno",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Brute Tipper (6 wheels)",
+            "url": "https://atlasgta.com/vehicles/brute-tipper-6-wheels/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevy Kodiak/GMC TopKick",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Vapid Tow Truck",
+            "url": "https://atlasgta.com/vehicles/vapid-tow-truck/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "1980s International Harvester S-Series",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Karin Allander",
+            "url": "https://atlasgta.com/vehicles/karin-allander/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 4.4,
+                "basedOn": "Toyota RAV4 (5th Gen)",
+                "era": "2010s Current",
+                "handling": 3.9,
+                "offRoad": 4.6,
+                "registrationFee": 2650,
+                "seats": 4,
+                "sellValue": 770,
+                "speed": 3.6,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Brute Utility Truck",
+            "url": "https://atlasgta.com/vehicles/brute-utility-truck/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "International 4700 Series",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Albany V-STR",
+            "url": "https://atlasgta.com/vehicles/albany-v-str/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "2019 Cadillac CTS-V",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham Valkyrie",
+            "url": "https://atlasgta.com/vehicles/buckingham-valkyrie/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412, Fenestron",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Emperor Vectre",
+            "url": "https://atlasgta.com/vehicles/emperor-vectre/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Lexus RC F",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Vigero ZX Convertible",
+            "url": "https://atlasgta.com/vehicles/declasse-vigero-zx-convertible/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Camaro Gen VI",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Karin Vivanite",
+            "url": "https://atlasgta.com/vehicles/karin-vivanite/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Fourth generation Toyota Sienna (XL40)",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham Volatus",
+            "url": "https://atlasgta.com/vehicles/buckingham-volatus/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Airbus Helicopters H160",
+                "seats": 4
+            }
+        },
+        {
+            "name": "BF Greta",
+            "url": "https://atlasgta.com/vehicles/bf-greta/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Volkswagen Jetta",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Declasse Walton '81",
+            "url": "https://atlasgta.com/vehicles/declasse-walton-81/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 3.8,
+                "basedOn": "1991 to 1993 Chevrolet S-10",
+                "era": "1980s Restored",
+                "handling": 3.6,
+                "offRoad": 4.2,
+                "registrationFee": 3400,
+                "seats": 2,
+                "sellValue": 1045,
+                "speed": 3.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "MTL Wastelander",
+            "url": "https://atlasgta.com/vehicles/mtl-wastelander/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mongo (Fast \u0026 Furious)",
+                "seats": 6
+            }
+        },
+        {
+            "name": "Buckingham Windsor Drop",
+            "url": "https://atlasgta.com/vehicles/buckingham-windsor-drop/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Rolls-Royce Ghost \u0026 Rolls-Royce Dawn",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Buckingham Windsor",
+            "url": "https://atlasgta.com/vehicles/buckingham-windsor/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Rolls Royce Wraith",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Benefactor XLS",
+            "url": "https://atlasgta.com/vehicles/benefactor-xls/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Mercedes GL Class, BMW X5",
+                "seats": 4
+            }
+        },
+        {
+            "name": "Nagasaki Nimbe",
+            "url": "https://atlasgta.com/vehicles/nagasaki-nimbe/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Yamaha BWs 125",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Declasse Yosemite 1500",
+            "url": "https://atlasgta.com/vehicles/declasse-yosemite-1500/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Chevrolet Silverado (1st Gen)",
+                "seats": 2
+            }
+        },
+        {
+            "name": "Übermacht Apoc (Cabrio)",
+            "url": "https://atlasgta.com/vehicles/ubermacht-apoc-cabrio/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "BMW 6-Series E64",
+                "seats": 2,
+                "sellValue": 6500
+            }
+        },
+        {
+            "name": "Übermacht Apoc",
+            "url": "https://atlasgta.com/vehicles/ubermacht-apoc/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "acceleration": 5.4,
+                "basedOn": "BMW M6 E63",
+                "era": "2000s Modern",
+                "handling": 4.3,
+                "offRoad": 4.1,
+                "registrationFee": 6000,
+                "seats": 2,
+                "sellValue": 1760,
+                "speed": 4.8,
+                "strength": 3
+            }
+        },
+        {
+            "name": "Western Zombie Chopper",
+            "url": "https://atlasgta.com/vehicles/western-zombie-chopper/",
+            "checkedOn": "2026-11-19",
+            "attributes": {
+                "basedOn": "Harley Davidson Fat Bob Custom, Iron 883",
+                "seats": 2
+            }
+        }
+    ]
+}

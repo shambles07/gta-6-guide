@@ -36,7 +36,8 @@ const (
 Commands:
   serve             Run the website (default)
   import vice-city  Download full vehicle data using VICE_CITY_API_KEY
-  import fandom     Refresh the bundled GTA Wiki data (for maintainers)
+  import SOURCE     Refresh bundled data (for maintainers): fandom, gta-atlas,
+                    or leonidapedia
   validate          Check the bundled data
   healthcheck       Check that a running server responds
   version           Show the version
@@ -192,7 +193,7 @@ func loadImport(schema catalog.Schema, path string) ([]vehicle.Layer, error) {
 
 func importData(ctx context.Context, arguments []string) error {
 	if len(arguments) == 0 {
-		return errors.New("choose what to import: vice-city or fandom")
+		return errors.New("choose what to import: vice-city, fandom, gta-atlas, or leonidapedia")
 	}
 	parsed, err := parseOptions("import", arguments[1:])
 	if err != nil {
@@ -209,8 +210,14 @@ func importData(ctx context.Context, arguments []string) error {
 		path = filepath.Join(parsed.dataDir, importFile)
 		layer, err = importer.ViceCity(ctx, key)
 	case "fandom":
-		path = filepath.Join("data", "sources", "fandom.json")
+		path = bundledSource("fandom.json")
 		layer, err = importer.Fandom(ctx)
+	case "gta-atlas":
+		path = bundledSource("gta-atlas.json")
+		layer, err = importer.GTAAtlas(ctx)
+	case "leonidapedia":
+		path = bundledSource("leonidapedia.json")
+		layer, err = importer.LeonidaPedia(ctx)
 	default:
 		return fmt.Errorf("unknown source %q", arguments[0])
 	}
@@ -237,6 +244,10 @@ func importData(ctx context.Context, arguments []string) error {
 	}
 	fmt.Printf("Saved %d vehicles to %s. Restart the server to use them.\n", len(layer.Vehicles), path)
 	return nil
+}
+
+func bundledSource(name string) string {
+	return filepath.Join("data", "sources", name)
 }
 
 func healthcheck(ctx context.Context, arguments []string) error {
