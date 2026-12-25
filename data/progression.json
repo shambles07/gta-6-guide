@@ -15,30 +15,34 @@
         {
             "key": "sellUntracked",
             "label": "Sell cars with no tracker",
+            "shortLabel": "No tracker",
             "chapter": 2,
             "completeBy": 3,
-            "requirement": "Finish \"Moses\" in Chapter 2, then sell at Moses's garage."
+            "requirement": "Finish \"Moses\" in Chapter II, then sell at Moses's garage."
         },
         {
             "key": "sellStandard",
             "label": "Sell standard-tracker cars",
+            "shortLabel": "Standard tracker",
             "chapter": 3,
             "completeBy": 4,
-            "requirement": "Finish \"Welcome to Vice City\" in Chapter 3, then use Pay 'n' Spray."
+            "requirement": "Finish \"Welcome to Vice City\" in Chapter III, then use Pay 'n' Spray."
         },
         {
             "key": "keyCloner",
-            "label": "Have the key cloner",
+            "label": "Key cloner",
+            "shortLabel": "Key cloner",
             "chapter": 3,
             "completeBy": 4,
-            "requirement": "Finish \"Clonin' Keys, Makin' Gs\" in Chapter 3."
+            "requirement": "Finish \"Clonin' Keys, Makin' Gs\" in Chapter III."
         },
         {
             "key": "sellAdvanced",
             "label": "Sell advanced-tracker cars",
+            "shortLabel": "Advanced tracker",
             "chapter": 4,
             "completeBy": null,
-            "requirement": "After \"Photo/Shoot\" in Chapter 4, deliver the '64 Mamba GT to Randy and wait about a day."
+            "requirement": "After \"Photo/Shoot\" in Chapter IV, deliver the '64 Mamba GT to Randy and wait about a day."
         }
     ],
     "sellableClasses": ["Compacts", "Coupes", "Motorcycles", "Muscle", "Off-Road", "Pickups", "SUVs", "Sedans", "Sports", "Super", "Vans"]

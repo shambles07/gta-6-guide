@@ -1,0 +1,36 @@
+{
+    "source": { "name": "Game files, decoded by LeonidaPedia", "url": "https://leonidapedia.wiki/downloads/game-data", "checkedOn": "2026-12-25" },
+    "shops": [
+        { "name": "Vice Auto Customs", "area": "Salton", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "Street racing builds", "bestFor": "Sports cars" },
+        { "name": "Euroform Automotive", "area": "Little Cuba", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "High-end builds", "bestFor": "Luxury sports cars and SUVs" },
+        { "name": "Rideout Customs", "area": "Crosstown", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "Donks and hi-risers", "bestFor": "Interiors and wheels for a range of vehicles" },
+        { "name": "Lowballers Customs", "area": "Salton", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "Lowriders", "bestFor": "Classic and antique sedans" },
+        { "name": "Stockyard Speedshop", "area": "Stockyard", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "Hot rods", "bestFor": "Antique cars" },
+        { "name": "Vice Vinyl", "area": "Stockyard", "county": "Vice-Dale County", "vehicles": "cars", "speciality": "Wraps and liveries", "bestFor": "Cosmetic mods for a range of vehicles" },
+        { "name": "Coastal Auto Care", "area": "Key Lento", "county": "Mariana County", "vehicles": "cars", "speciality": "Retro mods", "bestFor": "Styling for a range of vehicles" },
+        { "name": "Capri Classic", "area": "Capri", "county": "Kelly County", "vehicles": "cars", "speciality": "Muscle builds", "bestFor": "American muscle cars" },
+        { "name": "Whisler Motorsport", "area": "Gellhorn", "county": "Kelly County", "vehicles": "cars", "speciality": "Track racing builds", "bestFor": "Racing mods for a range of vehicles" },
+        { "name": "Wasteland Off-Road", "area": "Draper Island", "county": "Kelly County", "vehicles": "cars", "speciality": "Off-road builds", "bestFor": "All-terrain vehicles" },
+        { "name": "One-Eyed Willie's", "area": "Millport", "county": "Leonard County", "vehicles": "cars", "speciality": "Off-road paint and styling", "bestFor": "All-terrain vehicles" },
+        { "name": "Two Wheel Fury Motorsports", "area": "Southside", "county": "Vice-Dale County", "vehicles": "motorcycles", "speciality": "Street racing builds", "bestFor": "Superbikes" },
+        { "name": "Ledford Motorcycles", "area": "Grayson", "county": "Lummox County", "vehicles": "motorcycles", "speciality": "Chopper builds", "bestFor": "Classic American motorcycles" },
+        { "name": "Dirt Merchants", "area": "Gellhorn", "county": "Kelly County", "vehicles": "motorcycles", "speciality": "Off-road builds", "bestFor": "Dirt bikes" }
+    ],
+    "sharedUpgrades": [
+        { "name": "Engine, stages 1 to 4", "category": "Performance", "options": 4, "price": 700, "maxPrice": 7200, "note": "Costs depend on the vehicle." },
+        { "name": "Motor, stages 1 to 4", "category": "Performance", "options": 4, "price": 1100, "maxPrice": 8800, "note": "Listed separately from the engine stages." },
+        { "name": "Transmission, levels 1 to 3", "category": "Performance", "options": 3, "price": 600, "maxPrice": 3700, "note": "$600, $1,500, and $3,700." },
+        { "name": "Nitrous boost", "category": "Performance", "options": 1, "price": 5000, "maxPrice": 5000 },
+        { "name": "KERS boost", "category": "Performance", "options": 1, "price": 6500, "maxPrice": 6500 },
+        { "name": "Suspension, lift kits, and stances", "category": "Performance", "options": 20, "price": 600, "maxPrice": 9000, "note": "From lowering kits to extreme off-road lifts." },
+        { "name": "Tires", "category": "Performance", "options": 71, "price": 265, "maxPrice": 1115, "note": "Sport, race, drift, drag, off-road, sand, and mud." },
+        { "name": "Full builds", "category": "Performance", "options": 31, "note": "Racing, off-road, classic, lowrider, hot rod, donk, muscle, luxury, retro, and street racing. Most come as Standard, Advanced, and Elite." },
+        { "name": "Snorkels", "category": "Bodywork", "options": 8, "price": 285, "maxPrice": 395 },
+        { "name": "Light bars and spotlights", "category": "Bodywork", "options": 20, "price": 135, "maxPrice": 845 },
+        { "name": "Wheels", "category": "Cosmetic", "options": 463, "price": 380, "maxPrice": 2530 },
+        { "name": "Steering wheels", "category": "Cosmetic", "options": 88, "price": 150, "maxPrice": 690 },
+        { "name": "Window tints", "category": "Cosmetic", "options": 20, "price": 135, "maxPrice": 350 },
+        { "name": "Stripes", "category": "Cosmetic", "options": 1331, "price": 150, "maxPrice": 2775, "note": "Many are drawn for one vehicle." },
+        { "name": "Liveries", "category": "Cosmetic", "options": 467, "price": 25, "maxPrice": 6000, "note": "Many are drawn for one vehicle." }
+    ]
+}

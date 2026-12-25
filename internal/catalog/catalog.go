@@ -22,6 +22,7 @@ var bundledOrder = []string{
 	"leonidapedia.json",
 	"fandom.json",
 	"gta-atlas.json",
+	"leonidapedia-models.json",
 }
 
 // Reference is the bundled data that does not change while the server runs.
@@ -29,6 +30,7 @@ type Reference struct {
 	Schema       Schema
 	Progression  json.RawMessage
 	MapProviders json.RawMessage
+	Workshops    json.RawMessage
 	Layers       []vehicle.Layer
 }
 
@@ -37,6 +39,7 @@ type Catalog struct {
 	Schema
 	Progression  json.RawMessage   `json:"progression"`
 	MapProviders json.RawMessage   `json:"mapProviders"`
+	Workshops    json.RawMessage   `json:"workshops"`
 	Sources      []vehicle.Source  `json:"sources"`
 	Vehicles     []vehicle.Vehicle `json:"vehicles"`
 }
@@ -49,6 +52,7 @@ func LoadReference(files fs.FS) (Reference, error) {
 		"modification-types.json": &reference.Schema.ModificationTypes,
 		"progression.json":        &reference.Progression,
 		"map-providers.json":      &reference.MapProviders,
+		"workshops.json":          &reference.Workshops,
 	}
 	for name, target := range documents {
 		if err := readJSON(files, name, target); err != nil {
@@ -111,6 +115,7 @@ func (r Reference) Build(overrides ...vehicle.Layer) Catalog {
 		Schema:       r.Schema,
 		Progression:  r.Progression,
 		MapProviders: r.MapProviders,
+		Workshops:    r.Workshops,
 		Sources:      sources,
 		Vehicles:     merged.finish(),
 	}
@@ -144,6 +149,9 @@ func (m *merger) add(layer vehicle.Layer, record vehicle.Record) {
 			MapLinks:      []vehicle.MapLink{},
 		}
 		m.vehicles[key] = target
+	}
+	if target.Photo == "" {
+		target.Photo = record.Photo
 	}
 
 	checkedOn := record.CheckedOn

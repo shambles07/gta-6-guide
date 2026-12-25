@@ -95,8 +95,10 @@ func (s Schema) ValidateRecord(record vehicle.Record) error {
 		if !s.hasModification(key) {
 			problems = append(problems, fmt.Errorf("unknown modification %q", key))
 		}
-		if modification.Price != nil && *modification.Price < 0 {
-			problems = append(problems, fmt.Errorf("%s: price cannot be negative", key))
+		for _, price := range []*float64{modification.Price, modification.MaxPrice} {
+			if price != nil && *price < 0 {
+				problems = append(problems, fmt.Errorf("%s: price cannot be negative", key))
+			}
 		}
 		problems = append(problems, s.validateUpgraded(modification.Upgraded))
 	}
@@ -108,8 +110,10 @@ func (s Schema) ValidateRecord(record vehicle.Record) error {
 	for _, link := range record.MapLinks {
 		problems = append(problems, validateLink(link.URL))
 	}
-	if record.URL != "" {
-		problems = append(problems, validateLink(record.URL))
+	for _, link := range []string{record.URL, record.Photo} {
+		if link != "" {
+			problems = append(problems, validateLink(link))
+		}
 	}
 	return errors.Join(problems...)
 }
