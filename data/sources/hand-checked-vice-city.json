@@ -1,0 +1,11 @@
+{
+    "source": { "id": "vice-city-docs", "name": "vice-city.app (published sample)", "url": "https://vice-city.app/developers", "licence": "Data: vice-city.app" },
+    "checkedOn": "2026-12-25",
+    "vehicles": [
+        {
+            "name": "Grotti Cheetah '95", "url": "https://vice-city.app/vehicles/grotti-95-cheetah",
+            "attributes": { "class": "Sports", "modelYear": 1995, "basedOn": "Ferrari", "sellValue": 16775, "registrationFee": 32750, "doors": 2, "gellhornLapSeconds": 181.49 },
+            "spawns": [{ "area": "Gloriana Key" }]
+        }
+    ]
+}

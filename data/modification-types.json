@@ -1,0 +1,22 @@
+[
+    { "key": "engine", "label": "Engine", "category": "Performance" },
+    { "key": "transmission", "label": "Transmission", "category": "Performance" },
+    { "key": "turbo", "label": "Turbo", "category": "Performance" },
+    { "key": "nitrous", "label": "Nitrous", "category": "Performance" },
+    { "key": "brakes", "label": "Brakes", "category": "Performance" },
+    { "key": "suspension", "label": "Suspension", "category": "Performance" },
+    { "key": "tires", "label": "Tires", "category": "Performance" },
+    { "key": "armor", "label": "Armor", "category": "Performance" },
+    { "key": "winch", "label": "Winch", "category": "Towing" },
+    { "key": "tow-hitch", "label": "Tow hitch", "category": "Towing" },
+    { "key": "spoiler", "label": "Spoiler", "category": "Bodywork" },
+    { "key": "front-bumper", "label": "Front bumper", "category": "Bodywork" },
+    { "key": "rear-bumper", "label": "Rear bumper", "category": "Bodywork" },
+    { "key": "bull-bar", "label": "Bull bar", "category": "Bodywork" },
+    { "key": "hood", "label": "Hood", "category": "Bodywork" },
+    { "key": "side-skirts", "label": "Side skirts", "category": "Bodywork" },
+    { "key": "exhaust", "label": "Exhaust", "category": "Bodywork" },
+    { "key": "roof", "label": "Roof", "category": "Bodywork" },
+    { "key": "wheels", "label": "Wheels", "category": "Cosmetic" },
+    { "key": "livery", "label": "Livery", "category": "Cosmetic" }
+]

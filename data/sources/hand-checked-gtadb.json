@@ -1,0 +1,35 @@
+{
+    "source": { "id": "gtadb", "name": "GTADB (hand-checked)", "url": "https://gtadb.gg/vehicles/", "licence": "Individual facts, cited per vehicle" },
+    "checkedOn": "2026-12-25",
+    "vehicles": [
+        {
+            "name": "Truffade Thrax", "url": "https://gtadb.gg/vehicles/truffade-thrax/",
+            "attributes": { "manufacturer": "Truffade", "class": "Super", "modelYear": 2019, "era": "2010s Modern", "basedOn": "Bugatti Divo, Italdesign Zerouno", "registrationFee": 100000, "tracker": "Advanced", "speed": 8.7, "acceleration": 8.6, "handling": 7.5, "offRoad": 3.8, "strength": 3, "drivetrain": "AWD", "gears": 7, "massKg": 1960, "seats": 2, "specialist": "Luxury" },
+            "spawns": [{ "area": "Gloriana Key" }, { "area": "Vice City" }]
+        },
+        {
+            "name": "Granforma Zorrusso", "url": "https://gtadb.gg/vehicles/granforma-zorrusso/",
+            "attributes": { "manufacturer": "Granforma", "class": "Super", "modelYear": 2017, "era": "2010s Current", "basedOn": "Italdesign Zerouno", "sellValue": 23375, "registrationFee": 87400, "entry": "Keyless", "speed": 7.5, "acceleration": 7.8, "handling": 7.1, "offRoad": 3.8, "strength": 3, "drivetrain": "AWD", "gears": 7, "massKg": 1600, "seats": 2, "storageSlots": 2, "specialist": "Luxury" },
+            "spawns": [{ "area": "Bayside" }]
+        },
+        {
+            "name": "Grotti Cheetah '95", "url": "https://gtadb.gg/vehicles/grotti-cheetah/",
+            "attributes": { "manufacturer": "Grotti", "class": "Super", "era": "1990s Classic", "sellValue": 16775, "registrationFee": 32750, "tracker": "Advanced", "speed": 6.6, "acceleration": 5.9, "handling": 6.5, "offRoad": 4.4, "strength": 3, "drivetrain": "RWD", "gears": 5, "massKg": 1630, "seats": 2, "storageSlots": 2, "specialist": "Luxury" },
+            "spawns": [{ "area": "Gloriana Key" }]
+        },
+        {
+            "name": "Pegassi Infernus '96", "url": "https://gtadb.gg/vehicles/pegassi-infernus-96/",
+            "attributes": { "manufacturer": "Pegassi", "class": "Super", "era": "1990s Classic", "basedOn": "Lamborghini Diablo, Cizeta V16T, Ferrari Testarossa", "sellValue": 17160, "registrationFee": 34750, "entry": "Keyless", "tracker": "Advanced", "speed": 7.1, "acceleration": 7.3, "handling": 6.5, "offRoad": 4.3, "strength": 3, "drivetrain": "RWD", "gears": 5, "massKg": 1575, "seats": 2, "storageSlots": 2, "specialist": "Luxury" },
+            "spawns": [{ "area": "Ambrosia" }, { "area": "Gloriana Key" }, { "area": "Vice City" }]
+        },
+        {
+            "name": "Invetero Coquette '64", "url": "https://gtadb.gg/vehicles/invetero-coquette-64/",
+            "attributes": { "manufacturer": "Invetero", "class": "Muscle", "era": "1960s Antique", "basedOn": "Chevrolet Corvette C2", "sellValue": 12320, "registrationFee": 29150, "entry": "May be keyless", "tracker": "Standard", "speed": 5.9, "acceleration": 5.7, "handling": 3.3, "offRoad": 4.4, "strength": 3, "drivetrain": "RWD", "gears": 4, "massKg": 1410, "seats": 2, "specialist": "Muscle" },
+            "spawns": [{ "area": "Key Lento" }, { "area": "Lummox County" }, { "area": "Capri" }]
+        },
+        {
+            "name": "Bravado Alpha Bison", "url": "https://gtadb.gg/vehicles/bravado-alpha-bison/",
+            "attributes": { "manufacturer": "Bravado", "class": "Pickups", "era": "1990s Classic", "basedOn": "Ram 1500 (DT)", "standoutSet": "Law & Order", "speed": 5.1, "acceleration": 6.8, "handling": 2.7, "offRoad": 7.2, "strength": 3.7, "drivetrain": "AWD", "gears": 4, "massKg": 2235, "seats": 4, "specialist": "Off-Road" }
+        }
+    ]
+}

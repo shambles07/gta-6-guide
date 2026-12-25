@@ -1,0 +1,45 @@
+{
+    "source": {
+        "name": "GTABase guides",
+        "url": "https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6",
+        "checkedOn": "2026-12-25"
+    },
+    "chapters": [
+        { "number": 1, "name": "Just Like Paradise" },
+        { "number": 2, "name": "Paradise Lost" },
+        { "number": 3, "name": "Tits Ass Drug Money" },
+        { "number": 4, "name": "Vice City, Baby" },
+        { "number": 5, "name": "Top of the World, Ma" }
+    ],
+    "unlocks": [
+        {
+            "key": "sellUntracked",
+            "label": "Sell cars with no tracker",
+            "chapter": 2,
+            "completeBy": 3,
+            "requirement": "Finish \"Moses\" in Chapter 2, then sell at Moses's garage."
+        },
+        {
+            "key": "sellStandard",
+            "label": "Sell standard-tracker cars",
+            "chapter": 3,
+            "completeBy": 4,
+            "requirement": "Finish \"Welcome to Vice City\" in Chapter 3, then use Pay 'n' Spray."
+        },
+        {
+            "key": "keyCloner",
+            "label": "Have the key cloner",
+            "chapter": 3,
+            "completeBy": 4,
+            "requirement": "Finish \"Clonin' Keys, Makin' Gs\" in Chapter 3."
+        },
+        {
+            "key": "sellAdvanced",
+            "label": "Sell advanced-tracker cars",
+            "chapter": 4,
+            "completeBy": null,
+            "requirement": "After \"Photo/Shoot\" in Chapter 4, deliver the '64 Mamba GT to Randy and wait about a day."
+        }
+    ],
+    "sellableClasses": ["Compacts", "Coupes", "Motorcycles", "Muscle", "Off-Road", "Pickups", "SUVs", "Sedans", "Sports", "Super", "Vans"]
+}

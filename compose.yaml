@@ -1,0 +1,15 @@
+services:
+  guide:
+    build: .
+    image: ghcr.io/shambles07/gta-6-guide:latest
+    ports:
+      - "8988:8988"
+    volumes:
+      - guide-data:/data
+    environment:
+      # Only needed by "import vice-city". See the README.
+      VICE_CITY_API_KEY: ${VICE_CITY_API_KEY:-}
+    restart: unless-stopped
+
+volumes:
+  guide-data:
