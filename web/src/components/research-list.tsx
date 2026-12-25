@@ -1,51 +1,110 @@
 import { useMemo } from "react";
+import { CHECKS, missingChecks, vehiclesToCheck } from "../research";
 import type { Catalog, Vehicle } from "../types";
-
-const UNKNOWN_SHOP = "Specialist shop not known";
+import { VehiclePhoto } from "./vehicle-photo";
 
 interface Props {
     catalog: Catalog;
     onPick: (name: string) => void;
 }
 
-/** Shows which vehicles still need checking, grouped to save trips. */
+/** Explains what the game files leave out, and how far the checking has got. */
+export function CheckTable({ catalog }: Pick<Props, "catalog">) {
+    const candidates = useMemo(() => vehiclesToCheck(catalog), [catalog]);
+    return (
+        <section aria-labelledby="checks-heading">
+            <h2 id="checks-heading">What needs checking in the game</h2>
+            <div className="plain-table-scroll" tabIndex={0} role="region" aria-label="What needs checking">
+                <table className="plain-table checks">
+                    <thead>
+                        <tr>
+                            <th scope="col">Fact</th>
+                            <th scope="col">In the LeonidaPedia export?</th>
+                            <th scope="col">How to check it</th>
+                            <th scope="col">Done</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {CHECKS.map(({ fact, inExport, detail, how, isDone }) => (
+                            <tr key={fact}>
+                                <th scope="row">{fact}</th>
+                                <td className="wrap">
+                                    <span className="tag">{inExport}</span> {detail}
+                                </td>
+                                <td className="wrap">{how}</td>
+                                <td>
+                                    {candidates.filter(isDone).length} of {candidates.length}
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+            <p className="no-need">
+                <strong>No need to check:</strong> stock ratings, registration fee, weight, gears, drive type, size, and
+                which body parts fit. The export covers those for most vehicles.
+            </p>
+        </section>
+    );
+}
+
+/** Suggests the most valuable vehicle with the most left to check. */
+export function NextToCheck({ catalog, onPick }: Props) {
+    const next = useMemo(() => {
+        const [first, ...rest] = vehiclesToCheck(catalog);
+        return rest.reduce<Vehicle | undefined>(
+            (best, vehicle) =>
+                best && missingChecks(vehicle).length > missingChecks(best).length ? vehicle : best,
+            first,
+        );
+    }, [catalog]);
+    if (!next || missingChecks(next).length === 0) {
+        return null;
+    }
+    return (
+        <section className="next-to-check" aria-labelledby="next-heading">
+            <VehiclePhoto vehicle={next} isDecorative />
+            <div>
+                <h2 id="next-heading">Next to check: {next.name}</h2>
+                <ul>
+                    {missingChecks(next).map(({ fact }) => (
+                        <li key={fact}>{fact}</li>
+                    ))}
+                </ul>
+                <button type="button" className="primary" onClick={() => onPick(next.name)}>
+                    Add a note about it
+                </button>
+            </div>
+        </section>
+    );
+}
+
+/** Shows which vehicles still need checking, by type and then by value. */
 export function ResearchList({ catalog, onPick }: Props) {
-    const total = catalog.modificationTypes.length;
-    const { groups, done, count } = useMemo(() => {
-        // Standouts are one-off versions of these vehicles, so they are not listed separately.
-        const candidates = catalog.vehicles.filter(
-            ({ attributes }) =>
-                attributes.standoutSet === undefined &&
-                catalog.progression.sellableClasses.includes(String(attributes.class)),
+    const groups = useMemo(() => {
+        const remaining = vehiclesToCheck(catalog).filter((vehicle) => missingChecks(vehicle).length > 0);
+        return [...Map.groupBy(remaining, ({ attributes }) => String(attributes.class))].toSorted(([a], [b]) =>
+            a.localeCompare(b),
         );
-        const remaining = candidates.filter((vehicle) => Object.keys(vehicle.modifications).length < total);
-        const byShop = Map.groupBy(remaining, ({ attributes }) => String(attributes.specialist ?? UNKNOWN_SHOP));
-        const sorted = [...byShop].sort(
-            ([a], [b]) => Number(a === UNKNOWN_SHOP) - Number(b === UNKNOWN_SHOP) || a.localeCompare(b),
-        );
-        return { groups: sorted, done: candidates.length - remaining.length, count: candidates.length };
-    }, [catalog, total]);
+    }, [catalog]);
 
     return (
-        <section>
-            <h2>Still to check</h2>
-            <p className="hint">
-                {done} of {count} cars and motorcycles have every modification checked. A car’s specialist shop should offer
-                its full range of parts.
-            </p>
-            {groups.map(([shop, vehicles]) => (
-                <details key={shop} className="research-group">
+        <section aria-labelledby="remaining-heading">
+            <h2 id="remaining-heading">Still to check</h2>
+            <p className="hint">Most valuable first. The number shows how many of the {CHECKS.length} checks are done.</p>
+            {groups.map(([type, vehicles]) => (
+                <details key={type} className="research-group">
                     <summary>
-                        {shop} <span className="count">{vehicles.length}</span>
+                        {type} <span className="count">{vehicles.length}</span>
                     </summary>
                     <ul>
-                        {vehicles.map((vehicle: Vehicle) => (
+                        {vehicles.map((vehicle) => (
                             <li key={vehicle.id}>
                                 <button type="button" className="link-button" onClick={() => onPick(vehicle.name)}>
                                     {vehicle.name}
                                 </button>
                                 <small>
-                                    {Object.keys(vehicle.modifications).length}/{total}
+                                    {CHECKS.length - missingChecks(vehicle).length}/{CHECKS.length}
                                 </small>
                             </li>
                         ))}

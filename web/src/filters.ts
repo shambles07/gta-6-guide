@@ -1,4 +1,6 @@
-import type { AttributeValue, Catalog, Vehicle } from "./types";
+import { likelyTracker } from "./eligibility";
+import { formatMoney, formatValue } from "./format";
+import type { AttributeValue, Catalog, Field, Vehicle } from "./types";
 
 /** Stands for a missing value in choice filters. */
 export const UNKNOWN_CHOICE = "unknown";
@@ -15,7 +17,12 @@ export interface FilterTarget {
     label: string;
     group: string;
     kind: Filter["kind"];
+    field?: Field;
 }
+
+const CHOICE_LABELS: Record<string, string> = { yes: "Yes", no: "No", [UNKNOWN_CHOICE]: "Unknown" };
+
+export const choiceLabel = (choice: string) => CHOICE_LABELS[choice] ?? choice;
 
 export const modificationKey = (type: string) => MODIFICATION_PREFIX + type;
 
@@ -23,7 +30,14 @@ export const modificationKey = (type: string) => MODIFICATION_PREFIX + type;
 export function filterTargets(catalog: Catalog): FilterTarget[] {
     const kinds = { number: "range", text: "text", category: "choice", boolean: "choice" } as const;
     return [
-        ...catalog.fields.map(({ key, label, group, type }) => ({ key, label, group, kind: kinds[type] })),
+        { key: "name", label: "Vehicle", group: "Identity", kind: "text" as const },
+        ...catalog.fields.map((field) => ({
+            key: field.key,
+            label: field.label,
+            group: field.group,
+            kind: kinds[field.type],
+            field,
+        })),
         { key: "spawnArea", label: "Spawn area", group: "Location", kind: "choice" as const },
         ...catalog.modificationTypes.map(({ key, label, category }) => ({
             key: modificationKey(key),
@@ -34,6 +48,100 @@ export function filterTargets(catalog: Catalog): FilterTarget[] {
     ];
 }
 
+export function isEmptyFilter(filter: Filter): boolean {
+    switch (filter.kind) {
+        case "choice":
+            return filter.values.length === 0;
+        case "range":
+            return filter.min === undefined && filter.max === undefined;
+        case "text":
+            return filter.query.trim() === "";
+    }
+}
+
+/** Swaps in a new version of one filter, dropping it when it no longer does anything. */
+export function replaceFilter(filters: Filter[], next: Filter): Filter[] {
+    const exists = filters.some(({ key }) => key === next.key);
+    const updated = exists ? filters.map((filter) => (filter.key === next.key ? next : filter)) : [...filters, next];
+    return updated.filter((filter) => !isEmptyFilter(filter));
+}
+
+/** Describes an active filter in a few words, such as "Acceleration: 7 or more". */
+export function describeFilter(filter: Filter, { label, field }: FilterTarget): string {
+    if (filter.kind === "text") {
+        return `${label}: contains “${filter.query.trim()}”`;
+    }
+    if (filter.kind === "choice") {
+        const chosen = filter.values.map(choiceLabel);
+        return `${label}: ${chosen.length > 3 ? `${chosen.length} chosen` : chosen.join(", ")}`;
+    }
+    const write = (value: number) => (field && field.format !== "rating" ? formatValue(field, value) : String(value));
+    const { min, max } = filter;
+    if (min !== undefined && max !== undefined) {
+        return `${label}: ${write(min)} to ${write(max)}`;
+    }
+    return min !== undefined ? `${label}: ${write(min)} or more` : `${label}: ${write(max ?? 0)} or less`;
+}
+
+export interface Bin {
+    from: number;
+    to: number;
+    count: number;
+}
+
+/** Splits numbers into equal steps to show how they are spread. */
+export function histogram(values: number[], binCount: number): Bin[] {
+    const lowest = Math.min(...values);
+    const highest = Math.max(...values);
+    if (values.length === 0 || lowest === highest) {
+        return [];
+    }
+    const step = (highest - lowest) / binCount;
+    const bins = Array.from({ length: binCount }, (_, index) => ({
+        from: lowest + index * step,
+        to: lowest + (index + 1) * step,
+        count: 0,
+    }));
+    for (const value of values) {
+        const bin = bins[Math.min(binCount - 1, Math.floor((value - lowest) / step))];
+        if (bin) {
+            bin.count += 1;
+        }
+    }
+    return bins;
+}
+
+const RATING_SHORTCUTS = [6, 7, 8];
+const SHORTCUT_SHARES = [0.5, 0.75, 0.9];
+
+/** Suggests useful minimums: round numbers that half, a quarter, and a tenth of vehicles reach. */
+export function suggestMinimums(field: Field, values: number[]): number[] {
+    if (field.format === "rating") {
+        return RATING_SHORTCUTS;
+    }
+    if (field.format === "lap" || field.lowerIsBetter || values.length < 10) {
+        return [];
+    }
+    const sorted = values.toSorted((a, b) => a - b);
+    const rounded = SHORTCUT_SHARES.map((share) => {
+        const value = sorted[Math.floor(share * (sorted.length - 1))] ?? 0;
+        return field.format === "year" ? value : Number(value.toPrecision(value >= 1000 ? 1 : 2));
+    });
+    return [...new Set(rounded)].filter((value) => value > (sorted[0] ?? 0));
+}
+
+export function shortcutLabel(field: Field, minimum: number): string {
+    if (field.format === "money" && minimum >= 1000) {
+        return `${formatMoney(minimum / 1000)}k+`;
+    }
+    return field.format === "rating" ? `${minimum}+` : `${formatValue(field, minimum)}+`;
+}
+
+function readTracker(vehicle: Vehicle): AttributeValue | undefined {
+    const likely = likelyTracker(vehicle);
+    return vehicle.attributes.tracker ?? (likely && `${likely} (likely)`);
+}
+
 /** Reads an attribute, swapping in the upgraded figure when asked to. */
 export function readAttribute(
     vehicle: Vehicle,
@@ -41,6 +149,9 @@ export function readAttribute(
     upgradable: boolean,
     showUpgraded: boolean,
 ): AttributeValue | undefined {
+    if (key === "tracker") {
+        return readTracker(vehicle);
+    }
     return upgradable && showUpgraded ? vehicle.upgraded[key] : vehicle.attributes[key];
 }
 
@@ -57,7 +168,7 @@ function choicesFor(vehicle: Vehicle, key: string): string[] {
         const areas = [...new Set(vehicle.spawns.map((spawn) => spawn.area))];
         return areas.length > 0 ? areas : [UNKNOWN_CHOICE];
     }
-    const value = vehicle.attributes[key];
+    const value = key === "tracker" ? readTracker(vehicle) : vehicle.attributes[key];
     if (typeof value === "boolean") {
         return [value ? "yes" : "no"];
     }
@@ -89,7 +200,7 @@ export function matchesFilter(vehicle: Vehicle, filter: Filter, catalog: Catalog
         );
     }
     if (filter.kind === "text") {
-        const text = String(vehicle.attributes[filter.key] ?? "").toLowerCase();
+        const text = String((filter.key === "name" ? vehicle.name : vehicle.attributes[filter.key]) ?? "").toLowerCase();
         return text.includes(filter.query.trim().toLowerCase());
     }
     if (filter.min === undefined && filter.max === undefined) {

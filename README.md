@@ -1,7 +1,8 @@
 # GTA 6 vehicle guide
 
 A self-hosted website that shows the best GTA 6 cars to steal and sell for your chapter and unlocks. It also has a
-full vehicle table and a place to record your own mod shop research.
+vehicle table with photos and filters, a list of the parts each vehicle type takes, and a place to record what only the
+game can tell you.
 
 This is an unofficial fan project. It is not affiliated with Rockstar Games or Take-Two Interactive.
 
@@ -25,6 +26,9 @@ There are no logins, so keep it on a network you trust.
 | `-data-dir` | `GTA6_GUIDE_DATA_DIR` | `local-data` (`/data` in Docker) |
 
 The data folder holds your field notes, screenshots, and imports. Back it up.
+
+The server downloads each vehicle photo from LeonidaPedia the first time it is viewed and keeps it in the data folder.
+Without internet access, photos that aren't there yet show a placeholder. Everything else works offline.
 
 ## Add prices and stats
 
@@ -70,7 +74,7 @@ cd web && npm install && npm run dev
 | Folder | Contents |
 |---|---|
 | `cmd/gta-6-guide` | Command-line entry point |
-| `internal` | Catalog merging, field notes, HTTP server, and importers |
+| `internal` | Catalog merging, field notes, photos, HTTP server, and importers |
 | `data` | Vehicle data and unlock rules. See [data/README.md](data/README.md) |
 | `web` | React website, embedded in the executable |
 

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { deleteNote, loadNotes } from "../api";
 import type { Catalog, FieldNote } from "../types";
 import { NoteForm } from "./note-form";
-import { ResearchList } from "./research-list";
+import { CheckTable, NextToCheck, ResearchList } from "./research-list";
 
 interface Props {
     catalog: Catalog;
@@ -47,56 +47,68 @@ export function FieldNotes({ catalog, vehicleName, onVehicleName, onSaved }: Pro
     };
 
     return (
-        <div className="notes-layout">
-            <NoteForm
-                catalog={catalog}
-                vehicleName={vehicleName}
-                onVehicleName={onVehicleName}
-                onSaved={async () => {
-                    await Promise.all([refresh(), onSaved()]);
-                }}
-            />
-            <div>
-                <ResearchList catalog={catalog} onPick={pickVehicle} />
-                <section>
-                    <div className="heading-row">
-                        <h2>
-                            Your notes <span className="count">{notes.length}</span>
-                        </h2>
-                        {notes.length > 0 && (
-                            <a href="/api/field-notes/export" download>
-                                Export for the repository
-                            </a>
+        <div className="page">
+            <header>
+                <h1>Field notes: what the game files can’t tell us</h1>
+                <p className="lead">
+                    Most of this guide comes from LeonidaPedia’s export of the game files. Some facts aren’t in that
+                    export, or are only hinted at, so someone has to check them in the game. Record what you find here:
+                    it updates the rest of the site straight away and outranks every other source.
+                </p>
+            </header>
+            <CheckTable catalog={catalog} />
+            <NextToCheck catalog={catalog} onPick={pickVehicle} />
+            <div className="notes-layout">
+                <NoteForm
+                    catalog={catalog}
+                    vehicleName={vehicleName}
+                    onVehicleName={onVehicleName}
+                    onSaved={async () => {
+                        await Promise.all([refresh(), onSaved()]);
+                    }}
+                />
+                <div>
+                    <ResearchList catalog={catalog} onPick={pickVehicle} />
+                    <section>
+                        <div className="heading-row">
+                            <h2>
+                                Your notes <span className="count">{notes.length}</span>
+                            </h2>
+                            {notes.length > 0 && (
+                                <a href="/api/field-notes/export" download>
+                                    Export for the repository
+                                </a>
+                            )}
+                        </div>
+                        {error && (
+                            <p className="message error" role="alert">
+                                {error}
+                            </p>
                         )}
-                    </div>
-                    {error && (
-                        <p className="message error" role="alert">
-                            {error}
-                        </p>
-                    )}
-                    {notes.length === 0 && !error && (
-                        <p className="hint">Notes you save appear here and update the vehicle list straight away.</p>
-                    )}
-                    <ul className="note-list">
-                        {notes.map((note) => (
-                            <li key={note.id}>
-                                <div>
-                                    <strong>{note.record.name}</strong> <small>{note.record.checkedOn}</small>
-                                    <p>{summarize(note, catalog)}</p>
-                                    {note.comment && <p>{note.comment}</p>}
-                                    {note.screenshot && (
-                                        <a href={`/api/screenshots/${note.screenshot}`} target="_blank" rel="noreferrer">
-                                            View screenshot
-                                        </a>
-                                    )}
-                                </div>
-                                <button type="button" onClick={() => void remove(note)}>
-                                    Delete
-                                </button>
-                            </li>
-                        ))}
-                    </ul>
-                </section>
+                        {notes.length === 0 && !error && (
+                            <p className="hint">Notes you save appear here and update the vehicle list straight away.</p>
+                        )}
+                        <ul className="note-list">
+                            {notes.map((note) => (
+                                <li key={note.id}>
+                                    <div>
+                                        <strong>{note.record.name}</strong> <small>{note.record.checkedOn}</small>
+                                        <p>{summarize(note, catalog)}</p>
+                                        {note.comment && <p>{note.comment}</p>}
+                                        {note.screenshot && (
+                                            <a href={`/api/screenshots/${note.screenshot}`} target="_blank" rel="noreferrer">
+                                                View screenshot
+                                            </a>
+                                        )}
+                                    </div>
+                                    <button type="button" onClick={() => void remove(note)}>
+                                        Delete
+                                    </button>
+                                </li>
+                            ))}
+                        </ul>
+                    </section>
+                </div>
             </div>
         </div>
     );

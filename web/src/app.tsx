@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { loadCatalog } from "./api";
 import { BestCars } from "./components/best-cars";
 import { FieldNotes } from "./components/field-notes";
+import { Modifications } from "./components/modifications";
 import { TableView } from "./components/table-view";
 import { VehicleDetails } from "./components/vehicle-details";
 import { progressForChapter, type Progress } from "./eligibility";
@@ -12,6 +13,7 @@ import { useStoredState } from "./use-stored-state";
 const VIEWS: { id: View; label: string }[] = [
     { id: "best", label: "Best cars" },
     { id: "table", label: "All vehicles" },
+    { id: "mods", label: "Modifications" },
     { id: "notes", label: "Field notes" },
 ];
 
@@ -55,14 +57,17 @@ export function App() {
     return (
         <>
             <header className="site-header">
-                <h1>GTA 6 vehicle guide</h1>
+                <strong>Leonida vehicle guide</strong>
                 <nav aria-label="Views">
                     {VIEWS.map(({ id, label }) => (
                         <button
                             key={id}
                             type="button"
                             aria-current={urlState.view === id ? "page" : undefined}
-                            onClick={() => updateUrl({ view: id })}
+                            onClick={() => {
+                                updateUrl({ view: id });
+                                scrollTo(0, 0);
+                            }}
                         >
                             {label}
                         </button>
@@ -91,6 +96,17 @@ export function App() {
                 {catalog && urlState.view === "table" && (
                     <TableView catalog={catalog} state={urlState} onChange={updateUrl} onSelect={setSelected} />
                 )}
+                {catalog && urlState.view === "mods" && (
+                    <Modifications
+                        catalog={catalog}
+                        vehicleType={urlState.vehicleType}
+                        onVehicleType={(vehicleType) => updateUrl({ vehicleType })}
+                        onShowVehicles={(filters) => {
+                            updateUrl({ view: "table", filters, search: "" });
+                            scrollTo(0, 0);
+                        }}
+                    />
+                )}
                 {catalog && urlState.view === "notes" && (
                     <FieldNotes
                         catalog={catalog}
@@ -112,7 +128,8 @@ export function App() {
 
             <footer>
                 <p>
-                    Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive.
+                    Unofficial fan project for GTA 6, not affiliated with Rockstar Games or Take-Two Interactive. Vehicle
+                    pictures are from LeonidaPedia.
                     {catalog && " Data: "}
                     {catalog?.sources
                         .filter((source) => source.url)
