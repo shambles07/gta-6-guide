@@ -1,0 +1,53 @@
+name: Prepare release
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version bump. Auto picks it from the changelog entries.
+        type: choice
+        options: [auto, patch, minor, major]
+        default: auto
+
+permissions:
+  actions: write
+  contents: write
+  pull-requests: write
+
+env:
+  CHANGIE: go run github.com/miniscruff/changie@v1.27.0
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Update the changelog
+        id: version
+        env:
+          BUMP: ${{ inputs.bump }}
+        run: |
+          $CHANGIE batch "$BUMP"
+          $CHANGIE merge
+          echo "version=$($CHANGIE latest)" >> "$GITHUB_OUTPUT"
+      - name: Open the release pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          branch="release/$VERSION"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add CHANGELOG.md .changes
+          git commit -m "Release $VERSION"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Release $VERSION" --body-file ".changes/$VERSION.md"
+          # Pull requests opened by a workflow do not start other workflows.
+          gh workflow run ci.yml --ref "$branch"
